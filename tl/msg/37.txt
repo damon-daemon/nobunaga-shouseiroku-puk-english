@@ -1,0 +1,60 @@
+@37000
+~
+
+@37000.1
+~
+
+@37001
+{C6}... What fault is it that you find in me...?
+
+@37001.1
+I have borne it until now because we are kin of the same {020104} clan, but I am at the end of my patience...
+
+@37002
+I have served my lord with all my heart, and yet I am still only {0215}...
+
+@37002.1
+What can my lord be thinking... At this rate I shall be kept idle until I die...
+
+@37002.2
+If I go on serving the {02010b01}, I see no hope of rising... Shall I seek another house...
+
+@37003
+My lord, we have word that the watch at {020b01} has grown lax. A fine chance to seize the enemy's goods!
+
+@37004
+Should {020101} seize\nthe goods at {020b01}?
+
+@37005
+The watch at {020b01}\nseems to have grown lax.
+
+@37006
+Then I shall at once order my men to steal into {020b01}.
+
+@37007
+My men have stolen\ninto {020b01}.
+
+@37008
+And this was a perfect chance to weaken the power that holds {020b01}...
+
+@37009
+Rejoice, my lord! It seems we have made off with the goods from {020b01}!
+
+@37010
+We have made off with\nthe goods at {020b01}.
+
+@37011
+My lord, I am sorry to say that all those who stole into {020b01} seem to have been caught.
+
+@37012
+Sadly, all those who stole\ninto {020b01} were caught.
+
+@37013
+My lord, grave news! Someone broke into {020b01} and carried off a great store of goods!
+
+@37014
+What!? Find out at once whose men they were!
+
+@37015
+Someone seems to have broken into {020b01} and carried off a great store of goods.
+

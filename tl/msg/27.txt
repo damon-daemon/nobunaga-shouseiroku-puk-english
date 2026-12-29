@@ -1,0 +1,111 @@
+@27000
+Gives you the edge in diplomacy\nCan be learnt from a Diplomacy Book
+
+@27001
+Makes ronin easier to recruit\nCan be learnt from a Learning Book
+
+@27002
+In a siege, lets you pass the defenders and attack the next gate\nCan be learnt from a Mining Book
+
+@27003
+Farming units finish work such as cultivation and flood control sooner\nCan be learnt from a Farming Book
+
+@27004
+Commerce units finish work such as towns and barriers sooner\nCan be learnt from an Abacus or a Commerce Book
+
+@27005
+Building units finish work such as castles and repairs sooner\nCan be learnt from a Building Book
+
+@27006
+Makes charges more powerful\nCan be learnt from a Horse or a Riding Book
+
+@27007
+Makes gunfire more powerful\nCan be learnt from a Gunnery Book
+
+@27008
+Bow attacks can set the enemy on fire\nCan be learnt from a War Chronicle
+
+@27009
+Lets you form Mounted Gunner units\nCan be learnt from a Pistol
+
+@27010
+No special effect
+
+@27011
+Counts as tea master: {0215}
+
+@27012
+Cavalry Charge: {0215}\s\sNo capture: {0215}
+
+@27013
+Counts as swordsman: {0215}
+
+@27014
+Cavalry Charge: {0215}\s\sNo capture: {0215}
+
+@27015
+Volley: {0215}
+
+@27016
+Lifespan about 10 years longer: {0215}
+
+@27017
+Counts as ninja: {0215}
+
+@27018
+Recruiting aptitude: {0215}
+
+@27019
+Farming aptitude: {0215}
+
+@27020
+Diplomacy aptitude: {0215}
+
+@27021
+Tunnelling: {0215}
+
+@27022
+Building aptitude: {0215}
+
+@27023
+Counts as Christian: {0215}
+
+@27024
+More unit movement: {0215}
+
+@27025
+Better work efficiency: {0215}
+
+@27026
+Commerce aptitude: {0215}
+
+@27027
+Mounted Gunners: {0215}
+
+@27028
+Counts as monk: {0215}
+
+@27029
+Fire Arrows: {0215}
+
+@27030
+Allows Infantry training
+
+@27031
+Allows Cavalry training
+
+@27032
+Allows Gunner training
+
+@27033
+Allows Navy training
+
+@27034
+Allows Ninja training
+
+@27035
+Allows Mounted Gunner training
+
+@27036
+Allows Movement training
+

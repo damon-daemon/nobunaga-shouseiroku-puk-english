@@ -1,0 +1,420 @@
+@20000
+One day... A messenger came to {020101}'s seat, {02010c01}. His report would set off an incident that shook the {020104} clan.
+
+@20001
+I see all are here. There is something I must tell you today.
+
+@20002
+Word has come that my father Nobutora, who was living under the {020304}, has been driven out of {02030c01}.
+
+@20003
+He tried to lure to our {020104} clan the vassals who had lost faith in Lord {020307}, who plays kickball day after day... or so they say.
+
+@20004
+The {020304} are on the brink of collapse. I mean to seize {02030c01} before other lands can...
+
+@20005
+I am against it! To attack an ally is a breach of faith!
+
+@20006
+To survive an age of war, even good faith must be cast aside. Your thinking is far too soft!
+
+@20007
+It is in an age of war that good faith must be honoured. I am firmly opposed!
+
+@20008
+Only {020207} strongly opposed invading the {020304}, for he had wed Imagawa Yoshimoto's daughter and was brother-in-law to {020307}.
+
+@20009
+A few days later... {020207} left home "to watch the floating lanterns" and went to the house of his guardian, {020401}...
+
+@20010
+{020407}... Of late I can no longer understand the things Father does...
+
+@20011
+I cannot shake the feeling that Father loves only {020607} and shuns me...
+
+@20012
+What are you saying! Such a thing could never be!
+
+@20013
+No! It must be so! Father surely means to leave the house not to me, his heir, but to {020607}!
+
+@20014
+I hear my grandfather, too, was exiled for trying to pass the house to Lord Nobushige and not to Father.
+
+@20015
+Then perhaps I too should... do the same to Father... {020407}, will you help me?
+
+@20016
+...! Please wait, Lord {020207}!
+
+@20017
+Do not stop me, {020407}! Are you saying I may not do what Father himself did!?
+
+@20018
+And when Grandfather was exiled, did you not help Father, along with Itagaki and the others!
+
+@20019
+Will you not help me? You are all I can rely on. I beg you, lend me your strength!
+
+@20020
+...I understand your resolve, Lord {020207}... I will help you...
+
+@20021
+Oh, is that so! You will help me!
+
+@20022
+Thus {020207} and {020407} began to plot the banishment of {020107}. But then...
+
+@20023
+My lord, there is something I must tell you...
+
+@20024
+...It seems Lord {020207} and my elder brother are plotting treason against you.
+
+@20025
+What!? ...Have you any proof?
+
+@20026
+A letter such as this has been found...
+
+@20027
+It was a letter in {020207}'s own hand setting out the plan to banish {020107}. It also recorded that {020407} had agreed to it...
+
+@20028
+Even if he is my own brother, treason cannot be forgiven...
+
+@20029
+Please, spare Lord {020207}. All of this is my brother's doing...
+
+@20030
+Thus the plot was uncovered before it could begin. A few days later...
+
+@20031
+This affair was my idea alone. Lord {020207} had no part in it whatever...
+
+@20032
+My lord... I am sorry that I could not serve you better...
+
+@20033
+{020407} took all the blame upon himself and took his own life. And then...
+
+@20034
+Father... Why, Father, do you... why do you shun me...?
+
+@20035
+...Why...
+
+@20036
+{020207} was confined at Tōkōji and soon took his own life. So the affair was closed, but it left ill feeling among the retainers...
+
+@20037
+One day... {020201}, Kantō Kanrei, who had lost his seat and taken refuge with {020101}, called at {020107}'s house.
+
+@20038
+Lord {020107}... There is something I very much wish to ask of you.
+
+@20039
+? ...What might it be?
+
+@20040
+I want you to become my adopted son and take on the {020204} name and the office of Kantō Kanrei.
+
+@20041
+What!? Wh-what could possibly be the reason for this...
+
+@20042
+Of course you would not know, but long ago there was this matter...
+
+@20043
+...Lord {020307}, your ancestor, Lord Yoshihito, was born of the {020204} clan.
+
+@20044
+In other words, the same {020204} blood that runs in me runs in you.
+
+@20045
+So surely nothing stands in the way of your taking up the office of Kantō Kanrei and the name of {020204}.
+
+@20046
+I well understand what you say, Lord {020207}... but I am now a man of the {020304}.
+
+@20047
+I cannot lightly cast off the noble name of {020304}, handed down unbroken from Shinra Saburō Yoshimitsu.
+
+@20048
+Forgive me, but I must ask you to leave...
+
+@20049
+...I see... So that is what happened...
+
+@20050
+...You are the only one left that I can rely on...
+
+@20051
+I beg you to take on the {020204} name and the office of Kantō Kanrei. What do you say?
+
+@20052
+Such words are more than one like me deserves. I accept gladly.
+
+@20053
+Thus {020101} became Kantō Kanrei and changed his name to Uesugi Kenshin.
+
+@20054
+One day... {020101} called his three sons to his room...
+
+@20055
+Jūbē... I hear you have something to say.
+
+@20056
+Yes... It concerns Lord {020207} and Lord {020307}.
+
+@20057
+Hmm... Their high-handed conduct seems to stand out more of late.
+
+@20058
+Yes... Lord {020307}'s arrogance above all is more than one can bear.
+
+@20059
+They say he cursed Suetsugu, "No feats of arms, yet your nose is high in the air," and seized that nose and twisted it...
+
+@20060
+They say he grabbed Nakai Heizōhyōe by the beard and ground his face into the mat...
+
+@20061
+And Satoda and Meguro were flung across the room merely for touching Lord {020307}'s scabbard...
+
+@20062
+Hmm... The other day, too, that {020207} ignored my ruling...
+
+@20063
+Yet none in the house can match the valour of their Shingū faction... What is to be done...
+
+@20064
+{020507}, what did you wish to say?
+
+@20065
+Yes, my agents have reported on the doings of the {020104} clan.
+
+@20066
+It seems their head, {020107}, is unhappy with {020207}, {020307} and the rest of the Shingū faction.
+
+@20067
+Hmm... The Shingū faction are among the bravest warriors in the {020104} clan...
+
+@20068
+...It may be wise to make some move, for the sake of the future...
+
+@20069
+Scheme against {020101}?
+
+@20070
+...Good! Listen, {020507}! Give a criminal this secret letter and send him into {020104} lands.
+
+@20071
+Dress him up as a pilgrim. Then, as soon as he enters {020104} lands, kill him.
+
+@20072
+If all goes well, a great fire will blaze up from within {02010c01}. Heh heh heh...
+
+@20073
+Then the {020104} will soon destroy themselves. Good, good, leave them be.
+
+@20074
+Days later... A pilgrim was found cut down in {020104} territory. In his robe was a secret letter addressed to {020207}...
+
+@20075
+Let me see... "Once you have slain {020107}, I shall grant you whatever lands you wish...
+
+@20076
+I await good news... {020407}"!? Surely {020207} and {020404}... No, it may be a trick... and yet...
+
+@20077
+A few days later, a suspicious letter was found inside {02010c01}. The hand appeared to be {020207}'s.
+
+@20078
+Let me see... "As we have now sided with the {020404}, we shall never meet again...
+
+@20079
+Parting grieves me..." So he has been in league with the {020404}! This cannot be let pass!
+
+@20080
+Enraged by the two letters, and not knowing they were {020407}'s trick, {020107} began to plan the fall of the Shingū. Then the fateful day came...
+
+@20081
+My lord is feeling unwell. He will appear as soon as he recovers, so please wait a while longer.
+
+@20082
+What is he doing! It was your lord who bade us come to the castle for an urgent council!
+
+@20083
+He will surely appear, so please wait a while longer...
+
+@20084
+...But even when night grew late, {020107} did not show himself.
+
+@20085
+I am very sorry, but might we hold it on another day...
+
+@20086
+Not so much as a cup of tea... What is he thinking! {020307}! We are going home!
+
+@20087
+Yes! What an utter nuisance!
+
+@20088
+{020207} and {020307} stormed out and left {02010c01}. And on their way home!
+
+@20089
+...Lord {020207}, forgive me!
+
+@20090
+Don't play the fool! Who was it that plotted to slay Lord {020107} and take over the {020104} clan!
+
+@20091
+What!? What do you mean!? I know nothing whatever of this!
+
+@20092
+No more words! Your secret letter has been found!
+
+@20093
+That's absurd! It must be a plot of the {020404}...
+
+@20094
+...So {020201} and {020307}, father and son, were slain. Next day the Shingū were crushed. {020107} had cut away his own precious strength...
+
+@20095
+In the {020204} clan, too, a fight arose over the succession. Its head, {020207}, long without a son, had wed a daughter to {020407}, son of his uncle {020301}, and made him heir.
+
+@20096
+But when the longed-for son, Tsuruchiyo, was born, {020207} came to want him as heir. The {020204} house split, and it grew into open strife.
+
+@20097
+Then one day... {020101}, a retainer of {020307}, called at {020501}'s house.
+
+@20098
+Welcome. How did you find things at {02020c01}?
+
+@20099
+...It has been a long while since I was last there, but...
+
+@20100
+It is dreadful... What can Lord {020207} and the elders be thinking?
+
+@20101
+The people groan under heavy taxes and their anger is near its peak. At this rate there will be an uprising.
+
+@20102
+This is no time to be fighting over an heir. What do you think, Lord {020507}?
+
+@20103
+...{020107}, are you confident that you could govern {02010c01} well?
+
+@20104
+Why, of course... But why would you ask me such a thing?
+
+@20105
+The turmoil at {02020c01} is at its height. Even if a revolt broke out at {02010c01}, they could send no troops.
+
+@20106
+...! Are you telling me to rebel? But I owe the {020204} a great debt...
+
+@20107
+The {020204} are finished. I have shut my eyes to this fight over the succession until now, but...
+
+@20108
+...Strike Lord {020307} down. {020401} is his true son, and in his fury will surely order you punished.
+
+@20109
+But I will not go along. I will lay bare {020407}'s weakness as a leader and bring about his fall.
+
+@20110
+...Then Tsuruchiyo will be made to vanish, and my brother Sanechika will head the {020204} clan.
+
+@20111
+I shall of course be his guardian. You and I will rule these parts. ...What say you?
+
+@20112
+...Very well. If you are so set upon it, Lord {020507}...
+
+@20113
+Welcome home. How did you find {02020c01}?
+
+@20114
+I am too appalled for words... {020607}, I have resolved to turn my bow on the {020204}.
+
+@20115
+...So you have made up your mind at last.
+
+@20116
+Lord {020507} will help us too. With our strength, let us save {02010c01} from the misrule of the {020204}!
+
+@20117
+{020107} laid plans for revolt with his strategist {020601}. The day was set: the 5th of the 5th month. And the fateful day came...
+
+@20118
+{020607}, how do things stand at {02030c01}?
+
+@20119
+As today is the Boys' Festival...
+
+@20120
+They must have drunk more than usual... They are all sound asleep.
+
+@20121
+...Good! Listen, all! To save the people from the misrule of the {020204}, we now storm {02030c01}!
+
+@20122
+Do not fall behind me and shame your line for ever! Forward, men!
+
+@20123
+What is this! Soldiers bursting in!? Stay calm, all of you! Find out at once whose troops they are!
+
+@20124
+...{020107}'s men!? ...Curse it!! I have been utterly outwitted!
+
+@20125
+No help can be hoped for from {02020c01}... Perhaps this is what I get for making the people of {02030c01} suffer...
+
+@20126
+{020107}! From today you are lord of {02030c01}. See that the people are happy!
+
+@20127
+{020107}'s surprise attack threw {02030c01} into chaos, and {020307} took his own life. News of "{020101}'s revolt" soon reached {02020c01}.
+
+@20128
+What, {020101} has rebelled!? What of Lord {020307}! ...Took his own life!? Curse you, {020107}!
+
+@20129
+Father! I beg you, order me to punish that {020107}!
+
+@20130
+Ah, yes, Lord {020307} was your true father. I like your spirit! Go!
+
+@20131
+I am most grateful! I will surely bring you {020107}'s head!
+
+@20132
+{020507}! We march to punish {020107}. Make ready at once!
+
+@20133
+...I must refuse.
+
+@20134
+Why!? {020107} is a villain of the worst sort who turned his bow on the {020204}!
+
+@20135
+If Lord {020407} marches out now, Tsuruchiyo's faction will surely seize the castle.
+
+@20136
+And if you are beaten by {020107}'s army, what then? You will have no castle to return to.
+
+@20137
+Grrrr... That {020107}... So he was waiting for this very chance...
+
+@20138
+In the end, no troops marched from {02020c01}.
+
+@20139
+So {020101} broke free of the {020204} and became lord of {02010c01}. The strife between {020107} and the {020204} went on for over ten years...
+

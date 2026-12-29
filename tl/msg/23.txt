@@ -1,0 +1,159 @@
+@23000
+Lord {020201}, {020101}\nhas joined as your new\nretainer at {02010c01}.
+
+@23001
+{020107} has come of age. From now on I too am truly one of the {02020b01} kin.
+
+@23001.1
+I am {020101}. I mean to serve the {02020b01} while life remains in me.
+
+@23001.2
+{020101} of {02010c01}. You may be sure I will make myself useful.
+
+@23001.3
+I am {020101}. I shall devote myself to the {02020b0204} clan.
+
+@23001.4
+I am {020101} of {02010c01}. I intend to give the {02010b01} my utmost loyalty.
+
+@23002
+Lord {020101},\nPrincess {020207}'s hair-tying\nceremony is done.
+
+@23003
+Lord {020101},\nthe princess's hair-tying\nceremony is done.
+
+@23004
+{020207}, I am glad your hair-tying ceremony went well.
+
+@23005
+Father, from today I too will strive, as a woman of a warrior house, never to shame the name of the {02010b01}.
+
+@23005.1
+Brother, from now on I too will strive, as a woman of a warrior house, never to shame the name of the {02010b01}.
+
+@23005.2
+Father, from now on I too will strive, as a woman of a warrior house, never to shame the name of the {02010b01}.
+
+@23006
+{C7}, I see the castle is short of hands, and you seem troubled...
+
+@23007
+...I must ask you to give up a woman's happiness. This too is for the {02010b01}.
+
+@23008
+I have long wished that I might be of use to Lord {020207}...
+
+@23008.1
+I had been wishing that I might be of some use to you, {C7}...
+
+@23008.2
+I have longed to bring this age of war to an end, even a moment sooner...
+
+@23008.3
+I have waited eagerly for this day to come...
+
+@23009
+Raise this princess\nas an officer?
+
+@23010
+It is the season\nof the thaw.
+
+@23011
+A typhoon has struck,\ncausing great damage.
+
+@23012
+This year's harvest\nis unusually good.
+
+@23013
+The harvest is failing\nin many places this year.
+
+@23014
+The poor harvest has brought\nfamine to many places.
+
+@23015
+Lord {020101}'s castle town\nis bustling with a good harvest.
+
+@23016
+In Lord {020101}'s castle town,\ntoo, the people are restless\nover the poor harvest.
+
+@23017
+It seems some provinces\nare beset by heavy snow.
+
+@23018
+This winter many provinces\nare suffering from\nheavy snow.
+
+@23019
+Heavy snow... We cannot move until the thaw.
+
+@23020
+These rivers have flooded:\n\s\n%s
+
+@23021
+{C6}! The land around {020b01} has flooded. Things are dire!
+
+@23022
+What! Floods around {020b01}? This is grave. Order the castle lord to repair the damage at once!
+
+@23023
+{C6}! Floods have broken out all over our lands. Things are dire!
+
+@23024
+What! Are my lands being ruined by flood? ...For a while I must give myself to rebuilding...
+
+@23025
+Training in {0215} is to be had near {020b01}. It takes some months of study. Send someone?
+
+@23026
+Choose an officer to\ntrain in {0215}.
+
+@23027
+Call off the\ntraining this time?
+
+@23028
+Send {020101} to\ntrain in {0215}?
+
+@23029
+{C6}, you called?
+
+@23030
+I called you for one reason: go and train in {0215}. If anyone can master it, you can, {C5}.
+
+@23031
+As you wish. I, {020101}, will surely master the secrets of {0215} and bring them home.
+
+@23032
+I hear that near {020b01} one can train in {0215}.
+
+@23033
+I am off to train in {0215} for a while. I leave things in your hands until I return.
+
+@23034
+{020101} has set off\nto train in {0215}.
+
+@23035
+{C154}, {020201} is back from training! Bring them here at once.
+
+@23036
+{C6}, it has been a long while. I, {020101}, have come back with the secrets of {0215}.
+
+@23037
+Well done, {C5}. I expect great things of your newly won power.
+
+@23038
+...So... so that was it... {C151}... {C151}! At last I have grasped the secret!
+
+@23038.1
+...I hear it... I hear it... The voice... the voice of heaven! I have grasped the secret!
+
+@23039
+{020101}'s {0215}\nrose to {0216}.
+
+@23040
+{020101}'s {0215} rose to\n{0216} (treasure bonus {0217}).
+
+@23041
+{020101} has gained\nthe {0215} skill.
+
+@23042
+There is no longer any\nneed to keep {0215}.
+

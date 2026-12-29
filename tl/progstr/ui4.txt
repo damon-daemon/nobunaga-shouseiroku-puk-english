@@ -1,0 +1,333 @@
+# ui4: overlays ATTACK, COMMAND, ETC, HEX, KISETSU, SAVELOAD, UNIT
+# ATTACK: siege battle screen
+ATTACK:801b3cd0	We attack!
+ATTACK:801b3cdc	Intercept!
+ATTACK:801b3ce8	The attackers are wiped out.
+ATTACK:801b3d00	%s has no garrison.
+ATTACK:801b3d18	Placement done.
+ATTACK:801b3d2c	Choose an attack.
+ATTACK:801b3d40	Intercept them.
+ATTACK:801b3d54	A unit that has attacked\ncannot be withdrawn now.
+ATTACK:801b3da8	Inf. %s%4d Guns %s%4d
+ATTACK:801b3dc0	Men %5d
+ATTACK:801b3dd0	Def. %3d
+ATTACK:801b3ddc	Ofcrs %3d
+ATTACK:801b3de8	Lord %s,\nwill you join the siege\nas our ally?
+ATTACK:801b3e18	Place Guard
+ATTACK:801b3e24	Commander
+ATTACK:801b3e60	No officers
+ATTACK:801b3e70	No commander
+ATTACK:801b3ea8	No troops are placed.\nLike this you will lose.
+ATTACK:801b3edc	Placement done.
+ATTACK:801b3ef0	End the cannon attack?
+ATTACK:801b3f0c	Delegate to the computer?
+ATTACK:801b3f2c	Really retreat?
+ATTACK:801b3f44	There is no target to attack.
+ATTACK:801b3f60	Which unit should attack?
+ATTACK:801b3f7c	Choose a target to attack.
+ATTACK:801b3f98	Really surrender?
+ATTACK:801b3fb0	Which unit should intercept?
+ATTACK:801b3fcc	%2d turns left
+ATTACK:801b3fd8	The attackers are wiped out.
+ATTACK:801b4030	Success!
+ATTACK:801b4040	It failed.
+ATTACK:801b4050	You cannot attack that bailey.
+ATTACK:801b406c	The gate was opened.
+ATTACK:801b4080	The gate did not open.
+ATTACK:801b4094	There are no defenders.
+ATTACK:801b40a8	You cannot move there.
+ATTACK:801b40c0	It is already open.
+ATTACK:801b40d4	You cannot attack that gate.
+ATTACK:801b40fc	You cannot incite a daimyo.
+ATTACK:801b411c	Try to incite?
+ATTACK:801b4134	Choose an attack.
+ATTACK:801b4148	Intercept them.
+ATTACK:801b4178	-
+ATTACK:801b4188	WAR ---
+ATTACK:801b4194	WAR %3d
+ATTACK:801b41a0	Loyal ---
+ATTACK:801b41ac	Loyal %3d
+ATTACK:801b41b8	Gate Def. %3d
+ATTACK:801b41c4	Gate Def.   0
+ATTACK:801b41d0	Main Def. %3d
+ATTACK:801b41e0	Pick Attackers
+ATTACK:801b41f0	Pick Army
+ATTACK:801b4218	Unit %d %4d
+ATTACK:801b4238	Unit %d
+ATTACK:801b4244	Def. Point
+
+# COMMAND: trade, treasures, princesses, officers
+COMMAND:801aa2ac	, +%u more
+COMMAND:801aa2d8	The price is more gold than you have.
+COMMAND:801aa2fc	You cannot hold any more gold.
+COMMAND:801aa318	We do not deal in treasures.
+COMMAND:801aa334	No treasures to buy.
+COMMAND:801aa34c	No treasures to sell.
+COMMAND:801aa39c	POL\nWAR\nINT\nLoyal
+COMMAND:801aa3bc	-
+COMMAND:801aa3dc	No officer is selected.
+COMMAND:801aa3f4	No princess is selected.
+COMMAND:801aa40c	%s and %s\nwill be wed.\nIs that all right?
+COMMAND:801aa43c	%s has joined the kin.
+COMMAND:801aa46c	%s will be banished.\nIs that all right?
+COMMAND:801aa48c	%s has left\n%s.
+COMMAND:801aa5ac	No officer can move.
+COMMAND:801aa62c	Pick Treas.
+COMMAND:801aa6c4	Abil. Boost
+COMMAND:801aa6d0	Unit Boost
+COMMAND:801aa6dc	Owner
+COMMAND:801aa748	Pick Treas.
+COMMAND:801aa754	Treas. List
+COMMAND:801aa7ec	Treas. Info
+COMMAND:801aa808	POL  %3d
+COMMAND:801aa814	WAR  %3d
+COMMAND:801aa820	INT  %3d
+COMMAND:801aa838	Owner %s
+COMMAND:801aa898	POL\nWAR\nINT
+COMMAND:801aa8b4	-
+COMMAND:801aa924	There are no units.
+COMMAND:801aa938	No officers.
+COMMAND:801aa948	You have no castle.
+COMMAND:801aa960	End the turn?
+# options menu, overview, settings
+COMMAND:801aa97c	Move Ofcrs
+COMMAND:801aa988	Overview
+COMMAND:801aa994	Settings
+COMMAND:801aa9a0	Battle Tales
+COMMAND:801aa9ac	Delegate
+COMMAND:801aa9dc	You have only one castle.
+COMMAND:801aa9f4	Quit the game.\nIs that all right?
+COMMAND:801aaa18	All Officers
+COMMAND:801aaa24	All Treasures
+COMMAND:801aaa30	All Units
+COMMAND:801aaa3c	Daimyo List
+COMMAND:801aaa88	Load a past
+COMMAND:801aaa98	record?
+COMMAND:801aaaac	Are you really sure?
+COMMAND:801aaac4	Show Domain
+COMMAND:801aaad4	Show Others
+COMMAND:801aaae4	Msg Time
+COMMAND:801aaaf0	Sound
+COMMAND:801aaafc	Animation
+COMMAND:801aab0c	Bandit Events
+COMMAND:801aab1c	History Events
+COMMAND:801aab2c	Next Topic
+COMMAND:801aab38	Daimyo Delegation
+COMMAND:801aab4c	Set the year and month\nuntil which the computer\nruns every daimyo.
+COMMAND:801aabb4	You cannot enter a date before now.
+COMMAND:801aad2c	%s is training: %s.\nStop the training?
+COMMAND:801aae04	Castle Edit Window
+# reward / confiscate, training, delegation, income
+COMMAND:801aaec8	Choose one of them.
+COMMAND:801aaee0	No treasures to give.
+COMMAND:801aaef8	No treasures to confiscate.
+COMMAND:801aaf24	No officer is selected.
+COMMAND:801aaf40	No treasure is selected.
+COMMAND:801aaf6c	Loyal %3d->%3d
+COMMAND:801aaf7c	POL %3d->%3d
+COMMAND:801aaf8c	WAR %3d->%3d
+COMMAND:801aaf9c	INT %3d->%3d
+COMMAND:801aafcc	No officer is selected.
+COMMAND:801ab02c	Trains %5s 
+COMMAND:801ab05c	-
+COMMAND:801ab06c	There is no enemy castle to attack.
+COMMAND:801ab0a0	Set a target.
+COMMAND:801ab0b8	Set how to attack.
+COMMAND:801ab254	Famine!
+COMMAND:801ab2ac	Gold Net
+COMMAND:801ab2b8	Gold In
+COMMAND:801ab2c4	Gold Out
+COMMAND:801ab2d0	Rice Net
+COMMAND:801ab2dc	Rice In
+COMMAND:801ab2e8	Rice Out
+COMMAND:801ab2f4	Training
+COMMAND:801ab494	Commander
+COMMAND:801ab4a0	Daimyo
+COMMAND:801ab4ac	Unit 1
+COMMAND:801ab4b8	Unit 2
+COMMAND:801ab4c4	Unit 3
+COMMAND:801ab4d0	Unit 4
+COMMAND:801ab4dc	Unit 5
+COMMAND:801ab680	Pick Unit
+COMMAND:801ab68c	Unit List
+COMMAND:801ab724	Pick Unit
+
+# ETC: events, scenario select, title menu
+ETC:801b0880	The Oda-Saitō alliance has ended.
+ETC:801b08bc	The Date-Ashina alliance has ended.
+ETC:801b08e4	The Date-Satake alliance has ended.
+ETC:801b090c	The Ashina and Satake are now allied.
+ETC:801b0948	Maeda Keiji has deserted.
+ETC:801b0a80	1551 /   4  The Fool Takes Over
+ETC:801b0aa0	1560 /   5  Storm over Okehazama
+ETC:801b0ac0	1570 / 10  Conquest in Peril
+ETC:801b0ae0	1582 /   2  Road to the Realm
+ETC:801b0b00	1582 /   6  Heir to the Realm
+ETC:801b0b20	1555 /   4  Entering Kiyosu
+ETC:801b0b40	1562 /   2  The Kiyosu Alliance
+ETC:801b0b60	1575 /   5  Dawn of a New Age
+ETC:801b0b80	1584 /   3  Komaki-Nagakute
+ETC:801b0ba0	1589 / 11  Eve of Unification
+ETC:801b0bc0	1568 /   2  Rule by Force
+ETC:801b0be0	Choose a scenario.
+ETC:801b0c90	Start a new game
+ETC:801b0ca8	Load saved data
+ETC:801b0cbc	Tutorial
+ETC:801b0f8c	Response
+ETC:801b0fb4	Call off the downfall?
+ETC:801b0ff0	Which side will you play on as?
+# compared with the officer's Japanese name (namehook RAW ETC:801aa190)
+ETC:801b1010	-
+
+# HEX: plots on the map, date
+HEX:801aad24	There is no one\nto use %s on.
+HEX:801aad44	%s will be used.\nIs that all right?
+HEX:801ab160	%4d / %2d
+HEX:801ab16c	%2d turns left
+
+# KISETSU: training
+KISETSU:80193ea8	%s: pick officer
+KISETSU:80193ec4	M.Gunners
+KISETSU:80193ed0	War Chronicle
+KISETSU:80194054	%s: move to %s clan failed
+KISETSU:80194074	Could not create the unit.
+
+# SAVELOAD: MEMORY CARD; the particles PROG:800d9264-9270 are ": " (ui3): "Slot 1: Load"
+SAVELOAD:80193890	Unused file
+SAVELOAD:801938a4	Format
+SAVELOAD:801938b4	Check
+SAVELOAD:801938c0	MEMORY CARD slot %s\nhas no card in it.\nSlot %s%s%s is not possible.
+SAVELOAD:80193910	The card in slot %s\nis not formatted.\nSlot %s%s%s is not possible.
+SAVELOAD:80193964	Could not format the\nMEMORY CARD in slot %s.
+SAVELOAD:8019399c	The MEMORY CARD in slot %s\nis not formatted.\nIt will be formatted.\nIs that all right?
+SAVELOAD:801939f8	The MEMORY CARD in slot %s\nis damaged.\nInsert another MEMORY CARD.
+SAVELOAD:80193a4c	The MEMORY CARD in slot %s\nhas too few free blocks.\nCannot save to slot %s.
+SAVELOAD:80193ac0	This data will be\nsaved over.\nIs that all right?
+SAVELOAD:80193af0	Failed to write the data.
+SAVELOAD:80193b10	The MEMORY CARD in slot %s\nhas no data.\nCannot load from slot %s.
+SAVELOAD:80193b64	Failed to read the data.
+SAVELOAD:80193b84	The data is damaged.
+SAVELOAD:80193b9c	This data will\nbe loaded.\nIs that all right?
+SAVELOAD:80193bc8	%s complete.
+SAVELOAD:80193bdc	The MEMORY CARD in slot %s\nwas removed.\n%s cancelled.
+SAVELOAD:80193c18	A MEMORY CARD was put\nin slot %s.\n%s cancelled.
+SAVELOAD:80193c58	%s cancelled.
+SAVELOAD:80193c68	Checking the MEMORY CARD\nin slot %s.
+SAVELOAD:80193c94	Slot %s%s%s in progress.\nDo not remove the MEMORY CARD\nor controller.
+SAVELOAD:80193edc	An unexpected error.
+SAVELOAD:80193f04	%s: choose a\nMEMORY CARD slot.
+SAVELOAD:80193f24	The Fool Takes Over
+SAVELOAD:80193f38	Storm over Okehazama
+SAVELOAD:80193f44	Conquest in Peril
+SAVELOAD:80193f54	Road to the Realm
+SAVELOAD:80193f60	Heir to the Realm
+SAVELOAD:80193f70	Entering Kiyosu
+SAVELOAD:80193f7c	The Kiyosu Alliance
+SAVELOAD:80193f88	Dawn of a New Age
+SAVELOAD:80193f98	Komaki-Nagakute
+SAVELOAD:80193fa4	Eve of Unification
+SAVELOAD:80193fb4	Rule by Force
+# memory card title shown by the BIOS (full-width)
+SAVELOAD:80194028	{fw}NOBUNAGA7 PK Sc%s %s/%s
+SAVELOAD:80193fec	%4d /%3d   %s\n%s
+SAVELOAD:801949c8	Slot
+
+# UNIT: officer info, rewards, training
+UNIT:801c33a0	Officer Edit Window
+UNIT:801c3594	Ofcr Info
+UNIT:801c35a0	Ofcr Info %s
+UNIT:801c35c8	Training will stop: %s.\nIs that all right?
+UNIT:801c35f0	No princesses.
+UNIT:801c3600	Not possible while training.
+UNIT:801c3618	You cannot reward or punish a daimyo.
+UNIT:801c3634	A daimyo cannot be matched.
+UNIT:801c364c	%s is a woman.
+UNIT:801c365c	%s is already kin.
+UNIT:801c3674	%s cannot be matched.
+UNIT:801c368c	A daimyo cannot be banished.
+UNIT:801c36a4	Now training [%s]
+UNIT:801c37f0	Enter Gold
+UNIT:801c3898	Placement
+# diplomacy: %s = "X Clan", then the request (Ally, Marry, Threat, Gifts, Aid)
+UNIT:801c390c	%s asks: %s.\nWill you accept?
+UNIT:801c3954	%s: %s.\nWill you give in?
+UNIT:801c3970	%s sends: %s.\nWill you accept?
+UNIT:801c3a00	%s (Gr. %d) 
+UNIT:801c3a0c	%s Gold %4d
+UNIT:801c3a18	Amity %3d
+UNIT:801c3a9c	Enter Gold
+UNIT:801c3b54	%2d mo. left
+# unit results, organising a unit
+UNIT:801c3bf8	%s has been seized!
+UNIT:801c3c14	Not enough gold to\nbuild a barrier.
+UNIT:801c3c34	Remove the barrier?
+UNIT:801c3c4c	Raze %s?
+UNIT:801c3c60	Gunsmiths
+UNIT:801c3c6c	You cannot incite a daimyo.
+UNIT:801c3c84	You cannot hold any more rice.
+UNIT:801c3ca0	You lack %d gold.
+UNIT:801c3cb4	Gained %d rice.
+UNIT:801c3ccc	%s became %s.
+UNIT:801c3ce0	%s is gone.
+UNIT:801c3d08	Organise an Army
+UNIT:801c3d1c	No rice has been set.\nCreate it anyway?
+UNIT:801c3da4	Unit
+UNIT:801c3db0	Confirm Mode
+UNIT:801c3dbc	Troop Count Mode
+UNIT:801c3dcc	Placement Mode
+UNIT:801c3ddc	Input Mode
+UNIT:801c3de8	Change Type
+# target selection errors
+UNIT:801c3e14	Your own unit cannot be set.
+UNIT:801c3e30	Ungoverned castles\ncannot be set.
+UNIT:801c3e4c	It is already seized,\nso it cannot be set.
+UNIT:801c3e74	It is already complete,\nso it cannot be set.
+UNIT:801c3e9c	It cannot be repaired more.
+UNIT:801c3f50	Delegate Unit
+UNIT:801c3f60	Terrain that cannot be\nentered cannot be set.
+UNIT:801c3f84	No officer is there,\nso it cannot be set.
+UNIT:801c3fa4	A daimyo\ncannot be set.
+UNIT:801c3fbc	Cannot be set.
+UNIT:801c3fcc	Only enemy castles and\nunits can be set.
+UNIT:801c3ff4	Only enemy castles open\nto flood can be set.
+UNIT:801c401c	Only enemy branch castles can be set.
+UNIT:801c403c	Only your own castles, armies\nand navies can be set.
+UNIT:801c406c	Only plains and hills in your\nincome range can be set.
+UNIT:801c409c	Only roads and plains in your\nincome range can be set.
+UNIT:801c40cc	Only roads in your\nincome range can be set.
+UNIT:801c40f4	Only a bay\ncan be set.
+UNIT:801c410c	Only your own\ncastles can be set.
+UNIT:801c4128	Only plains or hills in a\nland with 2 or fewer\nbranches can be set.
+UNIT:801c4160	Only land in your\nincome range can be set.
+UNIT:801c4188	Only enemy castles and\ndaimyo units can be set.
+UNIT:801c41b4	Only enemy\ncastles can be set.
+UNIT:801c41d0	Only enemy daimyo\ncastles can be set.
+UNIT:801c41f0	Only enemy armies, navies\nand independent officers\ncan be set.
+UNIT:801c4230	Only others' castles\nand units can be set.
+UNIT:801c4258	Only allied castles\nand units can be set.
+UNIT:801c4280	Only peasant uprising units\nin your income range\ncan be set.
+UNIT:801c42c0	Only independent\nofficers can be set.
+# unit delegation and details
+UNIT:801c430c	Cannot auto-delegate.
+UNIT:801c4320	Delegation cannot be changed\nwhile working.
+UNIT:801c4348	Please enter Auto.
+UNIT:801c4360	Please enter Action.
+UNIT:801c4378	Set a delegation target.
+UNIT:801c43f4	Deleg. Unit
+UNIT:801c4400	-
+UNIT:801c440c	Unit Details
+UNIT:801c4420	%s Unit
+UNIT:801c442c	Gold  %d
+UNIT:801c4438	Action  %s
+UNIT:801c4444	Target %s
+UNIT:801c4460	 No action 
+UNIT:801c446c	Unit %s
+UNIT:801c4478	Ironclad %s
+UNIT:801c4484	Rice     %4d
+UNIT:801c4494	%2d mo.
+UNIT:801c45f4	You cannot supply now.
+UNIT:801c460c	There is nothing to transport.
+UNIT:801c4628	Not enough gold.
+UNIT:801c4650	%s Unit
+UNIT:801c465c	No rice has been set.\nIs that all right?
+UNIT:801c4690	No goods have been entered.\nIs that all right?

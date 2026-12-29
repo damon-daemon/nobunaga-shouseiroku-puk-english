@@ -1,0 +1,31 @@
+# Text drawn into pictures (tools/gfx.py). FILE:TIM number<TAB>English
+# Siege command buttons: the words the tutorial (block 53) quotes
+ATKGRP:36	Auto
+ATKGRP:37	Demand
+ATKGRP:42	Attack
+ATKGRP:43	Yield
+ATKGRP:44	Incite
+ATKGRP:51	Wait
+ATKGRP:121	Flee
+# Siege marks beside the officers: ninja calling, Diplomacy aptitude, fire arrows
+ATKGRP:45	NIN
+ATKGRP:23	DIP
+ATKGRP:46	FIR
+# Field battle command buttons (block 52 quotes them)
+HEXMARK1:24	Attack
+HEXMARK1:25	Tactics
+HEXMARK1:26	Move
+HEXMARK1:27	Special
+# Weather bars
+HEXMARK2:20	Rain
+HEXMARK2:21	Clear
+HEXMARK2:22	Cloudy
+HEXMARK2:23	Snow
+# List buttons: details / brief, normal and pressed
+MAINMARK:7	DET
+MAINMARK:8	DET
+MAINMARK:9	BRF
+MAINMARK:10	BRF
+# Field battle background: heading | upper label (the officer's stat, "WAR" everywhere else) | lower label
+HEXBG:0	VS|WAR|Morale
+HEXBG:1	VS|WAR|Morale

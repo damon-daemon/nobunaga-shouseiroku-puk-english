@@ -1,0 +1,30 @@
+@1000
+The Fool Takes Over
+
+@1001
+Storm over Okehazama
+
+@1002
+Conquest in Peril
+
+@1003
+Road to the Realm
+
+@1004
+Heir to the Realm
+
+@1005
+Loading data from the DISC\nPlease wait
+
+@1006
+For a new game, choose "Start a new game"\nTo carry on from last time, choose "Load saved data"
+
+@1007
+Set up your options and press "Go"
+
+@1008
+Creating save data\nPlease wait
+
+@1009
+Loading data from the DISC\nPlease wait
+

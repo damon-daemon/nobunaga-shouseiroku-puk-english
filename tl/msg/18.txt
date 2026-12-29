@@ -1,0 +1,699 @@
+@18000
+{020101}, {02010b01} daimyo\nof {02010c01}, has died.
+
+@18001
+{020101} has died.
+
+@18002
+{0215} {020101}\nof {02010c01} has died.
+
+@18003
+{020201}'s %s, {020107},\nhas died.
+
+@18004
+My men are called the boldest of the {02010b01}, yet even they cannot fight hunger...
+
+@18004.1
+My wits are called the finest of the {02010b01}, yet I find no way to stop my men starving...
+
+@18004.2
+Men have deserted for lack of rice... Let them go. Who needs cowards that flee an empty belly?
+
+@18004.3
+Men have deserted... With the rice gone, it can't be helped... Still, I must do something...
+
+@18005
+Men have deserted for want of rice... Like this, we cannot do our duty as a transport...
+
+@18005.1
+What! Men have deserted... To think I should lose precious soldiers in a place like this...
+
+@18006
+The rice ran out and every last man has fled... I must go back to {02010c01} for now.
+
+@18006.1
+I am all alone at last... Even if I return to {02010c01}, I cannot face my lord...
+
+@18006.2
+Rice or no rice, to abandon me! When I get back to {02010c01}, they will pay...
+
+@18007
+{020101} is now\na ronin.
+
+@18008
+The confusion has settled at last. All of you, keep a cool head on the battlefield!
+
+@18008.1
+Had the enemy struck then, we were done for, but somehow the confusion has settled.
+
+@18008.2
+Somehow the confusion has passed. We very nearly became easy prey!
+
+@18009
+{C6}, {C13}'s service is worthy of the rank of {0215}. Why not grant the promotion?
+
+@18009.1
+{C13}'s present rank seems too small now. How about a promotion to {0215}?
+
+@18009.2
+{C6}, I believe {C13}'s service is worthy of the rank of {0215}.
+
+@18010
+{020101} seems to have earned enough Merit to rise to {0215}.
+
+@18010.1
+{020101}'s Merit is now enough for promotion to {0215}.
+
+@18011
+Many can be promoted this month. Why not raise them all at once?
+
+@18011.1
+Quite a few have earned enough Merit for promotion. Let us raise them at once.
+
+@18011.2
+This month, more than one has earned enough Merit to be promoted.
+
+@18012
+It seems a good number of retainers can be promoted this month.
+
+@18013
+{C5}, {C5}, your loyal service is splendid. I therefore raise you to {0215}.
+
+@18013.1
+{C5}, you have been working hard. Expecting still greater service, I raise you to {0215}.
+
+@18013.2
+{C5}, I raise you to {0215}. Let this spur you to serve me all the better.
+
+@18014
+Your loyal service is splendid. I grant you new ranks. Go on serving the {02010b01}!
+
+@18014.1
+You have all worked hard. Expecting still greater service, I raise you to the next rank.
+
+@18014.2
+I hereby promote you all. Let this spur you to serve me even better.
+
+@18015
+Your deeds in this war were nothing short of superb. {C5}, I raise you to {0215}!
+
+@18015.1
+{C5}, splendid spearwork! I raise you to {0215}. I expect even greater deeds!
+
+@18015.2
+In this war you were a model {02010b01} retainer. {C5}, I name you {0215}. Lead by example!
+
+@18016
+I am most grateful. I shall go on serving you, {C4}, and our {02020b01}.
+
+@18016.1
+Yes, I am most grateful. I, {020101}, will serve with even greater loyalty.
+
+@18016.2
+This is far more than I deserve... I shall repay it with still greater loyalty.
+
+@18016.3
+Such generous treatment... I, {020101}, am overwhelmed with gratitude.
+
+@18017
+{C151}, careless of you, {C9}. From now on, {02010c01} belongs to {C4}!
+
+@18017.1
+I've had my fill of {C9}. I'll hurry to Lord {020201}, with {02010c01} as my gift.
+
+@18017.2
+I have waited for this! From now on our master is Lord {020201}, {02010c01} and all!
+
+@18017.3
+My chance to leave the {02030b01}! From now on, {02010c01}'s master is Lord {020201}!
+
+@18017.4
+The time to settle old scores has come. We join Lord {020201}, {02010c01} and all.
+
+@18018
+{C6}, treason! {020301} of {02030c01} has defected to {020401}!
+
+@18018.1
+A rider from {02030c01}! {020301} has rebelled and gone over to the {02040b01}!
+
+@18018.2
+Dire news! {020301} of {02030c01} has rebelled and defected to the {02040b01}!
+
+@18019
+{C9}...? There must be some mistake. I cannot believe it.
+
+@18019.1
+What! {020207} of {02020c01} has gone over to {020307}?! Grr... {020207} will pay for this...
+
+@18019.2
+Curse that {C8}... Together with {020301}, making a fool of me like this...
+
+@18019.3
+That fool of a {C8}... Walked right into {020301}'s scheme...
+
+@18020
+{C6}, {020301} of {02030c01} has come over to our side!
+
+@18020.1
+{C6}, {020301} of {02030c01} has rebelled and left the {02040b01} for us!
+
+@18020.2
+A letter from {020301}... "For good reason, {02030c01} leaves the {02040b01} for the {02020b01}."
+
+@18021
+What! {C4} joins me, bringing {02020c01} as a gift... {C151}, that's {C4} for you!
+
+@18021.1
+{C151}, I can just see {020301} running about in a panic.
+
+@18021.2
+Thanks to {020201}, {02020c01} is ours without the loss of a single man!
+
+@18021.3
+Betrayed by {020201}! The {02030b01} are not long for this world.
+
+@18022
+{C6}, {020301} has rebelled, and {02030c01} has passed from the {02050b01} to the {02040b01}!
+
+@18022.1
+A rider reports that {020301} of {02030c01} has rebelled. The castle now belongs to the {02040b01}.
+
+@18022.2
+{020301} rebelled at {02030c01}, and the {02050b01} have lost it to the {02040b01}!
+
+@18023
+{C151}, so {C5} took the bait that {020301} laid out.
+
+@18023.1
+So {020301}'s scheme worked to perfection. Nicely done.
+
+@18023.2
+So {020301} has won {02020c01} without shedding a drop of blood.
+
+@18024
+Heaven has seen my many trials... I welcome {020201} and will restore the {020204} clan!
+
+@18024.1
+I have waited for this! We welcome {020201}, and here the {020204} clan rises again!
+
+@18024.2
+The name of {020204} lives on! From {02010c01}, the {020204} clan will strike out for the realm!
+
+@18025
+{C6}! {020301} has rebelled at {02030c01} under the banner of restoring the {020404} clan!
+
+@18025.1
+{C6}! {020301} has welcomed {020401} to {02030c01} and rebelled, to restore the {020404} clan!
+
+@18026
+The {020304} clan restored at {02020c01}, you say... That insolent {C8}!
+
+@18026.1
+Is {020201} a demon or a fiend? To drag up a ghost like the {020304} clan...
+
+@18026.2
+That {C8}, playing the loyalist! The {020304} fell once. I'll crush them again, for good!
+
+@18027
+{020301} has welcomed {020401} to {02030c01}, rebelled against the {02050b01} and revived the {020404}.
+
+@18027.1
+With {020301}'s help, remnants of the {020404} have seized the {02050b01}'s {02030c01}!
+
+@18028
+How loyal of {020201}... Never forsaking the {020304} clan, and restoring the house at last.
+
+@18028.1
+{C151}, the {020304}? So we must do battle with ghosts? How dreadful, {C151}!
+
+@18028.2
+Digging up an old house like the {020304}! {020201} is full of odd ideas.
+
+@18029
+{C151}, at last my time has come! I, {020101}, stand here to rule this age of war!
+
+@18029.1
+I, {020101}, raise my army here at {02010c01}, with my eyes on the realm!
+
+@18029.2
+{02010c01} is mine, the first step on my road to the realm!
+
+@18030
+{C6}! {020301} of {02030c01} has rebelled, seized the castle and broken away!
+
+@18030.1
+{C6}! Rebellion at {02030c01}! {020301} has made himself master and broken with us!
+
+@18030.2
+{C6}! {020301} has rebelled, barred the gates of {02030c01} and broken with our house!
+
+@18031
+{C4}, what fault do you find with your {C1}...? Do you hate me so much...?
+
+@18031.1
+What! {020201}, a traitor... That {C8}'s show of loyalty was all an act for this day! Curse it!
+
+@18031.2
+{020201}... So you lay in wait for this chance at {02020c01}... The blunder of my life!
+
+@18031.3
+So {02020c01} is to be handed to {020201} for nothing... They won't get away with this!
+
+@18032
+{C6}, {020301} of {02030c01} has rebelled and broken away from the {02040b01}.
+
+@18032.1
+{C6}, a rider brings word that {020301}, vassal of the {02040b01}, has rebelled at {02030c01}!
+
+@18032.2
+{C6}, word of rebellion among the {02040b01}! {020301} has declared independence at {02030c01}.
+
+@18033
+{020201} of {02020c01}, eh? I can just picture {020301}'s sour face!
+
+@18033.1
+So {02020c01} and {020201} were both more than {020301} could handle.
+
+@18033.2
+So {020201} got the better of {020301}. But to pay with {02020c01}...
+
+@18034
+{020101} of {02010c01}\nis now an independent daimyo.
+
+@18035
+{020101} of {02010c01} has restored the {020201} clan under {020201}, heir of the old line.
+
+@18036
+I can hardly face you now, but blood is thicker than water... Take me into the {02020b01}.
+
+@18036.1
+I am utterly sick of the {02030b01}. Let me serve Lord {020207}.
+
+@18036.2
+I have left the {02030b01}. I beg you, let me join the ranks of the {02020b01}.
+
+@18036.3
+I heard of Lord {020201} and left the {02030b01}, hoping to become a retainer.
+
+@18037
+Blood is thicker than water, eh? {C151}, just as {C4} says. You are most welcome.
+
+@18037.1
+Welcome. See for yourself how the {02010b01} differ from the {02030b01}.
+
+@18037.2
+I have long wanted a retainer like {C5}. Please, lend me your strength.
+
+@18037.3
+I have heard much about you. Welcome to the {02010b01}. I expect great things!
+
+@18038
+{C6}, a rider reports that {020301} has deserted us and defected to the {02040b01}!
+
+@18038.1
+{C6}, someone has deserted us for the {02040b01}. It seems to be {020301}...
+
+@18038.2
+{C6}, someone has left us for the {02040b01}. The castle whispers it is {020301}.
+
+@18039
+So {C4} says {020301} is better than this {C1}...
+
+@18039.1
+{020201} has gone to {020301}... Curse them! {020307} and {020207} both, mocking me!
+
+@18039.2
+{020201} has deserted! And to {020301}, of all people... To deceive me so...
+
+@18040
+{020101} has betrayed the {02020b01}\nand defected to the {02030b01}.
+
+@18041
+It seems {C4} has no need of this {C1}. Then there is nothing for me but to go...
+
+@18041.1
+I will take no more orders from that {C8}. From now on, I do as I please.
+
+@18041.2
+Stiff duties don't suit me. Wandering the realm as free as I please is more my way.
+
+@18041.3
+{020201} and I do not suit. I shall travel as a warrior until I find a true lord.
+
+@18042
+What, a note from {C4}... Why, does {C4} mean to forsake their own {C1}?
+
+@18042.1
+What! {020201} has deserted... A fool, to leave the {02010b01}.
+
+@18042.2
+So {020201} threw away the rank and honour so hard won... How foolish.
+
+@18042.3
+What! {020201} has deserted! Is life as a ronin better than serving the {02010b01}?!
+
+@18043
+{020101} has deserted\nthe {02020b01} and is now a ronin.
+
+@18044
+{C6}! {020301}, out on campaign, has defected to the {02040b01}!
+
+@18044.1
+{C6}! {020301} has rebelled, vowing to side with the {02040b01}!
+
+@18044.2
+{C4}! {020301} has rebelled and gone over to the {02040b01}, troops and all!
+
+@18045
+{C4} rebels while on campaign?! Shame on the {02010b01}, turning coat to the {02030b01}!
+
+@18045.1
+What! {020201} has gone over to the {02030b01}, troops and all?! ...{020301}'s plotting!
+
+@18045.2
+{020201}, with the {02030b01}... That {C8}... I was a fool to trust them with troops...
+
+@18045.3
+{020201} has run to {020301}, with my troops as a gift... Curse that {C8}...
+
+@18046
+{C6}, {020301} of the {02040b01} has rebelled and brought an army over to us!
+
+@18046.1
+Good news, {C6}! {020301} of the {02040b01} has come over to us with an army!
+
+@18046.2
+{C6}, a vassal of the {02040b01} has come over to us with troops. It may be {020301}.
+
+@18047
+I, {020101}, for good reason, now side with the {02020b01}!
+
+@18047.1
+These troops make a fine gift. Men! I, {020101}, am going over to the {02020b01}!
+
+@18047.2
+I'll give {020301} a shock! From now, the army of {020101} serves Lord {020201}!
+
+@18048
+{C4} could not face this {C1} empty-handed... Even kin mind their manners, eh?
+
+@18048.1
+{C154}, {020201}'s army has joined us? I can just see {020301}'s panic. {C151}!
+
+@18048.2
+To desert the {02030b01} and bring troops over to us... {020201}, what a fine one!
+
+@18048.3
+{020201} has come over to us! And with an army, too! How delightful!
+
+@18049
+{C4}! {020301} has rebelled on campaign, left us and become an independent power!
+
+@18049.1
+{C4}, {020301} defied {C4}'s orders, quit the ranks and struck out alone!
+
+@18049.2
+{C4}, {020301} has raised the flag of revolt on campaign and become independent!
+
+@18050
+Kin or not, I will not forgive treason. I shall take your head without mercy!
+
+@18050.1
+What! {020201} has raised the flag of revolt on campaign and broken away?!
+
+@18050.2
+{020201} broke away with the very troops I gave?! ...Remember this, {C8}...
+
+@18051
+{C4}, it's been a long while. It's me, {020101}. Will you take me into service again?
+
+@18051.1
+...My name is {020101}... Please... take me into your service...
+
+@18051.2
+My family name is {020104}, my given name {020107}. I heard of the {02020b01} and came.
+
+@18051.3
+Only the {02020b01} can make full use of my strength, so I, {020101}, came to serve.
+
+@18051.4
+Pray take me, {020101}, into service. I will prove my worth to Lord {020207} and his clan.
+
+@18051.5
+I am {020101}. I have come in the hope of serving Lord {020201}.
+
+@18052
+{020101}, sir,\nwill you recruit this person?
+
+@18053
+{020201}, there is no place for you in our house. Kindly leave at once.
+
+@18054
+Is that so... Then there is no need to stay. Farewell.
+
+@18055
+{020207}, was it? You have the face of a monkey. Monkey! From today, {020107}, you're Monkey!
+
+@18055.1
+{020201}... no, {C4}, there is no need for ceremony among kin. Work for our house.
+
+@18055.2
+Nothing could please me more. {020201}, you said? I look to your loyal service.
+
+@18055.3
+{020201}, from today you are a retainer of my {02010b01}. Serve me well.
+
+@18055.4
+{020201}, earn merit and you may rise as high as you wish. Give it your all!
+
+@18056
+{C154}, that's {C4}! Though we spent time apart, we are {C161} of the same blood.
+
+@18056.1
+Yes! I am most grateful. I, {020101}, will serve {C6} with all my body and soul.
+
+@18056.2
+I, {020101}, will surely make myself of use to {C4} as a retainer of the {02020b01}!
+
+@18056.3
+That's {C4}! A person of great spirit, just as I, {020101}, had heard.
+
+@18057
+Your kinsman {020301} is nearby, living as a ronin. Shall I persuade him to serve?
+
+@18057.1
+There is a ronin of our own blood, {020301}. Shall we invite him to serve?
+
+@18057.2
+I hear a promising ronin, {020301}, is nearby. Shall I invite him?
+
+@18057.3
+{C6}, I wish to persuade a ronin, {020301}, to serve our house.
+
+@18057.4
+I have found a ronin, {020301}. I would like to win him before another house does.
+
+@18058
+A lazy wretch who shames the name of our {02010b01}. Leave him be.
+
+@18058.1
+{020301}... ah, that odd-looking ronin? We have nothing to spare to feed his sort.
+
+@18058.2
+{020301}... ah, the one they called the Viper? There's no telling what he'd do to us.
+
+@18058.3
+{020301}... ah, that dandy? We have no seat for a swaggering fop!
+
+@18058.4
+{020301}... ah, that great fool? We have no seat for fools!
+
+@18058.5
+{020301}... ah, that flatterer? There is nothing I hate more than a toady.
+
+@18058.6
+{020301}... Never heard of him. The {02010b01} have no use for a nameless ronin.
+
+@18058.7
+{C151}, there is no seat left in my {02010b01}. Leave him be.
+
+@18058.8
+From what {C5} says, he's no great talent. No need to invite him, then.
+
+@18059
+Oh! {020301} is the fierce leader of a mighty red-armoured corps! Bring him at once!
+
+@18060
+What! Is that true?! Go at once and persuade them to come over to me.
+
+@18060.1
+If he's kin of {C5}, he can be trusted. Bring him at once.
+
+@18060.2
+{C154}! {020301}, called the god of war reborn! Bring him at once!
+
+@18060.3
+{C154}! {020301}! Shinkage-ryū can be ours, for the {020104} clan! Bring him at once!
+
+@18060.4
+{C154}! {020301}, the famed master gunner! Bring him at once!
+
+@18060.5
+{020301}... They say the very name strikes fear into shinobi everywhere. We must have him.
+
+@18060.6
+A prize not to be missed... No other house shall have such a person! Bring them at once!
+
+@18060.7
+If {C5} speaks so highly, he must be very able. Go and persuade him to serve.
+
+@18060.8
+{020301}... I have heard that name... We cannot leave such a person be!
+
+@18061
+Don't waste away in a place like this. Will you help raise the name of {020104}?
+
+@18061.1
+You there, tired of a ronin's life yet? Won't you come and serve my lord?
+
+@18061.2
+Now is the chance to spread the name of {C4} across the realm. Will you join us?
+
+@18061.3
+I have heard much about {C4}. Please, lend your strength to our house.
+
+@18063
+If {C4} asks, I can hardly refuse. I shall join the {02020b01}.
+
+@18063.1
+I am glad you called on me. I will surely live up to your hopes!
+
+@18063.2
+Such a generous offer for one like me... I gladly join the {02020b01}.
+
+@18063.3
+Agreed. I shall earn more rewards than anyone in the {02020b01}!
+
+@18063.4
+By all means! I was just thinking of calling on you myself.
+
+@18064
+I am grateful that you accept. I shall at once put you forward as Captain.
+
+@18064.1
+That's {C7} for you. Now the {02010b01} are secure.
+
+@18064.2
+From now on, I want you to serve the {02010b01} with all your might.
+
+@18065
+My name is {020101}. From this day, {020b01} is mine to rule!
+
+@18065.1
+I've had my fill of wandering. {020b01} now belongs to me, {020101}.
+
+@18065.2
+How handy, an empty castle. From {020b01}, I, {020101}, will aim for the realm!
+
+@18066
+{C6}! {020b01} has been seized by a ronin named {020301}!
+
+@18067
+What! {020b01} has been seized?! Who is this {020201}?! The impudence...
+
+@18068
+This is our blunder. If only we had left even one retainer to hold it...
+
+@18069
+{C4}, word is that a ronin named {020301} has taken over {020b01}.
+
+@18070
+Oh, {020b01} has been taken? {020301} was careless, it seems.
+
+@18071
+Our man reports that {020b01} had no keeper at all and hardly any troops.
+
+@18072
+I am {020101}! My glorious name begins in this land!
+
+@18073
+{020101} has raised a banner\nas an independent power.
+
+@18074
+An earthquake has struck {0215} Province, damaging the area around it.
+
+@18075
+An earthquake has struck {0215} Province, badly damaging the area around it.
+
+@18076
+A great earthquake has struck {0215} Province, badly damaging the area around it.
+
+@18077
+The earthquake in {0215} Province has done damage in our lands too.
+
+@18078
+What! An earthquake in our lands?! Look into the damage and report at once!
+
+@18079
+A peasant uprising seems to have broken out near {020b01}.
+
+@18080
+My lord, dire news! The peasants have risen up near {020b01}!
+
+@18081
+What! An uprising near {020b01}?! Grr... It must be put down at once...
+
+@18082
+{020101}, sir,\nshall we start an Ikkō uprising?
+
+@18083
+In which castle's lands?
+
+@18084
+Now, faithful! Stand against {020201}, the enemy of the Buddha!
+
+@18085
+My lord, dire news! Ikkō followers have risen up near {020b01}!
+
+@18086
+What! An Ikkō uprising near {020b01}?! Grr... Curse the Honganji...
+
+@18087
+{C6}, it seems a merchant is visiting our lands this month.
+
+@18088
+A merchant has come\nto {0215}.
+
+@18089
+{C154}, a merchant in our lands! So we can trade this month.
+
+@18090
+{020101}, sir,\nyour alliance with {020201} has expired.
+
+@18091
+{020b01} is under flood attack and brings in no gold.
+
+@18092
+{020b01} is being starved out and brings in no income.
+
+@18093
+At {020b01}, there is no rice for the troops, and they are deserting.
+
+@18094
+At {020b01}, there is no gold for the officers, and they are grumbling.
+
+@18095
+{020101}, sir, work went well this month, so {020b01} has had twice the usual guns from us.
+
+@18096
+This castle now belongs to the Ikkō faithful. Our work here is done.
+
+@18097
+To repay your kindness, {020101}, more volunteers than usual have gathered at {020b01}.
+
+@18098
+In thanks for your good rule, {020101}, we have paid more gold than usual at {020b01}.
+
+@18099
+In thanks for your good rule, {020101}, we have paid more rice than usual at {020b01}.
+

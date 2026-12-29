@@ -1,0 +1,840 @@
+@35000
+Here at {020101}'s seat, {02010c01}... {020107}'s wife {020207} raised a certain matter with {020107}...
+
+@35001
+...By the way, my lord, have you heard the talk of a monk called Muhen?
+
+@35002
+Mu, hen...? Never heard of him... What sort of man is he?
+
+@35003
+They say that the blind, the lame, and sick folk whom even physicians have given up on, he cures in an instant.
+
+@35004
+Oho... So the fellow is a monk with strange powers.
+
+@35005
+Yes, it seems Muhen always performs his secret rite at the hour of the Ox...
+
+@35006
+Every day from dusk, I hear, there is a great commotion in the crowds at his gate.
+
+@35007
+...How amusing! I, {020107}, shall examine this monk in person!
+
+@35008
+...So you are Muhen.
+
+@35009
+...It is an honour to be received by you for the first time.
+
+@35010
+{020107} slowly rose and closely examined Muhen's face, body, clothing and all.
+
+@35011
+Hmm... He looks no different from me in particular...
+
+@35012
+You there, Muhen! What is your native province?
+
+@35013
+I have no such thing as a native province...
+
+@35014
+What... No native province...? Are you a man of Tang, then? Of India? Or some monster?
+
+@35015
+Right! Someone! Make ready at once to burn him at the stake!
+
+@35016
+If you claim you are not human, then fire should be nothing to you!
+
+@35017
+...! Please, wait! This humble monk was born at Haguro in Dewa Province!
+
+@35018
+Hmph! Then I have a request of you. Cure a sick man with those strange powers of yours!
+
+@35019
+Presently a foot soldier was carried before Muhen. Muhen sat at his side and chanted spells for dear life, but...
+
+@35020
+......He is not cured at all! You lying monk!
+
+@35021
+P-p-please forgive me!
+
+@35022
+Berated by the furious {020107}, Muhen was paraded through the town and banished. A few days later...
+
+@35023
+Ha ha ha... How pale that monk's face was! I wish Nō could have seen it.
+
+@35024
+My lord... It is about that Muhen...
+
+@35025
+It seems... that when the one receiving his secret rite was a woman...
+
+@35026
+...he would perform a lewd practice called "comparing navels".
+
+@35027
+......That sham monk! He shall not be left alive!!
+
+@35028
+...Muhen was later dragged before {020107} again, questioned still more harshly, and beheaded, so they say...
+
+@35029
+After the meeting at Shōtokuji, {020101} and son {020307} grew further apart by the day, for {020107} saw the rare gifts of son-in-law {020201} and backed him.
+
+@35030
+What made the rift graver still was a rumour: "{020307}'s father is not {020107}, but Toki Yorinori, the former Constable of Mino."
+
+@35031
+I am Isshiki {020307}! Now is the time to avenge the wrongs done to my father, Toki Yorinori!
+
+@35032
+So {020307} has been led astray by rumours...
+
+@35033
+At last the strife between father and son in the {020104} house came to a head. {020307} took the mother's old name, Isshiki, and openly rebelled against "father" {020107}...
+
+@35034
+What!? {020307} has risen against the Viper!? Someone! Bring my horse!
+
+@35035
+My lord! What has happened!?
+
+@35036
+{020307} is in revolt! I ride to save the Viper!
+
+@35037
+M-my brother... has rebelled against Father...
+
+@35038
+As {020207} marched out for {02010c01}, in {020107}'s camp...
+
+@35039
+You called for me, my lord?
+
+@35040
+Listen, Hyōsuke. Take this letter to my son-in-law. It is a deed handing my domain over to him.
+
+@35041
+...! M-my lord...
+
+@35042
+So long as he holds this letter, my son-in-law can fight {020307} openly.
+
+@35043
+For others will be occupying land that was given to him.
+
+@35044
+...I see. Understood! I will deliver it, even at the cost of my life!
+
+@35045
+That is settled... My son-in-law... I entrust {020407} to your care...
+
+@35046
+...Hm! Who's there!
+
+@35047
+Komaki Genta, retainer of {020307}! Lord {020107}, I have come for your head!
+
+@35048
+Genta! To fall by your hand is all I could wish. Come, be quick!
+
+@35049
+Be quick! I will not be cut down by anyone else! Quickly!!
+
+@35050
+My lord! Forgive me!
+
+@35051
+Hurry!! We must save the Viper!
+
+@35052
+Please, wait!!
+
+@35053
+Who goes there! ...Oh, is it not Hyōsuke? Why are you here?
+
+@35054
+Lord {020107} has fallen in battle. The fighting is already over. Here is my lord's letter...
+
+@35055
+...I see... Very well! I understand! All of you, we withdraw!
+
+@35056
+My lord, having come all this way, to turn back now is...
+
+@35057
+With the Viper dead, sending aid is useless. Hyōsuke! If we both live, we shall meet again!
+
+@35058
+Lord {020107}... I have faithfully delivered your letter to Lord {020207}...
+
+@35059
+So {020101}, the great schemer of the age, was slain by the army of son {020307}, and that stormy life came to an end...
+
+@35060
+One day... {020301}, a local lord who had served {020401}, suddenly visited {02020c01} and offered to submit to the {020204} clan. {020207} gladly agreed.
+
+@35061
+But once back in that domain, {020307} changed entirely, declaring: "I cannot submit to {020207}."
+
+@35062
+Enraged, {020207} invaded {020304} lands and carried out the infamous "massacre by the sword". {020307} fled in terror to {020407}. This affair grew into a crisis that shook the {020204} clan...
+
+@35063
+My lord, Lord {020401} has proposed a truce. What will you do?
+
+@35064
+There will be no truce whatsoever! I will trample {020404}'s castle underfoot!
+
+@35065
+But...
+
+@35066
+Enough! I will not forgive anyone for sheltering {020307}, who made a fool of me! I will crush {020404}!
+
+@35067
+At a loss, {020407} asked {020207}'s father, {020107}, to intercede.
+
+@35068
+{020207}... Will you not accept Lord {020407}'s offer of peace?
+
+@35069
+But...
+
+@35070
+You see, once, in time of war, I borrowed troops from Lord {020407}.
+
+@35071
+I owe Lord {020407} a debt... Please, for my sake, forgive Lord {020407}.
+
+@35072
+...Very well. If you insist so strongly, Father...
+
+@35073
+A few days later {020407} called at {020107}'s retirement house to give thanks for brokering the peace.
+
+@35074
+For all the trouble you took on this occasion, I, {020407}, am grateful beyond words.
+
+@35075
+Welcome, welcome. Come in, come in at once.
+
+@35076
+The talks went on in a friendly air. Meanwhile, a {020404} retainer went behind the mansion and found several red-faced {020204} men whetting their swords.
+
+@35077
+Um... What are you doing there?
+
+@35078
+*Hic* Is it not obvious? With this we shall take Lord {020404}'s head.
+
+@35079
+The retainer hurried to {020407}, who happened just then to have left the room, and whispered.
+
+@35080
+My lord, my lord...
+
+@35081
+What is it, with that ashen face? Has something happened?
+
+@35082
+The {020204} mean to cut us down!
+
+@35083
+What!? ...Hmm. Listen, keep this to yourself. I have a good idea.
+
+@35084
+{020407} returned to the table as if nothing had happened. The talks went smoothly. When it was time to leave, {020107} and {020407} walked side by side to the entrance. Just then!
+
+@35085
+Lord {020107}! I hear you meant to murder me by stealth...!
+
+@35086
+Eh? ...What do you... W-wah! Wh-what are you doing!!
+
+@35087
+All of you! We return to {020404} lands with all speed!!
+
+@35088
+{020407} took {020107} hostage and fled toward {020404} lands. On hearing this, {020207} led troops in immediate pursuit.
+
+@35089
+Good, only a little farther to our {020404} lands... Hm? What is that...
+
+@35090
+Father!!
+
+@35091
+{020207}! Oh, you have gunners with you. Pay no heed to me! Have your men fire!
+
+@35092
+Father...
+
+@35093
+My lord, there is no time to waver. Decide at once!
+
+@35094
+Open fire on {020101} and {020401}?
+
+@35095
+{020207}, what are you doing! Do not hesitate! Hesitate, and you will leave trouble for the future!
+
+@35096
+Be silent! Will you not be silent!
+
+@35097
+Father... forgive me for the sin of killing my own father... Gunners, forward!!
+
+@35098
+Fire!!!
+
+@35099
+......Ngh. This is the end... Farewell!!
+
+@35100
+Fatherrr!!
+
+@35101
+{020407} stabbed {020107} and took his own life. They say {020207} had {020407}'s hacked corpse pieced together with wisteria vines and crucified...
+
+@35102
+Kh...
+
+@35103
+My lord! Is it right to let {020407} escape like this!?
+
+@35104
+......It is no use!! I could never commit the sin of killing my own father!
+
+@35105
+{020207}!!!
+
+@35106
+Wah ha ha! Now you have learned, you {020204} whelp! If you must hate, hate your own deeds!
+
+@35107
+Farewell!!
+
+@35108
+{020407} took {020107} and escaped into {020404} lands. There {020107} was later slain, bearing the full brunt of {020407}'s grudge against {020207}.
+
+@35109
+Just as {020107} had warned, it left trouble for the future...
+
+@35110
+{020107}, head of the {020104} house, was troubled. The province was calm on the surface, but the retainers quarrelled daily over trifles.
+
+@35111
+Then one day... a letter arrived for the priest Tenshitsu Kōiku, who had once been {020107}'s tutor.
+
+@35112
+What? A letter from Lord {020107}? Let me see...
+
+@35113
+...Since becoming lord of the province while still young, I have striven with all my might to...
+
+@35114
+...I have striven with all my might to this day.
+
+@35115
+Yet my retainers will not give me their hearts.
+
+@35116
+As I cannot fulfil the duties of a provincial lord like this, I have decided to retire.
+
+@35117
+Fortunately, I have been able to restore the {020104} house and even visit the Court...
+
+@35118
+...so I wish to follow the old saying: "Having won merit and fame, withdraw."
+
+@35119
+From now on, if the hereditary retainers govern by counsel among themselves, all should go well.
+
+@35120
+I shall take holy orders and watch over the fortunes of the {020104} house from afar...
+
+@35121
+...This will not do. I must go to {02010c01} at once...
+
+@35122
+A few days later, Kōiku lost no time in visiting {02010c01}.
+
+@35123
+Why, Master Kōiku! How good of you to come. Lord {020107} will be delighted...
+
+@35124
+Tell me no lies. Lord {020107} has run away, has he not?
+
+@35125
+!?... How did you...
+
+@35126
+This letter was sent to me by Lord {020107}.
+
+@35127
+...! Allow me to read it... ...This is...
+
+@35128
+Will you leave things so? Do you think the {020104} house is safe without Lord {020107}?
+
+@35129
+The {020104} house is secure only with Lord {020107}. At this rate the {020104} house will...
+
+@35130
+...Understood! I will find our lord without fail and bring him back to {02010c01}!
+
+@35131
+So {020207} went after {020107}, who was soon found.
+
+@35132
+At last... I have found you...
+
+@35133
+Whatever you may say, {020207}, I have no intention of going back.
+
+@35134
+That will not do... The {020104} house still needs you, my lord...
+
+@35135
+{020207} pleaded desperately with {020107}. Several hours passed...
+
+@35136
+...Very well! If you insist so strongly, {020207}, I will return to {02010c01}.
+
+@35137
+Truly! You will reconsider? Then the {020104} house is secure.
+
+@35138
+But every retainer must submit a written oath of loyalty to me.
+
+@35139
+Nothing could be easier. Leave it to me.
+
+@35140
+In the end {020107} stayed on as lord of the province. After this affair, the retainers swore loyalty to {020107} more firmly than before...
+
+@35141
+One New Year... a banquet was held at {020101}'s mansion to celebrate, and {020201} was among the guests invited.
+
+@35142
+To be invited to such a banquet today is an honour I hardly...
+
+@35143
+Enough of stiff greetings! {020207}, drink, drink!
+
+@35144
+When the feast was at its height... {020107} had a retainer bring a great cup and set it before {020207}.
+
+@35145
+Uyy... *hic* How about it, {020207}? Won't you drink from this cup?
+
+@35146
+...... ...Lord {020107}, you jest...
+
+@35147
+Wh-what!? ...*hic* M-my sake... uyy... you s-say you can't drink it!?
+
+@35148
+N-no, not at all...
+
+@35149
+Very well! If you... *hic* can drain this dry, I'll give you anything you want!
+
+@35150
+Do you truly mean it?
+
+@35151
+Enough! ...uyy. I'm a samurai too. A samurai never goes back on his word!!
+
+@35152
+Then I should like to have your treasure, Lord {020107}, the great spear Nihongō...
+
+@35153
+Uyy... Aye, it's yours! Come on, *hic* drink!
+
+@35154
+Then...
+
+@35155
+Glug, glug... glug... glug, glug...
+
+@35156
+.........Ahhh...
+
+@35157
+......Lord {020107}, will this do?
+
+@35158
+Mm, splendid!! As promised, the Nihongō is yours!
+
+@35159
+Ha! I am most grateful!
+
+@35160
+The next day... {020107}, who had lost all memory from drinking too much, heard the tale from a retainer and hurried to {020207}'s mansion.
+
+@35161
+Forgive me, {020207}. That was only a jest over the sake.
+
+@35162
+You yourself said it, Lord {020107}: a samurai never goes back on his word. Was that a lie?
+
+@35163
+Mmmmm......
+
+@35164
+So {020201} won the famed spear Nihongō. {020207}'s mighty drinking was handed down to later ages in the folk song "Kuroda-bushi"...
+
+@35165
+{020101} had such gentle looks that one might take him for a woman. So {020207}, the lord he served, was forever making fun of him.
+
+@35166
+At its worst, one of {020207}'s close retainers even urinated on {020107} from the top of a tower.
+
+@35167
+Unable to bear {020207}'s conduct any longer, {020107} called on {020301}, his father-in-law...
+
+@35168
+Lord {020307}... I have completely lost all patience with Lord {020207}...
+
+@35169
+What has happened? Tell me.
+
+@35170
+Yes... The truth is...
+
+@35171
+...Hmm. That is indeed...
+
+@35172
+I mean to open Lord {020207}'s eyes. Will you lend me your aid?
+
+@35173
+Don't talk nonsense. Not that I cannot understand how you feel...
+
+@35174
+Grit your teeth and bear it.
+
+@35175
+Ah, my lord! So here you are.
+
+@35176
+You found me here, then. ...But what is it?
+
+@35177
+Yes. It seems that Lord {020107}'s younger brother, Lord Kyūsaku, has fallen ill.
+
+@35178
+What, Kyūsaku? That would be the Kyūsaku held hostage at {02020c01}?
+
+@35179
+The very same.
+
+@35180
+...Hm? What is it, {020107}? You look so grave.
+
+@35181
+...I have thought of something good. With that, I take my leave.
+
+@35182
+Hey, wait! Wait, {020107}!
+
+@35183
+Back at his seat, {020107} summoned a few retainers and had them ready long chests packed with arms and armour. Once ready, they set out at once for {02020c01}.
+
+@35184
+It was midnight when {020107}'s party reached {02020c01}.
+
+@35185
+Open the gate, open the gate! We have come to visit Kyūsaku, {020101}'s brother, on his sickbed!
+
+@35186
+Oh, is that so? I shall open it now.
+
+@35187
+My thanks for your trouble. (...It has worked.)
+
+@35188
+Right, listen. All of you, run about everywhere and raise the war cry.
+
+@35189
+I will go straight to Lord {020207}. Now, scatter!
+
+@35190
+Attaaaack!!
+
+@35190.1
+The enemy is attackiiing!
+
+@35190.2
+A night raaaid!
+
+@35191
+Meanwhile {020207}, thanks in part to the night's sake, lay in a dead sleep. Suddenly {020101} burst in, clad in armour.
+
+@35192
+W-waah! Wh-wh-who are you!
+
+@35193
+It is I, {020101}.
+
+@35194
+S-someone! Treason! A villain!
+
+@35195
+{020207} sprang up and tripped over something. It was the body of a page. {020207} was shaken all the more.
+
+@35196
+Eeeeek!!
+
+@35197
+How does it feel to have your castle seized by the retainer you mocked so often?
+
+@35198
+My lord! This is an age of war! There is no time to amuse yourself by mocking your retainers!
+
+@35199
+Enemies are not only without... They are within as well!
+
+@35200
+Never, ever forget that your careless words and deeds make enemies within your own house too!
+
+@35201
+......I-I see... It is just as you say. F-forgive me.
+
+@35202
+So {020101} seized {02020c01}, "the realm's stoutest castle", with barely a dozen men. This first made the world know {020107}, the "Zhuge Liang of our age"...
+
+@35203
+One day... Luis Frois, a missionary of the Society of Jesus, came to call on {020101}.
+
+@35204
+Lord {020107}, it is first time I meet you. I am called Luis Frois.
+
+@35205
+Frois, is it? State your business.
+
+@35206
+In your castle town, I wish you let me spread teaching of Deus.
+
+@35207
+Grant Frois's wish and permit the preaching of Christianity?
+
+@35208
+Very well! But tell me, what is that curious box beside you?
+
+@35209
+Yes, it is machine that measures time. I give it to Lord {020107}.
+
+@35210
+Here, let me see. .........?......?? .........???
+
+@35211
+Frois, how does one make this thing move?
+
+@35212
+On back of box is thing called screw. When you turn it...
+
+@35213
+Aye, it has indeed started moving, but...
+
+@35214
+......I don't understand it... Sorry, Frois, but take it back with you.
+
+@35215
+Oh, why is that?
+
+@35216
+I cannot fathom how the box works. I have no use for what I cannot understand.
+
+@35217
+Is that so......
+
+@35218
+Don't be downcast, Frois. I can't understand it, but it is amusing all the same.
+
+@35219
+Bring me something else amusing if you find it.
+
+@35220
+Yes. Thank you very much.
+
+@35221
+I do not trust the teachings of Jesus. Go home, go home.
+
+@35222
+Is that so...... It is a pity......
+
+@35223
+One day... Luis Frois, a missionary of the Society of Jesus, came to call on {020101}.
+
+@35224
+Lord {020107}, it is long time. It is Luis Frois.
+
+@35225
+Oh, Frois. It has been a long while. What brings you today?
+
+@35226
+Yes, I have brought this, wishing to present it to Lord {020107}.
+
+@35227
+?......What is this round object? It is painted blue and green and such...
+
+@35228
+This is what is called globe. It is map of this whole world.
+
+@35229
+A glo-be, you call it? Then where is my {02010c01} on it?
+
+@35230
+Lord {020107}... Japan, where Lord {020107} lives, is over here.
+
+@35231
+Let me see... Hm!? Wh-what!? This tiny little thing!? You say this is the Land of the Rising Sun!?
+
+@35232
+Yes... My homeland, Portugal, is on other side... here.
+
+@35233
+Hm? ...Wait a moment. If the earth is round like this, I'd fall off if I stood here.
+
+@35234
+No... You do not fall. The earth really is round. Some have sailed all around it in ships.
+
+@35235
+Is that so... If it is, then I can understand what you tell me.
+
+@35236
+Mm! Today was amusing! Tell me more such tales some time. I shall gratefully accept the globe.
+
+@35237
+I am also happy you are pleased. Now I take my leave.
+
+@35238
+You again... What brings you today?
+
+@35239
+Very well! But tell me, what is that round object beside you?
+
+@35240
+I have brought it to give to Lord {020107}.
+
+@35241
+It's cold today... Hm? Is that not {020107} there? What do you want?
+
+@35242
+My lord, you must be weary. How about easing your fatigue in the bath at my house?
+
+@35243
+Accept {020101}'s suggestion?
+
+@35244
+Ah, yes, the bath at your house was well spoken of among the clan. Right, I'll accept.
+
+@35245
+Then let us go to my house at once...
+
+@35246
+Oh! What a fine bath! Now, at once...
+
+@35247
+Please wait a moment. First let me see how hot the water is.
+
+@35248
+Uu... Be quick.
+
+@35249
+Hmm......
+
+@35250
+Hey! {020107}, hurry up!
+
+@35251
+Hm... That will do. The temperature is just right now.
+
+@35252
+Then take your time. I shall be by the stove.
+
+@35253
+Riiight, in I go!!
+
+@35254
+!.........!?......... C-c-cooold!! {020107}!!
+
+@35255
+Wah ha ha! How do you like a cold bath? Well then, farewell!
+
+@35256
+woman
+
+@35256.1
+man
+
+@35257
+...And so {020101} ran away from the {020204} clan. A {C35256} with a thorough love of mischief.
+
+@35258
+Oh, is that so... Wait, I won't be fooled by your pranks again!!
+
+@35259
+Tch, found out.
+
+@35260
+{020107}, what brings you today?
+
+@35261
+You must be tired from your endless duties. How about a game of go for a change?
+
+@35262
+Oh, I was just itching to play.
+
+@35263
+But first! Simply playing is no fun.
+
+@35264
+How about this: the winner gives the loser one flick with two fingers?
+
+@35265
+All right! All right, so bring out the go board, quickly!
+
+@35266
+Then let us begin...
+
+@35267
+...I concede. You are strong indeed, my lord. Now, do as you please.
+
+@35268
+Riiight, here I go.
+
+@35269
+Ow ow ow... My lord, will you play another game?
+
+@35270
+Aye, I'll play you as many times as you like.
+
+@35271
+...Hmm, I concede. {020107}, you are no mean player. Well, go ahead.
+
+@35272
+Heaven forbid! To strike my own lord would be disloyal!
+
+@35273
+What are you saying! Even in play, a rule agreed must be kept! Come, quickly!
+
+@35274
+Is that so... Then, forgive me...
+
+@35275
+Gwah!......
+
+@35276
+Wah ha ha! Well then, farewell!
+

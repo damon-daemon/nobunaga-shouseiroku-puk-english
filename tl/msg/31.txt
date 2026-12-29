@@ -1,0 +1,300 @@
+@31000
+Inaba Yōhen Temmoku
+
+@31001
+The most famous yōhen temmoku tea bowl, owned by the Inaba, lords of Yodo. Seven-hued stars float on its black inside. The Inaba later sold it to another house.
+
+@31002
+Haikatsugi Niji Temmoku
+
+@31003
+A famed bowl of the haikatsugi temmoku kind, so named as its pattern calls a rainbow to mind. From Yoshimasa's collection it passed to Tōdai-ji, Mitsui and Sakai.
+
+@31004
+Seiji Bakōhan
+
+@31005
+Celadon tea bowl said to be China's gift to Taira no Shigemori. Named for the six clamps on its crack, like locusts. Owned by Ashikaga Yoshimasa, the Suminokura and others.
+
+@31006
+Unkaku Hikita Tsutsu
+
+@31007
+Korean tea bowl in unkaku style, with four cranes and four chrysanthemum roundels. Named for its owner, Hikita Sōkan of Kyōto. Later passed to the Sakai of Wakasa.
+
+@31008
+Kaga Ido
+
+@31009
+Korean ō-Ido tea bowl, named for the Maeda of Kaga. Also called Shishi, "Lion", as the finest. With the Kizaemon and Hosokawa bowls, one of the three great Ido.
+
+@31010
+Mishima Oke
+
+@31011
+Korean tea bowl in Mishima style, named for its pail-like shape. Sen no Rikyū owned it; by way of his eldest son Dōan and others it came to the Owari Tokugawa.
+
+@31012
+Miyoshi Kofuki
+
+@31013
+A great famed Korean tea bowl, named for its dull white glaze. Owned by Miyoshi Chōkei, it passed through Hideyoshi, Kanamori Sōwa and others to the Mitsui.
+
+@31014
+Totoya Ibitsu Kōrai
+
+@31015
+A great famed Korean tea bowl, named for its warped, uneven Kōrai (Korean) shape. It passed by way of Kameya Einin and Furuta Oribe to the Asano of Aki.
+
+@31016
+Kuroraku Ōguro
+
+@31017
+Black Raku tea bowl by Chōjirō, one of Rikyū's seven bowls, named for its large size. From Sen no Rikyū it passed through several houses to the Kōnoike.
+
+@31018
+Akaraku Hayafune
+
+@31019
+Red Raku tea bowl by Chōjirō, one of Rikyū's seven. Named as Rikyū had it sent from Kyōto by fast boat for a tea gathering. It passed from him to Gamō Ujisato.
+
+@31020
+Shōka Jar
+
+@31021
+Leaf-tea jar made in south China, one of the three great jars with Matsushima and Mikazuki. It passed from Murata Jukō to Nobunaga, Hideyoshi and the Owari Tokugawa.
+
+@31022
+Matsushima Jar
+
+@31023
+Leaf-tea jar whose many knobs recall the scenic isles of Matsushima. Through the Miyoshi and Imai Sōkyū it was presented to Nobunaga, and burnt at Honnōji.
+
+@31024
+Mikazuki Jar
+
+@31025
+Leaf-tea jar with seven large knobs and a tilted shape, hence its name. By way of Ashikaga Yoshimasa and Miyoshi Yoshikata it reached Nobunaga and burnt at Honnōji.
+
+@31026
+Shijukkoku Jar
+
+@31027
+Leaf-tea jar, named as a retainer of Yoshimasa gave 40 koku of land for it. In Hideyoshi's day it was called the best in the realm, Mikazuki and Matsushima being lost.
+
+@31028
+Hashidate Jar
+
+@31029
+Leaf-tea jar holding seven kin. Found in Tango, it was named for the scenic Ama-no-Hashidate. Sen no Rikyū loved it for its air of quiet simplicity.
+
+@31030
+Tsukumo Nasu Caddy
+
+@31031
+The age's most famed tea caddy, "the wandering piece", named as Murata Jukō paid 99 kan for it. Asakura Sōteki, Matsunaga Hisahide and Nobunaga owned it.
+
+@31032
+Narashiba Katatsuki Caddy
+
+@31033
+Chinese katatsuki caddy, one of the three great ones. It went from Shimai Sōshitsu of Hakata to Akizuki Tanezane, who gave it to Hideyoshi in surrender. Now lost.
+
+@31034
+Nitta Katatsuki Caddy
+
+@31035
+Chinese katatsuki caddy, one of the three great ones. It passed from Murata Jukō to Miyoshi Masanaga, Ōtomo Sōrin, Nobunaga and Hideyoshi. A Tokugawa heirloom after Ōsaka.
+
+@31036
+Hatsuhana Katatsuki Caddy
+
+@31037
+Chinese katatsuki caddy, one of the three great ones, maybe once Yang Guifei's oil jar. Yoshimasa named it as no less elegant than Hatsuhana. Nobunaga and Hideyoshi owned it.
+
+@31038
+Kokushi Nasu Caddy
+
+@31039
+Chinese eggplant caddy, one of three great ones, named for its owners, the Kitabatake, governors of Ise. The tea master Shōkadō Shōjō later cherished it at Yawata.
+
+@31040
+Fuji Nasu Caddy
+
+@31041
+Chinese eggplant caddy, one of the three great ones, named as its stately form recalls Mount Fuji. By way of Yoshiteru and Hideyoshi it came to the Maeda of Kaga.
+
+@31042
+Jōō Nasu Caddy
+
+@31043
+Chinese eggplant caddy, named for its owner, the tea master Takeno Jōō. Also called Miotsukushi. A small amber caddy, counted among the four great eggplants.
+
+@31044
+Jukō Nasu Caddy
+
+@31045
+One of Jukō's famed pieces and of the four great eggplants. Takigawa Kazumasu asked Nobunaga for it as his reward and much lamented being refused. Burnt at Honnōji.
+
+@31046
+Nitari Nasu Caddy
+
+@31047
+Also called the Hundred-Kan Eggplant for its price, and so named for its likeness to the Tsukumo caddy, which cost 99 kan. Ōtomo Sōrin owned it.
+
+@31048
+Inaba Gourd
+
+@31049
+Chinese tea caddy, named for its owners, the Inaba of Yodo. Counted among the six great gourds. In the Meiji era it passed from them to Iwasaki Yanosuke.
+
+@31050
+Uesugi Gourd
+
+@31051
+Chinese tea caddy, one of the six great gourds, owned by Uesugi Kagekatsu. Also called the Ōuchi or Ōtomo Gourd after its owners. Later with the Kii Tokugawa.
+
+@31052
+Asakura Bunrin
+
+@31053
+A bunrin (apple-shaped) tea caddy, named for its owners, the Asakura of Echizen. Nobunaga gave it to Honnōji, after which it was called the Honnōji Bunrin.
+
+@31054
+Uchigumori Taikai Caddy
+
+@31055
+Chinese tea caddy. Black marks on persimmon glaze, like dark clouds, led Yoshimasa to name it. Via Hideyoshi, the Kyōgoku and others it came to the Tokugawa shoguns.
+
+@31056
+Osozakura Katatsuki Caddy
+
+@31057
+Chinese tea caddy, shown later than Hatsuhana, so Yoshimasa named it from a poem of the Kin'yōshū. It passed to the shoguns via Tōdō Takatora and Matsudaira Tadaakira.
+
+@31058
+Matsuya Katatsuki Caddy
+
+@31059
+Chinese katatsuki caddy, also called Matsumoto Katatsuki. Matsuya, a Nara lacquerer, had it from Murata Jukō. Many daimyo and rich men sought this famed piece in vain.
+
+@31060
+Hiragumo Kettle
+
+@31061
+So named as its flat shape calls to mind a crawling spider. They say Matsunaga Hisahide refused Nobunaga's demand for it, filled it with powder and blew himself up.
+
+@31062
+Ashiya Kettle
+
+@31063
+A kind of tea kettle: the name for those made at Ashiya, by the mouth of the Onga River in Chikuzen. The basic form, widely made until Kyōto kettles rose in Momoyama.
+
+@31064
+Otogoze Kettle
+
+@31065
+A kind of tea kettle; Otogoze means a plump-faced maiden, hence its rounded form. A few are on record, one owned by Nobunaga and later given to Shibata Katsuie.
+
+@31066
+Daikōdō Kettle
+
+@31067
+A kind of tea kettle, said to begin with an incense burner of Enryakuji on Mount Hiei turned to use. It bears the raised characters "Daikōdō" across its upper body.
+
+@31068
+Darumadō Kettle
+
+@31069
+A kind of tea kettle, born of an incense burner from a hall the monk Seigan built at Kōtō-in, Kyōto. Some bear the raised characters "Darumadō".
+
+@31070
+Seiji Ōuchi Vase
+
+@31071
+One of the most famous tubular vases of kinuta celadon, named for its owners, the Ōuchi of Suō. Its tube narrows toward the base, a very rare shape.
+
+@31072
+Onjōji Vase
+
+@31073
+Bamboo vase Sen no Rikyū cut from Nirayama bamboo in Izu on Hideyoshi's Odawara campaign, and gave to his son Shōan. Its slight leak was held to be its charm.
+
+@31074
+Yonaga Vase
+
+@31075
+Bamboo vase Sen no Rikyū made from Nirayama bamboo on Hideyoshi's Odawara campaign. He gave two others to his son and Hideyoshi, but loved and kept Yonaga.
+
+@31076
+Shakuhachi Vase
+
+@31077
+Bamboo vase Sen no Rikyū made from Nirayama bamboo on Hideyoshi's Odawara campaign, later given to Hideyoshi. They say he smashed it after Rikyū's suicide.
+
+@31078
+Kateki Vase
+
+@31079
+Boat-shaped hanging vase for the alcove. Two are famed: one Nobunaga owned, burnt at Honnōji, and one Akaneya Sōsa bought for 600 kan.
+
+@31080
+Seiji Chidori
+
+@31081
+Kinuta celadon incense burner of Hideyoshi's. They say the thief Ishikawa Goemon tried to steal it from Fushimi Castle, but the plover on its lid cried and he was caught.
+
+@31082
+Onikiri
+
+@31083
+Heirloom Minamoto blade said to be Yoshinaka's demon-slayer at Togakushi. Tokugawa Hidetada gave it to the Court when his daughter Masako wed Emperor Go-Mizunoo.
+
+@31084
+Onimaru
+
+@31085
+Sword handed down by the Hōjō regents of Kamakura. After their fall, Nitta Yoshisada, the Ashikaga, Nobunaga and Hideyoshi owned it, treasuring it as a peerless blade.
+
+@31086
+Kai no Kuni Gō
+
+@31087
+Work of Gō no Yoshihiro of Matsukura, Etchū. A Takeda heirloom, it went to Nobunaga after Katsuyori died at Mount Tenmoku, and is said to have gone later to Ieyasu.
+
+@31088
+Heshikiri
+
+@31089
+Nobunaga's sword. A tea attendant fled under a shelf, and Nobunaga "pressed and cut" him, shelf and all. It passed to Hideyoshi, then to Kuroda Nagamasa.
+
+@31090
+Myōhō Muramasa
+
+@31091
+Sword forged by Muramasa of Kuwana, Ise, on Nichiren's death day and inscribed with the Lotus Sutra's title. One of his finest, held by the Nabeshima of Hizen.
+
+@31092
+Sōzan Samonji
+
+@31093
+Sword Miyoshi Masanaga (Sōzan) gave Takeda Nobutora. Later Imagawa Yoshimoto's, hence Yoshimoto Samonji. Nobunaga won it at Okehazama and wore it himself.
+
+@31094
+Kagehide
+
+@31095
+Sword loved by Date Masamune. In Korea he cut down an enemy general, splitting the head in two and the saddle too; hence its nickname "Saddle Cleaver".
+
+@31096
+Yoshimitsu Honebami
+
+@31097
+Sword by Awataguchi Yoshimitsu of Kyōto. The Ōtomo gave it to the Ashikaga; via Matsunaga Hisahide it came back to them, then passed to Hideyoshi after Kyūshū.
+
+@31098
+Raikiri
+
+@31099
+Tachibana Dōsetsu's sword, first named Chidori. Struck by lightning, he slashed what seemed the thunder god with it and survived, and so renamed it.
+

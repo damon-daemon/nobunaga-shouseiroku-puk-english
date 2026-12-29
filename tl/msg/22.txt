@@ -1,0 +1,234 @@
+@22000
+Lord {020207}
+
+@22000.1
+Lord {020207}
+
+@22000.2
+Lord {020207}
+
+@22001
+There are no ronin in town.
+
+@22002
+No ronin has been chosen.
+
+@22003
+A warrior like {C22000} should not be left a ronin. Please, serve our house.
+
+@22003.1
+They say {C22000}'s valour rivals Benkei's. Please, use it to aid our lord.
+
+@22004
+A mind like {C22000} should not be left a ronin. Please, serve our house.
+
+@22004.1
+They say {C22000} rivals Zhuge Liang. Please, lend that wit to our lord.
+
+@22005
+{C22000}'s horsemanship is called the finest. Will you use it for the {020104} clan?
+
+@22005.1
+They say {C22000} can tame any wild horse. Please, use that skill to aid our lord.
+
+@22006
+{C22000}'s gunnery is called the finest. Will you use it for the {020104} clan?
+
+@22006.1
+They say {C22000} never misses. Please, use that gunnery to aid our lord.
+
+@22007
+Wars to come will need a navy. Lend me your strength, and let us build the {020104} fleet.
+
+@22007.1
+Life on land may not suit you, but please, aid our lord with {C22000}'s navy.
+
+@22008
+{020201}, will you not consider serving my lord, Lord {020301}?
+
+@22008.1
+I heard of {C22000} in town and came. Would you grant my lord an audience?
+
+@22008.2
+Have you no interest in the {020304} clan? If {C22000} wishes, I can put in a word.
+
+@22009
+Won't you work\nunder me?
+
+@22009.1
+I badly need {C22000}'s strength. Will you not help me?
+
+@22009.2
+To end this age of strife, we need {C22000}. Please, become my retainer.
+
+@22010
+I can hardly doubt a fellow ninja. I will serve Lord {020307}.
+
+@22010.1
+I can hardly doubt a fellow follower of tea. I will serve Lord {020307}.
+
+@22010.2
+I can hardly doubt one who walks the way of the sword. I will serve Lord {020307}.
+
+@22010.3
+I can hardly doubt one who serves the Buddha. I will serve Lord {020307}.
+
+@22010.4
+I can hardly doubt one who serves Deus. I will serve Lord {020307}.
+
+@22010.5
+I cannot refuse such a kind invitation. I shall become a retainer of the {020304}.
+
+@22010.6
+I have waited for this chance. I place my life in Lord {020301}'s hands.
+
+@22010.7
+I have long wished to serve Lord {020301}. I humbly ask to be accepted.
+
+@22011
+To think Lord {020201} came in person... I am deeply moved. I pledge lifelong loyalty.
+
+@22011.1
+Lord {020201}, you came yourself for one like me... I will surely live up to your hopes.
+
+@22011.2
+A warrior dies for one who knows his worth... Lord {020207}, my life is in your hands.
+
+@22012
+Fellow ninja or not, I cannot trust what {C22000} says.
+
+@22012.1
+I trust only the word of ninja. Kindly leave.
+
+@22013
+Follower of tea or not, I cannot trust what {C22000} says.
+
+@22013.1
+I do not trust the word of one ignorant of tea. Kindly leave.
+
+@22014
+Even from a seeker of the sword, I cannot trust what {C22000} says.
+
+@22014.1
+I do not trust one with no grasp of swordsmanship. Kindly leave.
+
+@22015
+Even from a servant of the Buddha, I cannot trust what {C22000} says.
+
+@22015.1
+The Buddha is my only master. Kindly leave.
+
+@22016
+Even from a servant of Deus, I cannot trust what {C22000} says.
+
+@22016.1
+Deus is my only master. Kindly leave.
+
+@22017
+They say Lord {020301} likes kickball better than arms. I will not serve such a man.
+
+@22017.1
+They say Lord {020301} cares only for sake and women. I will not serve such a man.
+
+@22017.2
+They say Lord {020301} is a fool of wild antics. I will not serve such a man.
+
+@22017.3
+They say Lord {020301} is an upstart of unknown birth. I will not serve such a man.
+
+@22017.4
+Lord {020301} is so ruthless they call him the Viper. I will not serve such a man.
+
+@22017.5
+They say Lord {020301} stole a retainer's wife. I will not serve such a man.
+
+@22017.6
+I cannot take as lord one who follows a foreign creed. Please leave.
+
+@22017.7
+Deus is my only master. Please leave.
+
+@22017.8
+I am no one's vassal. If you insist, I am a vassal of the sea... Kindly leave.
+
+@22017.9
+Please leave. I simply cannot trust a person like {020301}.
+
+@22017.10
+It is a kind offer, but I have no wish to serve anyone now.
+
+@22017.11
+Please go home. I have no plans to go out into the world for a while.
+
+@22018
+Serve {C22000}...? {C151}, Lord {020207}, you jest too much.
+
+@22018.1
+Please leave... Serve {C22000}? That is the one thing I cannot bring myself to do.
+
+@22018.2
+The {020304} clan is safe enough without me. Please leave...
+
+@22019
+{C154}, you accept? Then come with me to my lord at once.
+
+@22019.1
+I am much obliged. My lord will surely be glad to have {C22000} in service.
+
+@22019.2
+That's Lord {020201} for you. I knew you would give a good answer!
+
+@22020
+Your rewards depend on your deeds, {C22000}. Show your full strength!
+
+@22020.1
+How wonderful! I expect great things of {C22000}!
+
+@22020.2
+To have a great commander like {C22000} as our retainer... A true honour.
+
+@22021
+It pains me to let talent like {C22000} go to waste, but it can't be helped.
+
+@22021.1
+Pressing you further would be useless... Then I take my leave.
+
+@22021.2
+A pity, but it can't be helped... How shall I report this to my lord...
+
+@22022
+You will not serve our house? Perhaps I am not worthy enough...
+
+@22022.1
+I shall come again. I will call as many times as it takes to win {C22000}!
+
+@22022.2
+In time {C22000} may have a change of heart. Come and see me then.
+
+@22023
+There is no merchant in town.
+
+@22024
+You have no gold.
+
+@22025
+You cannot trade while surrounded by the enemy.
+
+@22026
+You have nothing to sell.
+
+@22027
+You cannot sell any more.
+
+@22028
+A clan that is an Enemy of the Court cannot trade.
+
+@22029
+Only castles under your control can be delegated.
+
+@22030
+You cannot attack a castle under your control.
+
+@22031
+Set the castle to attack\nbefore carrying this out.
+

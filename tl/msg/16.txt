@@ -1,0 +1,1074 @@
+@16000
+~
+
+@16000.1
+~
+
+@16001
+~
+
+@16001.1
+~
+
+@16001.2
+~
+
+@16001.3
+~
+
+@16001.4
+~
+
+@16001.5
+~
+
+@16002
+Everyone
+
+@16002.1
+Men
+
+@16002.2
+Men
+
+@16003
+ungrateful child
+
+@16003.1
+traitor
+
+@16004
+~
+
+@16004.1
+~
+
+@16004.2
+~
+
+@16004.3
+~
+
+@16004.4
+~
+
+@16004.5
+~
+
+@16004.6
+~
+
+@16005
+Oh!
+
+@16005.1
+Ah!
+
+@16006
+~
+
+@16006.1
+~
+
+@16007
+...Get them!
+
+@16007.1
+...Go!
+
+@16007.2
+...Attack!
+
+@16008
+...Fall back!
+
+@16008.1
+...Run!
+
+@16008.2
+...Curse you!
+
+@16009
+{C4}, don't think ill of me. There's no other way for me to survive!
+
+@16009.1
+I hate to take the goods of one who shares my {020104} blood... but it must be done. Attack!
+
+@16010
+Get them!
+
+@16010.1
+Get them!
+
+@16011
+Might get a meal out of this! Go!
+
+@16011.1
+Everyone! Seize {020207}'s goods, and bring heaven's wrath on {02020b03}, the enemy of Buddha!
+
+@16011.2
+{C16002}, attack! Take everything worth having!
+
+@16011.3
+{C151}, {020207} is hauling a fine load of goods... {C16010}
+
+@16011.4
+These are times of war. We must play the bandit. {C16002}, go!
+
+@16012
+{C4}! Since when do you play the bandit!
+
+@16012.1
+To think I share blood with one who has sunk to banditry... How utterly loathsome!
+
+@16013
+The {02010b01}'s
+
+@16013.1
+My lord's
+
+@16014
+Robbed by peasants... But the peasantry is the foundation of the land. I must endure...
+
+@16014.1
+A monk, playing the bandit... The world has come to a sorry end!
+
+@16014.2
+N-No good! Life comes first! {C16002}, run!
+
+@16014.3
+You dare attack me, knowing I am {020101}!
+
+@16014.4
+{C16013} precious goods... Curse you, {020207}...
+
+@16015
+How sad... Kin forced to fight because we serve different lords...
+
+@16015.1
+...Yet this too is the way of war. {C4}! Forgive me!
+
+@16016
+Don't you samurai go copyin' us! You stay out of this!
+
+@16016.1
+Everyone! Stop {020207}, and bring heaven's wrath on {02020b03}, the enemy of Buddha!
+
+@16016.2
+I take no joy in this, but such are these times of war... Don't think ill of me, {020207}!
+
+@16016.3
+{C151}, {020207} is working away without a care. {C16010}
+
+@16016.4
+These are times of war. The people must suffer, like it or not. {C16002}, go!
+
+@16017
+You {C16003}! One day I'll beat some sense into you!
+
+@16017.1
+What have you done...
+
+@16018
+I cannot make enemies of the peasants, the foundation of the land. For now, I must endure...
+
+@16018.1
+A monk, doing such a thing... The world has come to a sorry end!
+
+@16018.2
+{020207}... How dare you get in my way! I will not forget this!
+
+@16018.3
+I won't give up! One day, one day for sure, on this very land, I'll raise a splendid...
+
+@16018.4
+Falling on the defenceless... How low you have sunk, {020207}!
+
+@16019
+...Here I come, {020207}!
+
+@16019.1
+...Let's go, men!
+
+@16019.2
+{C16002}, attack!
+
+@16020
+my lord commands it
+
+@16021
+We'll show you what happens when you rile us folk! Come on, you samurai there!
+
+@16021.1
+Everyone! Crush {020207}'s army utterly, and deal them the Buddha's punishment!
+
+@16021.2
+I have no wish to fight our own people, but... {C16020}. It must be done. Attack!
+
+@16021.3
+You sham monk! This place is your grave. Chant your own prayers!
+
+@16021.4
+Gentlemen, our foe is the famed flower of the {020204} clan. Stay on your guard!
+
+@16021.5
+I shall see to it that no woman ever comes near that face of yours again. Have at you!
+
+@16021.6
+I have no wish to fight a woman, but... it must be done. Attack!
+
+@16021.7
+{C16002}! Fall behind me, and your shame will last for generations!
+
+@16021.8
+{020207}! I'll cast you to the bottom of hell... Are you ready!
+
+@16021.9
+{C16002}! Smash {020207}'s army to pieces!
+
+@16022
+...Here I am, {020207}!
+
+@16022.1
+...A worthy foe!
+
+@16022.2
+...Attack with all your might.
+
+@16023
+{C154}! So you are {020201}, who leads the mighty red-armoured troops! A worthy foe at last!
+
+@16024
+{C154}, peasants turning their spears on me... Has my lord made some mistake...
+
+@16024.1
+{C154}, my own people turn their spears on me... Has my rule gone wrong somewhere...
+
+@16025
+Turnin' spears on your own folk, are you, our fine lord! Don't blame us for what comes!
+
+@16025.1
+Everyone! Advance, and paradise awaits. Retreat, and it's hell! Onward!
+
+@16025.2
+What's that, you sham monk? This place is your grave. Chant your own prayers!
+
+@16025.3
+{C154}, is Lord {020207} my foe today? I could ask for no better!
+
+@16025.4
+Don't hold back just because I'm a woman! Come at me with all you have!
+
+@16025.5
+Challenged by a woman... How little they think of {020107}! I'll take you alive!
+
+@16025.6
+{C154}! That is the banner of the Yellow Hachiman! A worthy foe at last!!
+
+@16025.7
+What's that, {020207}! I'll turn the tables and cut you down!
+
+@16025.8
+Such big talk! You'll be whimpering later, {020207}!
+
+@16026
+...Hit their flank!
+
+@16026.1
+{C151}, your flank is open, {020207}! Caught off guard!
+
+@16026.2
+Attack! There's no better chance to win glory than now, with their flank exposed!
+
+@16027
+...Oh no!
+
+@16027.1
+Oh, oh no! {020207} has struck our flank!
+
+@16027.2
+To be caught in the flank... The blunder of a lifetime for {020107}!
+
+@16028
+~
+
+@16028.1
+~
+
+@16029
+...Strike their rear!
+
+@16029.1
+{C151}, we have their rear! {C16002}, seize your chance and win all the glory you can!
+
+@16029.2
+Fool, to show your back to the enemy, {020207}!
+
+@16029.3
+{020207}! From now on, you had better grow eyes in the back of your head!
+
+@16030
+...Oh no!
+
+@16030.1
+Oh, oh no! {020207} has got behind us!
+
+@16030.2
+To be taken from behind... The blunder of a lifetime for {020107}!
+
+@16031
+The fire seems to have died down.
+
+@16032
+The confusion seems to have passed.
+
+@16033
+They seem to have come to their senses.
+
+@16034
+They seem to have sobered up.
+
+@16035
+They seem to have come to their senses.
+
+@16036
+...Can't move...
+
+@16036.1
+Our rice is all gone... At this rate the men will only grow more restless...
+
+@16036.2
+No one can fight on an empty belly... Where is that transport unit...
+
+@16037
+...This is getting us nowhere...
+
+@16037.1
+W-Wait! {C16002}, don't run! Don't you dare run!
+
+@16037.2
+Hmm... Even {020107} cannot stop the men deserting...
+
+@16038
+{020101}'s {0215} has risen to {0216}.
+
+@16039
+{020101} has learnt "{0215}"
+
+@16040
+{020101} shook off {020201}'s pursuit.
+
+@16041
+{020101} was caught by {020201}.
+
+@16042
+We wiped out the army of {020101}, head of the {020104} clan.
+
+@16043
+We wiped out the army led by {020101}.
+
+@16044
+The army led by {020101} was wiped out.
+
+@16045
+We broke the morale of {020101}'s army.
+
+@16046
+{020101}'s army has lost all morale.
+
+@16047
+{020101} retreated from the field.
+
+@16048
+The battle ended without a result.
+
+@16049
+We wiped out {020101}'s headquarters.
+
+@16050
+{020101}'s headquarters was wiped out.
+
+@16051
+We have slain {020101}
+
+@16052
+{020101} has died in battle.
+
+@16053
+{020101} fell to {020201}'s attack and met a tragic end.
+
+@16054
+{020101} has withdrawn from {0215}.
+
+@16055
+{020101} failed to withdraw from {0215}.
+
+@16056
+With the surrender of {0215}, {020101} was let go.
+
+@16057
+{020101} has escaped from {0215}.
+
+@16058
+{020101} failed to escape from {0215}.
+
+@16059
+My {020104} Shinkage-ryū does not know the word defeat!! Prepare yourself, {020207}!
+
+@16059.1
+They call me the finest swordsman alive. Dodge my blade if you can! I'll cleave you in two!
+
+@16059.2
+I forged my deadly stroke wandering the provinces. Can you take it! Swallow Counter!!
+
+@16059.3
+My two-sword style has never known defeat. Can you evade it? Here I come, {020207}!!
+
+@16059.4
+They say flames leap from the tip of my sword. Taste my blade!!
+
+@16060
+Don't you go takin' us farmers lightly!
+
+@16060.1
+Swift as the wind, fierce as fire, fall upon the enemy!
+
+@16060.2
+See how a true warrior fights, and take the sight with you to the underworld!
+
+@16060.3
+Any wretch who stands in the way of my rule of the realm by force, I'll cut down!
+
+@16060.4
+Attaaack! Attaaaack!!
+
+@16060.5
+Everyone! Fortune lies with heaven, armour guards the breast, and glory is in your legs!
+
+@16060.6
+{C151}, you are still no match for me!
+
+@16060.7
+{C151}, Lord {020207}, ogling women on the field of battle? For shame!
+
+@16060.8
+{020107} will not be beaten by some woman!! Don't you dare take {020107} lightly!
+
+@16060.9
+Haaaaaah!
+
+@16060.10
+I'll show you the true strength of the {020104} army! Take this!!
+
+@16060.11
+I'll cut your lines to ribbons! Prepare yourself!
+
+@16061
+{020207}! Taste the power of the Muramasa, the blade said to bring harm on the {020204}!
+
+@16061.1
+To be cut down by so fine a blade is an honour! Die with an easy heart!
+
+@16061.2
+{020207}! This sword may be a curse to you, but to me it looks like the god of war!
+
+@16062
+Hey there, samurai! This ain't no time to be lookin' the other way!
+
+@16062.1
+Raaaaagh!! Attaaack!! Attaaaaaack!!!
+
+@16062.2
+The enemy is wavering! Now, press the attack!
+
+@16062.3
+An opening!
+
+@16062.4
+{020207}! The battlefield is no place to be looking the other way!
+
+@16063
+Though it be the way of these warring times... how sorrowful...
+
+@16063.1
+If I, who share your {020104} blood, am your foe, I have no regrets.
+
+@16064
+~
+
+@16064.1
+~
+
+@16064.2
+~
+
+@16064.3
+~
+
+@16064.4
+~
+
+@16064.5
+~
+
+@16065
+{C151}, go tell them my name in the next world.
+
+@16065.1
+{C16002}, attack! Show them the might of the {020104} army!
+
+@16065.2
+Now, press the attack! Let not one of {020207}'s men go home alive!
+
+@16065.3
+{C151}, rue the day you were born into the same age as me!
+
+@16066
+{020207}, there is no way out! Fall upon them!
+
+@16066.1
+Close in around them and crush them! Attack!
+
+@16066.2
+{020207} is a rat in a trap now! Crush them!
+
+@16067
+{C16002}, loose arrows! Rain them down on {020207}'s men!
+
+@16067.1
+{C151}, Lord {020207}, allow me to greet your men with bow and arrow.
+
+@16068
+Trampled under the hooves of so splendid a horse... You lucky wretches!!
+
+@16068.1
+Here we go, Matsukaze!! For a rabble like that, you and I alone are enough!
+
+@16068.2
+See how warrior and warhorse fight! Burn the sight into your eyes and take it to the grave!
+
+@16069
+{020207}... take this to the grave: burn my Fūrinkazan banner into your eyes.
+
+@16070
+{020207}! Feel the righteous wrath of Bishamonten, my guardian god!
+
+@16070.1
+You will regret in the next world that you stood in the way of {020101}!
+
+@16070.2
+{C16002}, charge! Scatter every foe who bars the way!
+
+@16070.3
+{020207}, take this with you to the underworld!
+
+@16070.4
+{C151}, I'll turn you to dust on the moor! {C16002}, follow me!
+
+@16071
+Behold the power of the gun, herald of a new age! First unit, forward! Fire!
+
+@16071.1
+Strolling out before me without a clue... Fire!
+
+@16071.2
+Not yet... Draw them in closer... Now, fire!
+
+@16071.3
+Coming to make targets of yourselves! {C16002}, shoot till the last bullet!
+
+@16071.4
+Let them have a storm of lead! Open fire!
+
+@16072
+I'll show you the might of our pride, the "Kunikuzushi"! Fire!
+
+@16072.1
+{C151}, I can just see {020207} in a panic! Fire!
+
+@16072.2
+This shot will herald our victory! Fire!
+
+@16072.3
+I'll put heart and soul into this one shot! Fire!
+
+@16073
+Blast, the cannon has broken! ...Do these Nanban things have so short a life...
+
+@16073.1
+The cannon broke already! Grr... It seems I've been sold a cheap piece of junk!
+
+@16074
+Oh! The ship is sinking! Curse you, {C8}! Well played... glub glub...
+
+@16074.1
+Aah! My... my ship is sinking... How can this be... gurgle...
+
+@16075
+Use {0215}. Is that all right?
+
+@16076
+There is no one to use {0215} on.
+
+@16077
+~
+
+@16077.1
+~
+
+@16078
+I've come to see that good-for-nothing {C7} today... You spineless coward!
+
+@16078.1
+Why, if it isn't {C7}... or should I say the greatest coward in the realm?
+
+@16079
+{020207} is spineless... I pity the men who serve such a useless weakling!
+
+@16079.1
+Come and get me, {C8}! ...Oh my, is your courage all talk? {C151}.
+
+@16079.2
+{C151}, {020207} is a coward... Too frightened of me to move, it seems!
+
+@16080
+~
+
+@16080.1
+~
+
+@16080.2
+~
+
+@16080.3
+~
+
+@16081
+Curse you, {C8}! Enough of your wagging tongue! Wash your neck and wait!
+
+@16081.1
+I'll tear that rotten tongue from your mouth! {C16002}, follow me!
+
+@16081.2
+I can bear it no longer... Trap or no trap, follow me, men!
+
+@16081.3
+Even if I fall into the enemy's trap, I will avenge this insult! ...Follow me!
+
+@16082
+{020101} fell for {020201}'s taunt.
+
+@16083
+Foolish {020207}! Taunting is your family trade... I know your every trick.
+
+@16083.1
+Spewing filthy abuse... {C8}! It's no use. Go home and try another day!
+
+@16083.2
+That's {020207}'s favourite taunt... I won't fall for such a trick!
+
+@16084
+~
+
+@16084.1
+~
+
+@16084.2
+~
+
+@16084.3
+~
+
+@16085
+Your lord doesn't care a fig for your lives. Don't die a dog's death.
+
+@16085.1
+When my men are angry, even I can't hold them back. Who knows what they'll do?
+
+@16085.2
+The homes of those who defy us will burn in crimson flames. Think of your families!
+
+@16086
+~
+
+@16086.1
+~
+
+@16087
+~
+
+@16088
+~
+
+@16088.1
+~
+
+@16088.2
+~
+
+@16089
+~
+
+@16089.1
+~
+
+@16090
+What
+
+@16090.1
+Argh
+
+@16091
+~
+
+@16091.1
+~
+
+@16092
+W-Wait! {C16002}, don't panic! Don't you panic!
+
+@16092.1
+Keep your heads! Why are you all so shaken? Do something!
+
+@16092.2
+They, they've got us! Like this we can't move at all...
+
+@16092.3
+Confusion at a time like this! Has heaven forsaken {020107}!
+
+@16092.4
+Confusion! At such a crucial time! Do something, quickly!
+
+@16093
+{020101} fell for {020201}'s confusion trick.
+
+@16094
+The confusion is spreading to other units.
+
+@16095
+{C151}, sorry, but not one man in my army would be fooled by the rumours of a {C8}
+
+@16095.1
+Fighting with your mouth instead of spear and sword? Coward! I'll tear out that tongue!
+
+@16095.2
+{020207} is nothing if not glib. Were you born mouth first, I wonder?
+
+@16095.3
+Hmm? Some {C8} seems to be saying something, but I can't hear a word of it.
+
+@16095.4
+They do say the weaker the dog, the louder it barks. Pay no heed, men, pay no heed.
+
+@16096
+Why, Lord {020207}, do take your ease and have a drink, sir.
+
+@16096.1
+Victory is surely yours now, Lord {020207}! Come, let's drink to it!
+
+@16096.2
+Lord {020207}, they say the local sake here is delicious. Come, come, have a cup.
+
+@16097
+*sigh*
+
+@16097.1
+*hic*
+
+@16098
+Zzz
+
+@16098.1
+*snore*
+
+@16099
+Sake in camp has its own charm. No ceremony, drink up... It goes to my head today... {C16097}
+
+@16099.1
+{C153}, so smooth, with no harshness at all... My body's going numb... Ah... ah...
+
+@16099.2
+...Delicious! The first mouthful of sake is the happiest moment... I feel sleepy... {C16098}...
+
+@16100
+{020101} fell for {020201}'s revel.
+
+@16101
+~
+
+@16101.1
+~
+
+@16102
+Too soon! We'll hold a feast after we have beaten {020207}!
+
+@16102.1
+I drink only the sake of my home. Sake from other lands is too foul to swallow!
+
+@16102.2
+...What an odd smell! So, you! You're one of {020207}'s men!
+
+@16103
+Chestooo!!!
+
+@16103.1
+Haaaaah!!!
+
+@16104
+~
+
+@16104.1
+~
+
+@16105
+{C16002}! Once more... once more, lend {020107} your strength! {C16103}
+
+@16105.1
+Win and it's paradise... lose and it's hell... Then there is but one road! {C16103}
+
+@16105.2
+{020107} holds all your lives now... Fight to your hearts' content! {C16103}
+
+@16106
+Phew... Honestly, what troublesome people you are.
+
+@16106.1
+{C154}, the men seem to have come to their senses...
+
+@16106.2
+Phew... Honestly, what a troublesome lot.
+
+@16106.3
+It seems the men have recovered. The real fight starts now!
+
+@16107
+The unit led by {020201} is back to normal.
+
+@16108
+Hmm, no effect. Is this the end...
+
+@16109
+Bring up the cannon! ...What!? It's broken!? Who on earth did this!
+
+@16109.1
+Hmm... Perhaps the Buddha is telling us not to rely on Nanban things.
+
+@16109.2
+Our army's precious cannon... So this is {020207}'s doing! Unforgivable!
+
+@16110
+{020101}'s cannon can no longer be used.
+
+@16111
+That was close... We very nearly had our cannon wrecked.
+
+@16111.1
+So this is {020207}'s doing! I'll make you food for this very cannon!
+
+@16111.2
+{C151}, so you did go for the cannon! Are you so afraid of it!
+
+@16112
+Take thiiis!
+
+@16112.1
+I'll wrap you in crimson flames!
+
+@16112.2
+I'll let you taste the fires of hell while you still live.
+
+@16112.3
+I'll turn the whole lot of you to charcoal! Prepare yourselves!
+
+@16113
+{C16005} Fires are breaking out everywhere... What am I to do...
+
+@16113.1
+...Ha! This is no time to stand gaping! Do something, quickly!
+
+@16113.2
+Someone! Put out this fire at once!
+
+@16114
+Fire has broken out in the unit led by {020101}.
+
+@16115
+a child of three with blackened teeth
+
+@16115.1
+a child of three with a beard
+
+@16116
+I always take the greatest care with fire. It's useless trying to burn my camp!
+
+@16116.1
+So you did use fire. I suppose {020207}'s head could think of nothing else. {C151}
+
+@16116.2
+Delighting in playing with fire... {020207} is just like {C16115}
+
+@16117
+Wait here. Is that all right?
+
+@16118
+Do you really want to retreat?
+
+@16119
+{C16002}, retreat! ...Dear me, not even time for a cup of tea...
+
+@16119.1
+I'll fall back for now, but I will surely send you to your grave!
+
+@16119.2
+{C16002}, we'll regroup! For now, fall back!
+
+@16119.3
+So this is the end... It galls me, but we withdraw. {C16002}, fall back!
+
+@16119.4
+As the ancients said, of all the thirty-six ploys, flight is best. There's no shame in it!
+
+@16119.5
+To avenge the many who died, I will beat you next time without fail... Fall back!
+
+@16119.6
+Life comes first. For now, we withdraw!
+
+@16120
+Delegate all units. Is that all right?
+
+@16121
+Cancel delegation for all units. Is that all right?
+
+@16122
+Hey! What are you doing! ...Gwaah! ...Curse it, {020207}'s assassin... Urk.
+
+@16122.1
+What! A spear from under my feet! T-Tricked... {020207}, you... filthy... Urk.
+
+@16122.2
+Ugh! What is this pain? ...A p-poisoned arrow! So {020207}... urgh...
+
+@16122.3
+Mm! A shady figure in black... {020207}'s assassin... S-So strong... Aagh!
+
+@16123
+Perish in the darkness
+
+@16123.1
+I bear Lord {020207} no grudge, but such are these times of war... I must take your life.
+
+@16123.2
+However tight your guard, it is powerless before our arts. Prepare yourself.
+
+@16124
+Aah!
+
+@16124.1
+Guh!
+
+@16124.2
+Gubh!
+
+@16124.3
+Gwah!
+
+@16124.4
+Agh!
+
+@16124.5
+Ugh!
+
+@16124.6
+Gyah!
+
+@16124.7
+Urgh!
+
+@16124.8
+Aah!
+
+@16124.9
+Gueh!
+
+@16124.10
+Aghh!
+
+@16125
+War is a foolish business indeed... {C16124}
+
+@16125.1
+I was a great fool to stand against {020207}... {C16124}
+
+@16125.2
+Next time, may I be born in an age without war... {C16124}
+
+@16126
+~
+
+@16127
+{C4}, let your head help me rise in the world.
+
+@16127.1
+So {020201} too has joined the ranks of the dead... How fleeting this world is...
+
+@16128
+{C16124}... S-So this is... the power of a Tanegashima gun...
+
+@16128.1
+{C16124}... T-To think my dream... would end... like this...
+
+@16128.2
+{C16124}... Am I... am I going to die here...
+
+@16129
+~
+
+@16129.1
+~
+
+@16129.2
+~
+
+@16130
+Ah
+
+@16130.1
+Hmph
+
+@16131
+W-We're done for, we are! I'm runnin' for it!
+
+@16131.1
+At this rate I can't command the men. We must regroup. We pull back for now!
+
+@16131.2
+{C16130}... It seems the enemy was a cut above us... {C16002}! Retreat!
+
+@16131.3
+If I, the supreme commander, am slain, all is lost. Retreat!
+
+@16132
+Set fire to which unit?
+
+@16133
+Lord {020101}, give your orders to %s
+
+@16134
+Attack which unit?
+
+@16135
+Confuse which unit?
+
+@16136
+Move where?
+
+@16137
+{C151}, you fool! The one you just felled was my double!
+
+@16137.1
+Sacrifice is part of these warring times, yet... a lone shadow, and I let him die...
+
+@16137.2
+{C16002}! Have no fear! That was my double. {020101} is still alive and well.
+

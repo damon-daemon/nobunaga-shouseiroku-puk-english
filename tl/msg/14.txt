@@ -1,0 +1,102 @@
+@14000
+Famed far and wide for great beauty.
+
+@14000.1
+Renowned in the region for quick wits.
+
+@14000.2
+Said to have been a gentle, demure princess.
+
+@14001
+{020107} {021a}-????
+
+@14002
+Adopted daughter of {020201}. Grew up wholly cherished by the adoptive father.\n{C14000}
+
+@14002.1
+Daughter of {020201}. Grew up wholly cherished by her father.\n{C14000}
+
+@14003
+Had her father's cunning and valour.
+
+@14003.1
+Inherited both wits and courage from her father.
+
+@14003.2
+Had a flair for politics and ran the affairs of the {020104} clan.
+
+@14003.3
+Bold as any man, often led an army into battle.
+
+@14003.4
+Supported her father with a wealth of clever schemes.
+
+@14003.5
+Had all the makings of a general, and excelled at archery.
+
+@14003.6
+One of the finest riders in the clan.
+
+@14003.7
+A master of firearms, the best shot in the whole clan.
+
+@14003.8
+As a ship's captain, ruled over the rough men of the sea.
+
+@14003.9
+Served as her father's right hand in many lands.
+
+@14004
+{020107} {021a}-????
+
+@14005
+Adopted daughter of {020201}. Led an army at her adoptive father's request.\n{C14003}
+
+@14005.1
+Daughter of {020201}. Led an army at her father's request.\n{C14003}
+
+@14006
+Said to have been treasured by the {020304} clan.
+
+@14006.1
+Said to have lived in harmony with {020307}.
+
+@14006.2
+Ran the {020304} household and supported {020307} from behind the scenes.
+
+@14007
+{020107} {021a}-????
+
+@14008
+Adopted daughter of {020201}. Married {020301}.\n{C14006}
+
+@14008.1
+Daughter of {020201}. Married {020301}.\n{C14006}
+
+@14009
+{020107} ????-????
+
+@14010
+Ringleader of an uprising. Angry at the age of strife, roused the nearby peasants and rose in revolt.
+
+@14011
+{020107} ????-????
+
+@14012
+Ringleader of an uprising. Angry at the age of strife, roused the nearby peasants and rose in revolt.
+
+@14013
+Said to be one of the finest marksmen among the Honganji temple officials.
+
+@14014
+{020107} ????-????
+
+@14015
+A Honganji temple official. Answered the call of the chief abbot, {020207}, and raised an Ikkō uprising.\n{C14013}
+
+@14016
+{020107} ????-????
+
+@14017
+A Honganji temple official. Answered the call of the chief abbot, {020207}, and raised an Ikkō uprising.\n{C14013}
+

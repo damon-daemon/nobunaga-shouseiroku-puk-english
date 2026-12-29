@@ -1,0 +1,252 @@
+@30000
+Utsu Castle
+
+@30001
+Flatland castle at Kagoshima, Satsuma. Built by Shimazu Takahisa to replace Shimizu Castle after he won the succession feud. Shimazu seat until Tsurumaru Castle.
+
+@30002
+Saga Castle
+
+@30003
+Flatland castle in Hizen, built by Nabeshima Naoshige on the site of Muranaka, the Ryūzōji seat. Had a five-storey keep; stone walls to north and west, moats and earthworks.
+
+@30004
+Tachibanayama Castle
+
+@30005
+Mountain castle in Chikuzen, built by Ōtomo Sadatoshi in the Nanbokuchō era. Near Hakata, it was fought over by Ōtomo and Mōri. Abandoned after Hideyoshi took Kyūshū.
+
+@30006
+Funai Castle
+
+@30007
+Flatland castle at Ōita, Bungo, also called Niage Castle. Toyotomi retainer Fukuhara Nagataka built it over 3 years from 1597. Sea to the north, moats on the other sides.
+
+@30008
+Yamaguchi Castle
+
+@30009
+Flatland castle in Suō, built late in the shogunate by Mōri Takachika of Chōshū. Replacing Hagi as seat of the domain, it led the anti-shogunate cause until the Restoration.
+
+@30010
+Yuzuki Castle
+
+@30011
+Mountain castle at Matsuyama, Iyo, built by the Kōno in the Nanbokuchō era. Kobayakawa Takakage besieged and took it in Hideyoshi's 1585 Shikoku invasion. Abandoned 1602.
+
+@30012
+Okō Castle
+
+@30013
+Castle in Tosa, seat of the Chōsokabe. The 11th head, Nobuyoshi, rebuilt it as a true mountain castle. Abandoned when the 21st head, Motochika, moved to Urado.
+
+@30014
+Yoshida-Kōriyama Castle
+
+@30015
+Mountain castle in Aki, the Mōri seat. In 1540, besieged by 30,000 Amago troops, Motonari held out with 8,000 and drove them off. Razed once Hiroshima Castle was done.
+
+@30016
+Okayama Castle
+
+@30017
+Hill castle in west Bizen, taken from the Kanamitsu by Ukita Naoie, who made it his seat. Its black keep, modelled on Azuchi, earned it the name Crow Castle.
+
+@30018
+Shōzui Castle
+
+@30019
+Castle near the Yoshino River in east Awa, built by the Hosokawa in 1339. It thrived as the heart of Awa under Miyoshi Yoshikata. Fell to Chōsokabe Motochika.
+
+@30020
+Gassan-Toda Castle
+
+@30021
+Mountain castle in Izumo, seat of the Amago, strong enough to repel a great Ōuchi army. Lost to Mōri Motonari's scheming. Abandoned after Sekigahara.
+
+@30022
+Himeji Castle
+
+@30023
+Hill castle in Harima, also called White Egret Castle. Built in the Nanbokuchō era, later Hashiba Hideyoshi's seat. The surviving castle is Ikeda Terumasa's work.
+
+@30024
+Saika Castle
+
+@30025
+Mountain castle in Kii, base of the Saika league of the Suzuki, Tsuchihashi and others. Under Suzuki Magoichi, its fine gunners joined the Honganji against Oda Nobunaga.
+
+@30026
+Tottori Castle
+
+@30027
+Mountain castle in Inaba, seat of the Yamana. Its 1581 siege by Hashiba Hideyoshi is known as the "Starving of Tottori". The Ikeda held it after the Toyotomi fell.
+
+@30028
+Ōsaka Castle
+
+@30029
+Great flatland castle in Settsu, built by Hideyoshi on the site of the Ishiyama Honganji. Centre of Toyotomi rule. It fell to Tokugawa Ieyasu in the Ōsaka campaign.
+
+@30030
+Nijō Castle
+
+@30031
+Castle in Kyōto, seat of the 15th shogun, Ashikaga Yoshiaki. In 1573 he rose against Oda Nobunaga and held out here; it soon fell, ending the Muromachi shogunate.
+
+@30032
+Takebeyama Castle
+
+@30033
+Mountain castle in Tango. Isshiki Mitsunori, made Constable of Tango by Ashikaga Yoshimitsu, is said to be its first lord. Isshiki seat until Nobunaga destroyed them.
+
+@30034
+Kannonji Castle
+
+@30035
+Mountain castle east of Lake Biwa in Ōmi, seat of the Rokkaku, with over 100 baileys besides the main one. It resisted Oda Nobunaga, was attacked and fell.
+
+@30036
+Odani Castle
+
+@30037
+Mountain castle in Ōmi, seat of the Azai, at a key spot by Mount Ibuki, Lake Biwa and the Hokkoku Road. Fell to Oda Nobunaga's attack in 1573.
+
+@30038
+Nagoya Castle
+
+@30039
+Flatland castle in Owari, built by the Imagawa as an outpost, later Oda Nobuhide's seat. Known as Nobunaga's birthplace. Abandoned when Nobunaga moved to Kiyosu.
+
+@30040
+Inabayama Castle
+
+@30041
+Mountain castle in south Mino, built in the Kamakura era on the steeps of Mount Kinka by the Nagara River. Seat of the Saitō, Toki elders; Saitō Dōsan later seized it.
+
+@30042
+Ichijōdani Castle
+
+@30043
+Castle in Echizen, seat of the Asakura, with a town in the valley. Home to many men of culture, it was called the Little Kyōto of Hokuriku. Abandoned when the clan fell.
+
+@30044
+Hamamatsu Castle
+
+@30045
+Hill castle in Tōtōmi, built by Tokugawa Ieyasu as his seat. After Sekigahara, mostly kin lords held it; so many rose to high office that daimyo longed to be posted there.
+
+@30046
+Oyama Castle
+
+@30047
+Flatland castle in Kaga, also called Oyama Gobō or Kanazawa Midō. Ikkō stronghold and centre of their arms, rule and trade. Fell to Shibata Katsuie's army in 1580.
+
+@30048
+Sunpu Castle
+
+@30049
+Flatland castle in west Suruga, seat of the Imagawa, Constables of Suruga. Passed to the Takeda when they fell. Tokugawa Ieyasu entered in 1582 and later retired there.
+
+@30050
+Toyama Castle
+
+@30051
+Flatland castle in Etchū, seat of the Jinbō. Ringed by the Jinzū River and others, it seemed to float and was called the Floating Castle. Later seat of the Toyama Maeda.
+
+@30052
+Fukashi Castle
+
+@30053
+Flatland castle in Shinano, built in 1504 and later a Takeda base. Ogasawara Sadayoshi renamed it Matsumoto Castle, and Ishikawa Kazumasa built the surviving keep.
+
+@30054
+Tsutsujigasaki Castle
+
+@30055
+Manor in Kai, built in 1519 as a residence by Takeda Nobutora, Constable of Kai, with Yōgaisan Castle behind it as a refuge. Katsuyori moved the seat to Shinpu Castle.
+
+@30056
+Odawara Castle
+
+@30057
+Flatland castle in Sagami, seat of the Hōjō. A vast fortress-city that took in the town, it boasted of being impregnable, but surrendered to Hideyoshi's siege.
+
+@30058
+Kaizu Castle
+
+@30059
+Hill castle near Kawanakajima, north Shinano. Built in 1560 by Yamamoto Kansuke on Takeda Shingen's order as a base against the Uesugi. Kōsaka Masanobu held it.
+
+@30060
+Minowa Castle
+
+@30061
+Hill castle in central Kōzuke, seat of the Nagano, a local clan. It fell to Takeda Shingen and became his base for advancing into Kantō. Naitō Masatoyo held it.
+
+@30062
+Kawagoe Castle
+
+@30063
+Flatland castle in Musashi, built by Ōta Dōkan. Seat of the Ōgigayatsu Uesugi, later Hōjō. Scene of the Kawagoe night battle, one of the three great ones of the age.
+
+@30064
+Kasugayama Castle
+
+@30065
+Mountain castle in west Echigo, seat of the Uesugi (Nagao). Its town is said to have held 50,000 under Kenshin. The Hori took it when the Uesugi left for Aizu.
+
+@30066
+Mito Castle
+
+@30067
+Flatland stronghold in Hitachi, hemmed by marsh and rivers north and south. Seat of the Edo, then the Satake; after Sekigahara, of the Mito Tokugawa.
+
+@30068
+Shibata Castle
+
+@30069
+Hill castle in Echigo, seat of the Shibata, a local clan. In 1581 its head Shigeie turned on Uesugi Kagekatsu; it was attacked and fell. The Mizoguchi took it in 1598.
+
+@30070
+Kurokawa Castle
+
+@30071
+Flatland castle in southwest Mutsu, seat of the Ashina. Date Masamune took it after Suriagehara, but Hideyoshi seized it. Gamō Ujisato rebuilt it as Tsuruga Castle.
+
+@30072
+Yamagata Castle
+
+@30073
+Hill castle in Dewa, built by Shiba Kaneyori in the Nanbokuchō era. His heirs took the name Mogami and held it. When they lost their fief, Tokugawa vassals moved in.
+
+@30074
+Iwadeyama Castle
+
+@30075
+Mountain castle in central Mutsu, said to be built by the Ujiie, Ōsaki retainers. Empty after the Ōsaki fell. In 1591 Date Masamune moved from Yonezawa and rebuilt it.
+
+@30076
+Kubota Castle
+
+@30077
+Flatland castle in Dewa, built by Satake Yoshinobu after his fief was cut for siding with the West. Deference to the shogunate and poverty left it no keep or stone walls.
+
+@30078
+Sannohe Castle
+
+@30079
+Mutsu's strongest mountain castle. After a retainer's arson burnt the hall in 1538, Nanbu Harumasa built this as his seat. A deputy held it after the move to Morioka.
+
+@30080
+Azuchi Castle
+
+@30081
+Hill castle on the east shore of Lake Biwa, Ōmi, built by Oda Nobunaga. Its splendid keep was famed even in Europe, but was burnt in the turmoil of Honnōji.
+
+@30082
+Gifu Castle
+
+@30083
+Mountain castle in Mino. In 1567 Oda Nobunaga took Inabayama, moved here and renamed it after a Chinese tale. It fell in the Sekigahara war and was razed.
+

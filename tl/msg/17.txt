@@ -1,0 +1,516 @@
+@17000
+Strike off my head
+
+@17000.1
+Strike off my head
+
+@17000.2
+Strike off my head
+
+@17000.3
+Cut me down
+
+@17001
+Guh!
+
+@17001.1
+Gubh!
+
+@17001.2
+Gwah!
+
+@17001.3
+Agh!
+
+@17001.4
+Ugh!
+
+@17001.5
+Gyah!
+
+@17001.6
+Urgh!
+
+@17001.7
+Aah!
+
+@17001.8
+Gueh!
+
+@17001.9
+Aghh!
+
+@17002
+some fifty years
+
+@17002.1
+some forty years
+
+@17002.2
+some thirty years
+
+@17002.3
+some twenty years
+
+@17002.4
+some ten years
+
+@17002.5
+a mere few years
+
+@17003
+~
+
+@17003.1
+~
+
+@17004
+~
+
+@17004.1
+~
+
+@17004.2
+~
+
+@17004.3
+~
+
+@17004.4
+~
+
+@17004.5
+~
+
+@17005
+To think, {C7}, that you and I would come face to face like this...
+
+@17005.1
+If you think me a stain on the {020204} name, then say no more. {C17000}...
+
+@17005.2
+What is it, {C7}? Did you not come to laugh at your own {C1}?
+
+@17005.3
+I, your {C1}, ask one last thing. {C4}, let it be your own hand that cuts me down.
+
+@17005.4
+Though we share the same blood, show no mercy. Deal with me as you see fit.
+
+@17006
+{C7}, if you too were a woman, you would understand how I feel...
+
+@17006.1
+So pleased with yourself for capturing a woman... What a small-minded man you are.
+
+@17007
+Taken captive by a woman... I, {020107}, have truly fallen low...
+
+@17007.1
+A prisoner of the likes of the {020204}... I, {020107}, shall never live this down...
+
+@17007.2
+I have nothing to say. Be quick about it. {C17000}...
+
+@17007.3
+... I am in no mood to speak of anything now...
+
+@17007.4
+What are you waiting for, {020207}!? Boil me or roast me, do as you please!
+
+@17007.5
+It seems my fortunes in war have run out at last...
+
+@17007.6
+That I, {020107}, should suffer the shame of bonds... I know not whether to rage or weep.
+
+@17007.7
+I do not fear the blade... But before that, will you not let me wash my face?
+
+@17007.8
+Make this lifeless body of mine a feat to boast of for ages. Come, be quick!
+
+@17007.9
+I would sooner die than live on in disgrace. Quickly! {C17000}!
+
+@17007.10
+Hah... Laugh if you will. The same fate will soon be yours!
+
+@17008
+{C7}... Do you truly think that I would ever serve you?
+
+@17008.1
+{C151}! You are as soft as ever, {C7}. You will never take the realm like that.
+
+@17008.2
+Why do you hesitate, {C7}? I ask no mercy. {C17000}!
+
+@17008.3
+That you and I, {C4}, cannot live under the same sky... it must be fate...
+
+@17008.4
+How could I show my face now, {C4}, and serve you after all that?
+
+@17009
+Show me no mercy. I have no wish for pity such as this.
+
+@17009.1
+Woman I may have been born, but I am resolved to die as a warrior should.
+
+@17010
+Absurd... I have not the slightest wish to serve a {C8}.
+
+@17010.1
+There is nothing I hate so much as being made to stand beneath another...
+
+@17010.2
+Me, your vassal? {C151}! Why, my navel could boil tea from laughing!
+
+@17010.3
+I, {020107}, once aspired to rule the realm. I can never again take another house's pay.
+
+@17010.4
+{C17000}. I have lost all wish to go on living...
+
+@17011
+He who seeks the realm must spare no thought for parent or child!
+
+@17011.1
+There are limits to insolence! Did you think that I would serve a woman!?
+
+@17011.2
+I could never bring myself to take a stipend from the {020204}...
+
+@17011.3
+The ancients said a loyal vassal does not serve two lords. Did you not know?
+
+@17011.4
+What drivel, you {C8}. I have no wish to serve the likes of you.
+
+@17011.5
+I must refuse... Even I have my pride.
+
+@17011.6
+As there are not two suns in the sky, so I can have but one lord.
+
+@17011.7
+I will not live to bear the shame of a captive... Quickly! {C17000}...
+
+@17011.8
+If I alone survived here, I could never face those who died in battle.
+
+@17011.9
+I wish to be the Boyi and Shuqi of Japan, who starved sooner than serve a new lord...
+
+@17011.10
+The flower of a warrior is never so beautiful as when it falls.
+
+@17011.11
+Lord {020207}, you are a warrior too. Let me, {020107}, stay loyal to the end.
+
+@17012
+You are soft, {C7}. Ha ha... my eyes are running like a nose... ha ha...
+
+@17012.1
+{C7}... you have my thanks. But I shall not hold back in the slightest hereafter!
+
+@17012.2
+It galls me, but this time your {C1} has lost... I will not lose the next!
+
+@17012.3
+Some day, {C7}, that kindness of yours will surely be the death of you!
+
+@17012.4
+You tell me to flee? ...That you, {C7}, should say such a thing...
+
+@17013
+May we meet again some day on the field of battle. Farewell, then...
+
+@17013.1
+For today, I shall offer you my thanks. Farewell, then...
+
+@17014
+To be shown mercy by a woman... What a wretched man I am...
+
+@17014.1
+Soft, {020207}, too soft... That softness will cost you your life one day!
+
+@17014.2
+I am grateful... By the way, could you find me a horse for my journey back?
+
+@17014.3
+{020201}... it seems you are not the ruffian that rumour makes you...
+
+@17014.4
+Lord {020204} understands a warrior's heart, it seems. My thanks... Farewell!
+
+@17014.5
+Lord {020204} appears to be a person of no small mettle... Farewell!
+
+@17014.6
+... I will not thank you. I will not, I tell you...
+
+@17014.7
+...Farewell, Lord {020207}! May we cross swords again on the field some day!
+
+@17014.8
+Next time it will be your turn to suffer the shame of bonds, {C7}. Be ready!
+
+@17014.9
+For today, {C7}, I shall accept your mercy.
+
+@17014.10
+I had no wish to live on in disgrace, but... I take my leave...
+
+@17015
+{020101} was released.
+
+@17016
+{C7}! I shall be waiting for you in the world below... {C17001}
+
+@17016.1
+To be cut down by your own hand, {C7}... I am grateful... {C17001}
+
+@17016.2
+I shall return as a vengeful spirit and haunt you to death, {C7}... {C17001}
+
+@17016.3
+{C7}... I leave the rest in your hands... {C17001}
+
+@17016.4
+I shall be watching all you do from beneath the grass, {C7}... {C17001}
+
+@17017
+If it is by another woman's hand, I have no regrets... Ah...
+
+@17017.1
+When I am born again, I wish to be born a woman once more... Ah...
+
+@17018
+It seems even the three arrows were no match for you... {C17001}
+
+@17018.1
+The lesson of a million hearts as one was powerless before you... {C17001}
+
+@17019
+A man's fifty years, set against the life of heaven, are but a dream, an illusion... {C17001}
+
+@17019.1
+I fall as the dew, I vanish as the dew. Such has been my life... {C17001}
+
+@17019.2
+Only the Taira could destroy the Taira. Only {020107} could destroy {020107}... {C17001}
+
+@17019.3
+One who serves a great cause holds life dear until the very blade falls... {C17001}
+
+@17019.4
+Mine was a life without rest. Next time, I would live as carefree as a sparrow... {C17001}
+
+@17019.5
+I have found that the way of the warrior lies in dying... {C17001}
+
+@17019.6
+I ask but one thing: sink my remains to the bottom of Lake Suwa... {C17001}
+
+@17019.7
+A life's glory is but a cup of sake; {020110} years, one drunken dream... {C17001}
+
+@17019.8
+Through {020110} years of turmoil, neither self nor other. All is emptiness... {C17001}
+
+@17019.9
+The beach at Ishikawa may run out of sand, but the world will never run out of thieves... {C17001}
+
+@17019.10
+Loyalty and treason share one gate. My dream of {020110} years returns to the source... {C17001}
+
+@17019.11
+Cut down by a woman... Well, such is life too, I suppose... {C17001}
+
+@17019.12
+Somehow all around me looks so clear... How strange... {C17001}
+
+@17019.13
+Is it paradise I am bound for, or hell...? I wonder which... {C17001}
+
+@17019.14
+Behold how a true warrior meets death! Ngh... {C17001}...
+
+@17019.15
+Even the insect that has settled on my face now seems strangely dear... {C17001}
+
+@17019.16
+...It was a bloodstained road after all... and now it too comes to an e... {C17001}
+
+@17019.17
+All of you! I shall be joining you this very moment... {C17001}
+
+@17019.18
+Hah... {C17002} spent riding from field to field... It was like a dre... {C17001}
+
+@17019.19
+Yes, death on the battlefield suits me best. {C151}... {C17001}
+
+@17019.20
+Thanks to you, {C7}, I have not missed my place to die. You have my thanks... {C17001}
+
+@17019.21
+Cut off my head, the head of {020107}! Fail to take the realm, and I shall haunt you... {C17001}
+
+@17020
+{020101} was executed by {020201}.
+
+@17021
+The uprising was put down.
+
+@17022
+{C154}, {C7}... Will you truly forget all that has passed between us?
+
+@17022.1
+{C7}, from this day I am your faithful follower!
+
+@17022.2
+It seems I misjudged you, {C7}. I am ashamed of my own folly...
+
+@17022.3
+...That the two of us should meet again like this... Perhaps it is fate...
+
+@17022.4
+...I understand! For you, {C4}, I shall work with all my might!
+
+@17023
+...Let us build together a world where women need not labour as warriors!
+
+@17023.1
+...I have no choice. For Lord {020207}, I shall offer up this life...
+
+@17024
+To serve under a woman is not what I wished, but there seems no help for it.
+
+@17024.1
+...Very well... Now that it has come to this, there is no other way...
+
+@17024.2
+I shall cast off the past and give my all for the {020204}...
+
+@17024.3
+I had already given up this life... So I entrust it to my lord of {020204}.
+
+@17024.4
+I fret for the family I left at home, but as things stand, it cannot be helped.
+
+@17024.5
+So be it... Now that is settled, some food, please... I am dying of hunger...
+
+@17024.6
+If you will have one who failed to die, I shall gladly be of service.
+
+@17024.7
+...Though I be branded a traitor, for now I shall live on...
+
+@17024.8
+...You have won my heart, {C7}! For you, no toil shall be too humble!
+
+@17024.9
+To join the retainers of the {020204}, renowned throughout the realm... What an honour.
+
+@17024.10
+Now that it has come to this, so be it... I shall lend my strength to your dream, {C7}.
+
+@17025
+{020101} has joined the {020204} clan.
+
+@17026
+He who seeks the realm must spare no thought for parent or child!
+
+@17026.1
+There are limits to insolence! Did you think that I would serve a woman!?
+
+@17026.2
+I could never bring myself to take a stipend from the {020204}...
+
+@17026.3
+The ancients said a loyal vassal does not serve two lords. Did you not know?
+
+@17026.4
+What drivel, you {C8}. I have no wish to serve the likes of you.
+
+@17026.5
+I must refuse... Even I have my pride.
+
+@17026.6
+As there are not two suns in the sky, so I can have but one lord.
+
+@17026.7
+I will not live to bear the shame of a captive... Quickly! {C17000}...
+
+@17026.8
+I wish to be the Boyi and Shuqi of Japan, who starved sooner than serve a new lord...
+
+@17026.9
+The flower of a warrior is never so beautiful as when it falls.
+
+@17026.10
+Lord {020207}, you are a warrior too. Let me, {020107}, stay loyal to the end.
+
+@17027
+A man's fifty years, set against the life of heaven, are but a dream, an illusion... {C17001}
+
+@17027.1
+I fall as the dew, I vanish as the dew. Such has been my life... {C17001}
+
+@17027.2
+Only the Taira could destroy the Taira. Only {020107} could destroy {020107}... {C17001}
+
+@17027.3
+One who serves a great cause holds life dear until the very blade falls... {C17001}
+
+@17027.4
+Mine was a life without rest. Next time, I would live as carefree as a sparrow... {C17001}
+
+@17027.5
+I have found that the way of the warrior lies in dying... {C17001}
+
+@17027.6
+I ask but one thing: sink my remains to the bottom of Lake Suwa... {C17001}
+
+@17027.7
+A life's glory is but a cup of sake; {020110} years, one drunken dream... {C17001}
+
+@17027.8
+Through {020110} years of turmoil, neither self nor other. All is emptiness... {C17001}
+
+@17027.9
+The beach at Ishikawa may run out of sand, but the world will never run out of thieves... {C17001}
+
+@17027.10
+Loyalty and treason share one gate. My dream of {020110} years returns to the source... {C17001}
+
+@17027.11
+Cut down by a woman... I am thoroughly disgusted with myself... {C17001}
+
+@17027.12
+Somehow all around me looks so clear... How strange... {C17001}
+
+@17027.13
+Is it paradise I am bound for, or hell...? I wonder which... {C17001}
+
+@17027.14
+Behold how a true warrior meets death! Ngh... {C17001}...
+
+@17027.15
+Even the insect that has settled on my face now seems strangely dear... {C17001}
+
+@17027.16
+...It was a bloodstained road after all... and now it too comes to an e... {C17001}
+
+@17027.17
+All of you! I shall be joining you this very moment... {C17001}
+
+@17027.18
+Thanks to you, {C7}, I have not missed my place to die. You have my thanks... {C17001}
+
+@17027.19
+Cut off my head, the head of {020107}! Fail to take the realm, and I shall haunt you... {C17001}
+

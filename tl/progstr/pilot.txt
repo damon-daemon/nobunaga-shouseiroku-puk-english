@@ -1,0 +1,29 @@
+# pilot (session 4): fixed, moved, gp-relative and overlay strings of the first screens
+PROG:800d85a4	Men %5d
+PROG:800d85ac	Gold %5d
+PROG:800d85b4	Rice %5d
+PROG:800d8570	Sortie
+PROG:800d8578	Info
+PROG:800d8580	Staff
+PROG:800d8588	Trade
+PROG:800d8590	Auto
+PROG:800d85bc	Ofcrs
+PROG:800d85c8	Castle
+PROG:800d85d0	Units
+PROG:800d85d8	Daimyo
+PROG:800d85e0	Recruit
+PROG:800d85e8	Award
+PROG:800d85f0	Banish
+PROG:800d85f8	Match
+PROG:800d7ef8	%s Clan
+PROG:800d8a7c	/
+COMMAND:801aafe4	Castle Information
+COMMAND:801aaffc	Castle Information %s
+COMMAND:801aaff0	History
+COMMAND:801aaa74	state of the game?
+COMMAND:801aaa64	Save the current
+SAVELOAD:80193aa4	Save the game here?
+# number tables: 48 px columns (Japanese 8 px a digit, ours 6; " %7d" = 45 px, " %8d" = 51 px)
+PROG:800d8f34	%8d
+COMMAND:801ab00c	%8d %7d %8d %7d %8d
+COMMAND:801ab020	%8d %7d %8d

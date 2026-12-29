@@ -1,0 +1,972 @@
+@53000
+Now I will explain daimyo data.
+
+@53001
+Daimyo data is information about a power as a whole.\nIt is shown in daimyo info and the Daimyo List.
+
+@53002
+Daimyo info is shown when you choose <Daimyo> under the castle command [Info].
+
+@53003
+Or choose a daimyo from the list shown by <Daimyo List> under the option [Overview].
+
+@53004
+"Seat"\nThe castle where the daimyo is now.
+
+@53005
+"Post"\nA shogunate post such as Sei-i Taishōgun.\nSpecial events let you take one.
+
+@53006
+"Officers"\nThe total number of officers in the power.
+
+@53007
+"Castles"\nThe total number of castles in the power.
+
+@53008
+"Men"\nThe total number of troops in the power.
+
+@53009
+"Ironclad" (max. 7)\nThe number of ironclads the power owns.
+
+@53010
+"Amity" (max. 100)\nThat power's friendship with you.\nNot shown in your own daimyo info.\nThe higher it is, the less likely they attack.
+
+@53011
+"Ally" (max. 36 months)\nThe length of its alliance with you.\nNot shown in your own daimyo info.
+
+@53012
+"--" is shown for powers that have no alliance with you.
+
+@53013
+"Marry"\nWhether your power and that power are tied by marriage.
+
+@53014
+The Daimyo List is shown when you choose <Daimyo List> under the option [Overview].
+
+@53015
+Press {B} to switch the list to "Details".\nHere I explain only what daimyo info does not show.
+
+@53016
+"Wounded"\nThe number of the power's troops that are wounded.
+
+@53017
+The wounded are troops hurt in field or siege battles.\nThey heal in a few months and rejoin the troop count.
+
+@53018
+"Gold"\nThe gold the power owns.
+
+@53019
+"Rice"\nThe rice the power owns.
+
+@53020
+"Horse"\nThe number of horses the power owns.
+
+@53021
+"Guns"\nThe number of guns the power owns.
+
+@53022
+"Cann."\nThe number of cannon the power owns.
+
+@53023
+"Aid Asked"\nWhether you have asked that power for reinforcements.\nThe clans you have asked are shown.
+
+@53024
+"Aid Owed"\nWhether that power has asked you for reinforcements.\nThe clans that have asked you are shown.
+
+@53025
+Now I will explain castle data.
+
+@53026
+Castle data is information about castles.\nIt appears in the castle window, castle details, the Castle List and so on.
+
+@53027
+The castle window is shown when you choose a castle on the strategy map.
+
+@53028
+"Gold" (max. 50000)\nThe gold in the castle.\nTowns, barriers, gold mines, ports and the like bring income.
+
+@53029
+It is spent on commands and on buying goods.
+
+@53030
+"Rice" (max. 50000)\nThe rice in the castle.\nFields and paddies bring income.
+
+@53031
+It is consumed in war.\nArmy units and the castle's troops also eat a little every month.
+
+@53032
+"Men"\nThe number of troops in the castle.\nVillages add a little each month.\nNeeded to organise army units.
+
+@53033
+The higher a castle's Defence, the higher its maximum number of troops.
+
+@53034
+"Ofcrs"\nThe number of officers belonging to the castle.
+
+@53035
+It grows when you recruit ronin or move officers from other castles.
+
+@53036
+"Merchant marker"\nShown when a merchant is in the castle.\nWhile it is shown, you can use [Trade].
+
+@53037
+"Ronin marker"\nShown when ronin are in the castle town.\nWhile it is shown, you can use <Recruit> under [Staff].
+
+@53038
+"Delegation marker"\nShown while the castle is delegated.\nUse [Auto] to delegate or cancel delegation.
+
+@53039
+"Training marker"\nShown on castles where officers can train.\nAt set times, send officers to train and raise their abilities.
+
+@53040
+"Poor Harvest marker"\nShown on castles with a poor harvest in autumn.\nSuch castles may also suffer famine in winter, and peasants may rise.
+
+@53041
+"Flood Attack marker"\nShown on castles open to flood attack.\nFlood attacks can be made from the 6th to the 8th month.
+
+@53042
+Castle details are shown when you choose <Castle> under the castle command [Info].
+
+@53043
+Or choose a castle from the list shown by <Castle List> under the option [Overview].
+
+@53044
+"Lord"\nThe name of the castle lord.\nWhere the daimyo is, the daimyo is always the castle lord.
+
+@53045
+In a castle without the daimyo, a lord is chosen automatically from the officers there.
+
+@53046
+"Def."\nThe castle's Defence.\nCurrent value on the left, maximum on the right.\nThe maximum differs by castle.
+
+@53047
+The higher the Defence, the better for the defenders in a siege.\nThe maximum number of troops also rises.
+
+@53048
+"Ofcrs"\nThe number of officers belonging to the castle.
+
+@53049
+"Idle"\nThe number of the castle's officers who have not yet carried out a command.
+
+@53050
+"Max Men"\nThe castle's maximum number of troops.\nIt rises with the castle's Defence.
+
+@53051
+"Wounded"\nThe castle's troops wounded in war.\nAfter a few months they rejoin the troop count.
+
+@53052
+"Cann."\nThe number of cannon in the castle.\nBuy cannon from merchants with <Buy> under [Trade].
+
+@53053
+"Ironcl."\nThe number of ironclads owned by the power that holds the castle.
+
+@53054
+Ironclads belong to each power, not to each castle.\nBuy them from merchants with <Buy> under [Trade].
+
+@53055
+"Gold / Rice / Troops / Horses / Guns"\nThe amount of each is shown split into "Stock" and "Net".
+
+@53056
+"Stock" shows the amount now in the castle.
+
+@53057
+"Net" shows the amount coming into the castle each month.\nFor rice alone, it is the amount coming in next 9th month.
+
+@53058
+Net is the castle's income less what commands and the like consume.
+
+@53059
+If Net is negative, the likely causes are low income or heavy spending on commands and the like.
+
+@53060
+The Castle List is shown by <Castle List> under the option [Overview].
+
+@53061
+Press {B} to switch the list to "Details".\nHere I explain only what the castle window and castle details do not show.
+
+@53062
+"Size" (max. 8)\nThe castle's greatest size.\nIt shows how large the castle is, and is fixed for each castle.
+
+@53063
+The larger the size, the higher the maximum Defence.
+
+@53064
+"Training"\nWhat can be trained at the castle.\nNot shown for castles without training.
+
+@53065
+There are seven: Infantry, Cavalry, Gunner and Navy Aptitude, Mounted Gunners, Ninja and Movement.
+
+@53066
+"Merch."\nThe kind of merchant in the castle.\nNot shown for castles without a merchant.
+
+@53067
+The kinds are Sakai, Kyōto, Hakata, Luxury, Tea, Arms, Book, Curio, Cannon, Ironclad and Black Market.
+
+@53068
+Sakai, Kyōto and Hakata merchants are always at the castle holding the square with Sakai, Kyōto or Hakata.
+
+@53069
+The other merchants move from castle to castle each turn.
+
+@53070
+Buy cannon from the Cannon Dealer, ironclads from the Ship Dealer, and both from the Black Market.
+
+@53071
+"Deleg."\nWhether the castle is delegated.\nFor delegated castles the orders given are shown.
+
+@53072
+"----" is shown for another power's castles.
+
+@53073
+Now I will explain officer data.
+
+@53074
+Officer data is information about officers.\nIt appears in officer info and officer lists.
+
+@53075
+Officer info is shown when you choose an officer from the list under <Ofcrs> in the castle command [Info].
+
+@53076
+Or choose an officer from the list shown by <All Officers> under the option [Overview].
+
+@53077
+"Age"\nThe officer's age.\nThe old are more likely to die.
+
+@53078
+"Rank"\nThe officer's rank. From low to high: Captain, General, Commander, Elder, Senior Elder, Daimyo.
+
+@53079
+The higher the rank, the more troops an officer can lead in an army unit.\nRank rises a step when "Merit" reaches a set value.
+
+@53080
+Promotion goes only up to Senior Elder.\nNo one can be promoted to Daimyo.
+
+@53081
+"Castle"\nThe castle the officer belongs to.
+
+@53082
+To belong means being in that castle, out from it in a unit, or training there.
+
+@53083
+"POL"\nThe officer's Politics.\nThe higher it is, the better at diplomacy, recruiting ronin, developing fields and towns, and so on.
+
+@53084
+"WAR"\nThe officer's War.\nThe higher it is, the better at developing villages, building castles, repairs and so on.
+
+@53085
+It also raises their units' attack in field battles, and helps in siege battles.
+
+@53086
+"INT"\nThe officer's Intellect.\nThe higher it is, the better at diplomacy, plots and so on.
+
+@53087
+It also makes tactics succeed more in field battles, and helps in siege battles.
+
+@53088
+"POL", "WAR" and "INT" can be raised with treasures.
+
+@53089
+"Merit"\nThe officer's deeds.\nIt builds up little by little as the officer carries out commands.
+
+@53090
+When Merit reaches a set value, rank can rise a step.
+
+@53091
+"Loyal"\nThe officer's loyalty to the daimyo.\nGiving treasures raises it.\nIt also rises a little every month.
+
+@53092
+The higher the Loyalty, the less likely an officer is to rebel or betray the daimyo.
+
+@53093
+"Aptitude"\nAn officer's knack for developing land, diplomacy and recruiting ronin.
+
+@53094
+There are five: Farming, Commerce, Building, Diplomacy and Recruiting.
+
+@53095
+"Farm"\nShortens the work time of a farming unit.
+
+@53096
+"Comm."\nShortens the work time of a commerce unit.
+
+@53097
+"Build"\nShortens the work time of a building unit.
+
+@53098
+It also makes Defence rise more easily when repairing a castle.
+
+@53099
+"Diplo."\nMakes diplomacy by a diplomacy unit more likely to succeed.
+
+@53100
+"Recr."\nMakes recruiting ronin with <Recruit> under [Staff] more likely to succeed.
+
+@53101
+Aptitudes can be learnt from treasures.\nAn officer may also pick one up suddenly through experience.
+
+@53102
+"Skill"\nAn officer's skill that affects war, such as field battle commands.
+
+@53103
+"Volley"\nRaises the number of shots in one gun attack.
+
+@53104
+"Lance"\nRaises the attack of a charge.
+
+@53105
+"FireAr"\nLets a bow attack loose fire arrows.
+
+@53106
+"M.Gun"\nLets the army include a unit of Mounted Gunners.
+
+@53107
+"Tunnel"\nThe skill of digging tunnels in siege battles.\nGives an edge in a siege.
+
+@53108
+Skills can be learnt from treasures or training.\nAn officer may also pick one up suddenly through experience.
+
+@53109
+"Calling"\nAn officer's calling.\nIt affects how various commands are carried out.
+
+@53110
+There are five: tea master, ninja, monk, swordsman and Christian.\nAn officer with the ninja calling can form a ninja unit.
+
+@53111
+A ninja unit succeeds at plots more often than a spy unit, and is harder for the enemy to catch.
+
+@53112
+A calling can be gained from treasures or training.
+
+@53113
+"Unit Aptitude"\nAn officer's knack for each unit type.\nRanked S A B C D E, high to low.\nThe higher it is, the more that unit's attack and defence rise.
+
+@53114
+A high Infantry aptitude widens the range of bow attacks.
+
+@53115
+A high Gunner aptitude widens the range of gun attacks and also makes cannon more accurate.
+
+@53116
+Unit aptitudes can be raised by treasures or training.\nThey may also rise suddenly through an officer's experience.
+
+@53117
+"Move"\nAn ability that raises Movement when the officer is in a unit.\nGained from treasures or training.
+
+@53118
+Training now: ----\nShows what is being trained.\nChoose [Stop] to end the training and return the officer to the castle.
+
+@53119
+[Pr.]\nShows a list of the officer's princesses.
+
+@53120
+Choose a princess from the list to see her information.
+
+@53121
+[Bio]\nShows the officer's profile.
+
+@53122
+Choose [Stats] to return to officer info.
+
+@53123
+The officer list is shown when you choose <Ofcrs> under the castle command [Info].
+
+@53124
+Or it is shown when you choose <All Officers> under the option [Overview].
+
+@53125
+Press {B} to switch the list to "Details".\nHere I explain only what officer info does not show.
+
+@53126
+"State"\nThe officer's standing in the power.
+
+@53127
+The daimyo is shown as "Daimyo" and the other retainers as "Active".
+
+@53128
+"Action"\nWhether the officer has carried out a command.
+
+@53129
+"Done" means a command has been carried out, "--" that none has been yet.
+
+@53130
+"Years"\nThe number of years the officer has served the daimyo.
+
+@53131
+"Kin"\nWhether the officer is one of the kin.\nKin are marked with a circle.
+
+@53132
+The kin are officers related to the daimyo by blood.\nBetroth a princess to a retainer to make them kin.
+
+@53133
+Kin never betray the daimyo.\nWhen the daimyo dies, a successor is chosen from the kin first.
+
+@53134
+"Training"\nWhat the officer is training.
+
+@53135
+There are seven: Infantry, Cavalry, Gunner and Navy Aptitude, Mounted Gunners, Ninja and Movement.
+
+@53136
+"Treas."\nThe number of treasures the officer owns.
+
+@53137
+Now I will explain unit data.
+
+@53138
+Unit data is information about units.\nIt appears in unit details and the unit list.
+
+@53139
+Unit details are shown when you choose a unit from the list under <Units> in the castle command [Info].
+
+@53140
+Or choose the unit command [Details].
+
+@53141
+Unit details come in two kinds: army details and details of other units.
+
+@53142
+Army details are the details of an army unit.
+
+@53143
+"Form."\nThe army's formation.\nShows each unit's place, type and number of troops.
+
+@53144
+"Cann."\nWhether there is cannon.
+
+@53145
+With cannon, you can make cannon attacks in field battles, and have an edge in sieges.\nBuy cannon from merchants with the castle command [Trade].
+
+@53146
+"Ironcl."\nWhether there are ironclads.
+
+@53147
+With ironclads, a navy can make cannon attacks in field battles.\nBuy them from merchants with the castle command [Trade].
+
+@53148
+"Rice"\nThe rice the army carries.\nIf it runs short, troops are lost.\nA cargo unit can resupply it.
+
+@53149
+An army in your own branch castle eats the castle's rice, not its own.\nIt can also resupply from the castle's goods directly.
+
+@53150
+[Ofcrs]\nShows information on the officer who leads the army.
+
+@53151
+[Placement]\nChanges the placement of the units (formation), in the same way as in the army window.
+
+@53152
+The army window is explained in <3-2 Making an Army>.
+
+@53153
+Unit details are the details of units other than armies.
+
+@53154
+"Gold / Rice / Horses / Guns / Troops / Cannon"\nThe amount of each that the unit holds.
+
+@53155
+"Unit name"\nThe kind of unit.
+
+@53156
+"Left"\nThe time remaining until the land development is finished.
+
+@53157
+The time the work takes depends on the officer's abilities and aptitudes.
+
+@53158
+[Ofcrs]\nShows information on the officer who leads the unit.
+
+@53159
+The unit list is shown when you choose <Units> under the castle command [Info].
+
+@53160
+Or it is shown when you choose <All Units> under the option [Overview].
+
+@53161
+Press {B} to switch the list to "Details".\nHere I explain only what unit details do not show.
+
+@53162
+"Daimyo"\nThe clan the unit belongs to.
+
+@53163
+"Castle"\nThe castle the unit belongs to.\nIt shows which castle the unit set out from.
+
+@53164
+"Task" and "Target"\nThe orders delegated to the unit, and their target.
+
+@53165
+"Action"\nWhether the unit has carried out a command.
+
+@53166
+"Done" means a command has been carried out, "--" that none has been yet.
+
+@53167
+"T.Gold / T.Rice / T.Horse"\nThe goods a cargo unit carries.\nNot shown for other units.
+
+@53168
+"T.Guns / T.Men / T.Cann."\nThe goods a cargo unit carries.\nNot shown for other units.
+
+@53169
+"Unit", "Troops", "Conf."\nEach army unit's type, number of troops and whether it is confused.\nThere are Units 1 to 5.
+
+@53170
+Choose [OK] and press {B} there.
+
+@53171
+Choose <Move Ofcrs> and press {B} there.
+
+@53172
+Press {B} on the strategy map, and the province's borders are shown like this.
+
+@53173
+On the strategy map, when you press {B} ,
+
+@53174
+Now I will explain the siege battle screen.
+
+@53175
+When a siege battle begins, the siege battle screen appears.
+
+@53176
+The siege screen is made up of various information and the siege map.
+
+@53177
+First I will explain the information.
+
+@53178
+"Battle Status"\nThe names of the attacking and defending clans, and each side's total troops.\nA total of 0 means defeat.
+
+@53179
+"Turns Left"\nShows how many turns your side has left.\nA siege lasts 15 turns at most.
+
+@53180
+"Siege Commands"\nShown when your turn comes.
+
+@53181
+"Army Info"\nShown when you choose the siege command [Attack].
+
+@53182
+Unit info shows the unit type, and the abilities and skills of the officer leading it.
+
+@53183
+Press left and right on the directional buttons to switch to another army's information.
+
+@53184
+Next, I will explain the parts of the siege map.
+
+@53185
+"Attack Point"\nAttack points matter greatly in how a siege is fought.
+
+@53186
+I will explain in detail in <3-9 Fighting a Siege>.
+
+@53187
+"Defence Point"\nWhere the defenders place their units.
+
+@53188
+Besides the defence points, the defenders can also place units in the main bailey and the towers.
+
+@53189
+This is a "tower".\nThink of a tower as a small fort for striking back.
+
+@53190
+This is the "main bailey".\nThe defenders' last stronghold. If it falls, the defenders are beaten.
+
+@53191
+"Gate"\nUnless a gate is open, the attackers cannot advance into the bailey or attack enemy units inside it.
+
+@53192
+"Bailey"\nTo attack the main bailey, you must take, one by one, the baileys divided off by these gates.
+
+@53193
+Now I will explain the stars of a siege: the units.
+
+@53194
+The attackers' units are red, and the defenders' units are blue.
+
+@53195
+As in a field battle, if the headquarters' troops fall to 0, the attacking army is wiped out.
+
+@53196
+Beware: a unit with no officer leading it fights worse than one an officer leads.
+
+@53197
+Also, the defenders' units in towers and the main bailey look different.
+
+@53198
+This is the number of attacks.
+
+@53199
+Units in towers and the main bailey can carry out several commands per turn.\nThey may act as many times a turn as this number.
+
+@53200
+When an officer in the main bailey or a tower defects to the attackers, the display turns red.
+
+@53201
+When a unit is confused, a "?" mark is shown.
+
+@53202
+A confused unit's defence falls, and it can no longer carry out commands.
+
+@53203
+That ends the explanation of the siege screen.
+
+@53204
+Now I will explain how to fight a siege.
+
+@53205
+The basis of a siege is this: the attackers take the baileys one by one and press on to the main bailey.
+
+@53206
+But taking the main bailey is not the only way to win a siege.
+
+@53207
+Before explaining how to fight, I will touch on the victory conditions.\nIf the attackers win, the castle is theirs.
+
+@53208
+"The main bailey falls"\nIf the main bailey's Defence reaches 0, the attackers win.
+
+@53209
+"The enemy's total troops reach 0"\nThe side whose troops reach 0 loses.
+
+@53210
+"The attackers retreat"\nThe defenders win.
+
+@53211
+"The defenders give up the castle or surrender"\nThe attackers win.
+
+@53212
+"The main bailey's defenders defect"\nThe attackers win.
+
+@53213
+"All 15 turns pass"\nTime runs out, and the defenders win.
+
+@53214
+Now, how to fight a siege.
+
+@53215
+Once the siege screen appears, the defenders begin placing their units.
+
+@53216
+The attacking units cannot be seen, but are placed outside the castle automatically.
+
+@53217
+The defenders place one unit each at the defence points in the castle, and in the towers and main bailey.
+
+@53218
+The number of towers depends on the castle's Defence.
+
+@53219
+Choose the place on the siege map and press {B} , and the unit organisation screen appears.
+
+@53220
+Choose [Commander], and a list of the officers in the castle appears.
+
+@53221
+Choose an officer from the list to command the unit.
+
+@53222
+When organising a unit, watch the officer's War and unit aptitude.
+
+@53223
+The higher an officer's War and unit aptitude, the more attacks they get in a tower or the main bailey.
+
+@53224
+Without an officer, you can form a unit of troops alone, but beware: it fights worse than an officer's unit.
+
+@53225
+Move the cursor to the troop count, enter it, and choose [OK] to place the unit.
+
+@53226
+Place units at each point in the same way.
+
+@53227
+When you have placed units at the defence points, towers and main bailey, press {B} to finish placing.
+
+@53228
+Once the defenders' placing is done, the siege at last begins.
+
+@53229
+In a siege, the attackers and then the defenders take turns to carry out commands.
+
+@53230
+Unlike a field battle, the number of turns in a siege does not change with the season.\nIt is always 15 at most.
+
+@53231
+When your turn comes, carry out siege commands.
+
+@53232
+When you have finished your commands, end the turn with [Wait].
+
+@53233
+A siege goes on as siege commands are carried out turn by turn like this.
+
+@53234
+When a victory condition above is met, the siege is decided and ends, and you return to the Strategy Screen.
+
+@53235
+If you win, you can settle the fate of captured officers, just as in a field battle.
+
+@53236
+Now, the way commands are carried out differs a little between attackers and defenders.
+
+@53237
+First, the attackers.
+
+@53238
+The attackers cannot throw all the units taking part in the siege into the attack at once.
+
+@53239
+So watch the attack points.\nThere is always one attack point before each gate.
+
+@53240
+An attack point is where you send in the units that are to attack.
+
+@53241
+The number shows how many units can be sent into that attack point.
+
+@53242
+If "3" is shown, up to three units can be sent into that attack point.
+
+@53243
+In other words, only three units can join the attack in one turn.
+
+@53244
+Choose the siege command [Attack], and army info appears.
+
+@53245
+In army info, press left and right on the directional buttons to switch to another army.
+
+@53246
+Choose the unit to carry out the attack.
+
+@53247
+Note that the attackers cannot attack inside a bailey until they attack its gate and open it.
+
+@53248
+First, target a gate.\nChoose the target with the cursor and press {B} there.
+
+@53249
+Here, the L1 and R1 buttons make the cursor jump to another bailey,
+
+@53250
+and the directional buttons make it jump among the defence points, towers, gates and so on in a bailey.
+
+@53251
+Choose a target, and the kinds of attack are shown.
+
+@53252
+<Normal> or <Ignite> works well for attacking a gate and lowering its Defence.
+
+@53253
+And however high the Defence, a successful <Open> opens a gate at one stroke.
+
+@53254
+<Open> rarely succeeds, but an officer with the ninja calling has a better chance.
+
+@53255
+Attack again and again until the gate's Defence reaches 0, and it opens.
+
+@53256
+Once a gate is open, attack the defending units at the defence points in the bailey.
+
+@53257
+Choose the [Attack] command and pick a defending unit to target on the siege map.
+
+@53258
+If yours is a gunner unit, you can make a <Fire> attack.
+
+@53259
+A successful <Daze> confuses the enemy unit and lowers its defence, so it is worth a try with a high-INT officer.
+
+@53260
+You cannot attack the gate to the next bailey until the defending units' troops are down to 0.
+
+@53261
+But an officer with the "Tunnel" skill can attack the next gate even with defenders still at the defence points.
+
+@53262
+You may ignore the units in the towers, but their arrows keep coming, so felling them early saves troops.
+
+@53263
+Last, bring the main bailey's Defence to 0, and the attackers win.
+
+@53264
+Also, if the army has cannon, the attackers can bombard every turn.
+
+@53265
+Cannon always fire at the start of the turn.\nChoose the target with the cursor.
+
+@53266
+You can pick off the main bailey, towers, gates and such at the rear, but a hit is not certain.
+
+@53267
+The higher the officer's Gunner aptitude, the better the chance of a hit.
+
+@53268
+Cannon can fire once per turn for each army equipped with them.\nThat means up to four shots.
+
+@53269
+When your units are close to the enemy in a bailey, it is wiser not to fire cannon.\nYou may hit your own side too.
+
+@53270
+Now, the defenders.
+
+@53271
+The defenders can attack attacking units that have been sent into the attack points.
+
+@53272
+However, only defending units in towers and the main bailey can attack attackers one bailey further out.
+
+@53273
+Choose the [Attack] command and pick the unit to attack with on the siege map.
+
+@53274
+Pick the unit to be attacked on the siege map.
+
+@53275
+Like this, units in towers and the main bailey can hit enemy units one bailey further out with arrows and the like.
+
+@53276
+Also, the higher an officer's War and unit aptitude, the more attacks they get guarding a tower or the main bailey.
+
+@53277
+The number of attacks is how often a unit can act in a turn. More lets you strike again and again, a real edge.
+
+@53278
+That ends the explanation of how to fight a siege.
+
+@53279
+Now I will explain the siege commands.
+
+@53280
+Siege commands are the commands carried out in a siege battle.
+
+@53281
+The commands available differ between attackers and defenders.
+
+@53282
+When you attack enemy units, the ones you can target are marked on the siege map with\n{B} marks.
+
+@53283
+Choose the enemy unit to attack from the map.
+
+@53284
+[Attack]\nAttacks enemy units and the like in the towers, gates and baileys.
+
+@53285
+<Normal>\nMakes an ordinary attack on enemy units, gates and the like in the same bailey.
+
+@53286
+A unit led by an officer with the "Tunnel" skill can attack a gate even with enemy units left in the bailey.
+
+@53287
+<Ignite>\nSets fire to towers, the main bailey or gates.\nAttackers only.
+
+@53288
+If it succeeds, the Defence of the main bailey or gate falls.
+
+@53289
+The defending units in towers and the main bailey also lose troops.
+
+@53290
+<Open>\nOpens a gate whatever its Defence.
+
+@53291
+<Open>\nOpens a gate whatever its Defence.
+
+@53292
+Units of officers with the ninja calling are more likely to succeed.
+
+@53293
+<Daze>\nConfuses an enemy unit.
+
+@53294
+A confused unit's defence falls, and it cannot carry out commands until the confusion passes.
+
+@53295
+[Incite]\nMakes an officer defect.\nIf it succeeds, their unit joins the attackers.\nAttackers only.
+
+@53296
+[Demand]\nSends an envoy to demand surrender.\nThe envoy needs Diplomacy aptitude.\nFor the attackers only.
+
+@53297
+If it succeeds, the defenders surrender and the attackers win.
+
+@53298
+[Flee]\nWithdraws the army.
+
+@53299
+Retreating counts as losing the siege, and the armies that took part are wiped out.
+
+@53300
+The armies are broken up and become move units.
+
+@53301
+Officers may also be taken prisoner.
+
+@53302
+[Yield]\nHands over the castle.\nDefenders only.
+
+@53303
+The attackers take the castle, but your officers are not taken prisoner.
+
+@53304
+[Auto]\nDelegates the commands of all units to the computer.
+
+@53305
+[Wait]\nEnds your siege commands for that turn.
+
+@53306
+"Field"\nSwitches whether the field battle screen is shown.
+
+@53307
+All: watch every field battle.\nAut: hide others' battles, watch your delegated ones.\nNo: hide others' and your delegated ones.
+
+@53308
+"Siege"\nSwitches whether the siege battle screen is shown.
+
+@53309
+All: watch every siege.\nAut: hide others' sieges, watch your delegated ones.\nNo: hide others' and your delegated ones.
+
+@53310
+"Bandit Events"\nSwitches whether bandit events occur.
+
+@53311
+On: they occur\nOff: they do not occur
+
+@53312
+"History Events"\nSwitches whether historical events occur.
+
+@53313
+On: they occur\nOff: they do not occur
+
+@53314
+"Rumble"\nSwitches whether the controller vibrates.
+
+@53315
+Switching it has no effect if you are not using an analog controller.
+
+@53316
+On: vibrate\nOff: do not vibrate
+
+@53317
+"Battle Tales"\nTells of the major battles of the Sengoku age.
+
+@53318
+"Delegate"\nEntrusts your daimyo to the computer for a set period only.
+
+@53319
+"Quit"\nEnds the game.
+
+@53320
+[Reap]\nReaps paddies and fields early, before the autumn harvest, to replenish rice.\nFrom the 3rd to the 8th month only.
+
+@53321
+The closer to the 8th month, the more rice is gained.
+
+@53322
+The gold needed is paid by the castle that the unit belongs to.
+
+@53323
+It costs 200 gold within your own income range, 500 gold elsewhere.
+

@@ -1,0 +1,343 @@
+# placeholders, officer lists, events, aid
+PROG:800b8528	-
+PROG:800b8534	-
+PROG:800b86b0	Training
+PROG:800b88a4	Pick Officer
+PROG:800b88b0	Officers
+PROG:800b8cc0	-
+PROG:800b8ccc	-
+PROG:800b8cd8	%s has fallen.
+PROG:800b8cec	%s broke away at %s.
+PROG:800b8d04	%s is the successor.
+PROG:800b8d28	Aid Asked
+PROG:800b8d34	Aid Owed
+PROG:800b8e54	Pick Daimyo
+PROG:800b8e60	Daimyo List
+# PC leftovers
+PROG:800cea2c	-
+PROG:800cea4c	-
+PROG:800cea78	-
+PROG:800ceac4	-
+PROG:800ceae4	-
+PROG:800cebec	-
+PROG:800cec10	-
+PROG:800cec30	-
+PROG:800cec50	-
+PROG:800cec70	-
+PROG:800ceca8	-
+PROG:800cecdc	-
+# unification, start of game, treasure kinds, aptitude up, settings
+PROG:800ced04	%s has\nunited all Japan!
+PROG:800ced20	Shogun %s now\nholds the realm.
+PROG:800ced44	It is now %d / %2d.\nSet the player daimyo.
+PROG:800ced78	No player daimyo is set.\nIs that all right?
+PROG:800cede8	Tea Ware
+PROG:800cedf4	War Chronicle
+PROG:800cee00	Nanban Clock
+PROG:800cee98	Infantry Up
+PROG:800ceea4	Cavalry Up
+PROG:800ceeb0	Gunner Up
+PROG:800ceebc	Navy Up
+PROG:800ceec8	-
+PROG:800ceed4	-
+PROG:800cef34	Msg Time
+PROG:800cef40	Sound
+PROG:800cef4c	Animation
+PROG:800cef5c	Bandit Events
+PROG:800cef6c	History Events
+PROG:800cef7c	Next Topic
+# battle tales menu (+ kana readings)
+PROG:800cefcc	Battle of Itsukushima
+PROG:800cefd8	Battle of Okehazama
+PROG:800cefe8	Battle of Kawanakajima
+PROG:800ceff8	Battle of Mimase Pass
+PROG:800cf008	Battle of Anegawa
+PROG:800cf014	Battle of Mikatagahara
+PROG:800cf024	Battle of Nagashino
+PROG:800cf030	Battle of Mimikawa
+PROG:800cf03c	Battle of Ishiyama
+PROG:800cf048	Honnōji Incident
+PROG:800cf054	Battle of Yamazaki
+PROG:800cf060	Battle of Shizugatake
+PROG:800cf070	Battle of Okitanawate
+PROG:800cf080	Battle of Komaki-Nagakute
+PROG:800cf094	Battle of Hitotoribashi
+PROG:800cf0a4	Battle of Odawara Castle
+PROG:800cf0f4	 
+PROG:800cf100	 
+PROG:800cf10c	 
+PROG:800cf11c	 
+PROG:800cf12c	 
+PROG:800cf138	 
+PROG:800cf148	 
+PROG:800cf154	 
+PROG:800cf160	 
+PROG:800cf16c	 
+PROG:800cf178	 
+PROG:800cf184	 
+PROG:800cf194	 
+PROG:800cf1a0	 
+PROG:800cf1b0	 
+PROG:800cf1c0	 
+# battle tale windows, daimyo / castle selection, status panel
+PROG:800cf1d0	Battle Tales Window
+PROG:800cf224	Battle Tale Select Window
+PROG:800cf304	Choose a castle.
+PROG:800cf31c	Choose this daimyo?
+PROG:800cf334	Choose another daimyo?
+PROG:800cf34c	Finish choosing daimyo?
+PROG:800cf364	Choose the origin.
+PROG:800cf378	Choose a destination.
+PROG:800cf390	Is this castle right?
+PROG:800cf3a8	Choose another castle?
+PROG:800cf3c0	Finish choosing castles?
+PROG:800cf3d4	Choose a daimyo.
+PROG:800cf3ec	Stop moving officers?
+PROG:800cf404	Castles      %2u
+PROG:800cf410	Ofcrs    %3u
+PROG:800cf41c	POL       %3d
+PROG:800cf428	WAR      %3d
+PROG:800cf434	INT        %3d
+PROG:800cf44c	Castles         %2u
+PROG:800cf45c	Officers       %3u
+PROG:800cf46c	Men      %7lu
+PROG:800cf478	Ofcrs    %3d
+PROG:800cf484	Men     %5u
+PROG:800cf490	There is a flood.
+PROG:800cf4a8	There is heavy snow.
+PROG:800cf6fc	Paddy LV1
+PROG:800cf708	Paddy LV2
+PROG:800cf714	Mine LV1
+PROG:800cf720	Mine LV2
+PROG:800cf72c	Mine LV3
+PROG:800d0040	An officer in a unit\ncannot be banished.
+# merchants, unit orders, aptitudes, scenarios
+PROG:800d40c0	Resident
+PROG:800d40cc	Cannon Dlr
+PROG:800d40d8	Ship Dealer
+PROG:800d40e4	Tea Dealer
+PROG:800d40f0	Arms Dealer
+PROG:800d40fc	Book Dealer
+PROG:800d4108	Curio Dealer
+PROG:800d4114	Luxury Dlr
+PROG:800d4148	Hakata
+PROG:800d4154	Kyōto
+PROG:800d4160	Aggressive
+PROG:800d416c	Cautious
+PROG:800d4178	No Attack
+PROG:800d4190	-
+PROG:800d419c	-
+PROG:800d41ac	Inf. Apt.
+PROG:800d41b8	Cav. Apt.
+PROG:800d41c4	Gun Apt.
+PROG:800d41d0	Navy Apt.
+PROG:800d41dc	M.Gunners
+PROG:800d4550	1551 The Fool Takes Over
+PROG:800d456c	1560 Storm over Okehazama
+PROG:800d4580	1570 Conquest in Peril
+PROG:800d4598	1582 Road to the Realm
+PROG:800d45ac	1582 Heir to the Realm
+PROG:800d45c0	Choose a scenario.
+# unit messages, developer output, events, barrier, castle
+PROG:800d4648	The unit cannot be placed.
+PROG:800d4664	No officer is able to act.
+PROG:800d4684	%s is training: %s
+PROG:800d4698	%s has already acted.
+PROG:800d46b0	There are no troops.
+PROG:800d46c0	No officers in this castle.
+PROG:800d46d8	No officers are in units.
+PROG:800d4710	The daimyo's seat cannot be delegated.
+PROG:800d47c4	-
+PROG:800d47e0	-
+PROG:800d47fc	You have fought enough.
+PROG:800d4818	-
+PROG:800d4828	-
+PROG:800d4838	-
+PROG:800d4848	-
+PROG:800d4858	-
+PROG:800d4868	-
+PROG:800d4884	With the Honganji gone,\nthis uprising is pointless...
+PROG:800d4b4c	Set the player daimyo.
+PROG:800d4b68	No player daimyo is set.\nIs that all right?
+PROG:800d4b9c	You cannot view another army's details.
+PROG:800d4bbc	-
+PROG:800d4bd0	Kyōto Palace
+PROG:800d4bdc	-
+PROG:800d4be8	%s's %s\ngained Farming aptitude.
+PROG:800d4c08	%s's %s\ngained Commerce aptitude.
+PROG:800d4c28	%s's %s\ngained Building aptitude.
+PROG:800d4cec	%s, at a barrier\nwe seized %s,\na suspicious person.
+PROG:800d4d24	%s, %s\nwas questioned at\na barrier of %s.
+PROG:800d4d58	It seems they were let go.
+PROG:800d4d78	It seems they are fleeing home.
+PROG:800d4d98	There is no sign of return.\nThey must have defected.
+PROG:800d4dcc	Stop placing?
+PROG:800d4de0	Entering the castle.\nIs that all right?
+PROG:800d518c	Could not load the siege data.
+PROG:800d782c	Independent
+PROG:800d7838	Ikkō Rebels
+PROG:800d7844	Peasant Mob
+PROG:800d7850	Stop placing?
+PROG:800d78f0	Merchants have arrived.
+PROG:800d7908	%s, it is your turn.
+PROG:800d7928	The player already holds every daimyo.
+PROG:800d7950	 as a player daimyo.\nIs that all right?
+# daimyo info panel
+PROG:800d79c8	Daimyo Info
+PROG:800d79d4	Castles   %2d
+PROG:800d79e0	Officers %3d
+PROG:800d79f0	Men    %7d
+PROG:800d79fc	Ironclad   %3d
+PROG:800d7a08	Amity ---
+PROG:800d7a14	Amity %3d
+PROG:800d7a20	Ally --
+PROG:800d7a2c	Ally %2d mo.
+PROG:800d7a3c	Post -----
+# ranks, states, callings, aptitudes, skills, unit types
+PROG:800d7adc	Captain
+PROG:800d7ae4	General
+PROG:800d7aec	Cmdr.
+PROG:800d7af4	Elder
+PROG:800d7afc	Sr.Eld.
+PROG:800d7b0c	Active
+PROG:800d7b14	Indep.
+PROG:800d7b1c	Ronin
+PROG:800d7b28	Wait
+PROG:800d7b30	Ikkō
+PROG:800d7b40	Dead
+PROG:800d7b48	Male
+PROG:800d7b50	Fem.
+PROG:800d7b58	Ninja
+PROG:800d7b60	Tea
+PROG:800d7b68	Sword
+PROG:800d7b78	Christ.
+PROG:800d7b80	Farm
+PROG:800d7b88	Comm.
+PROG:800d7b90	Build
+PROG:800d7b98	Diplo.
+PROG:800d7ba0	Recr.
+PROG:800d7ba8	Tunnel
+PROG:800d7bb0	Lance
+PROG:800d7bb8	Volley
+PROG:800d7bc0	FireAr
+PROG:800d7bc8	M.Gun
+PROG:800d7bd0	Inf.
+PROG:800d7bd8	Cav.
+PROG:800d7be0	Guns
+PROG:800d7be8	Navy
+PROG:800d7c00	-
+PROG:800d7c08	-
+# officer list headers
+PROG:800d7d10	Name
+PROG:800d7d18	Clan
+PROG:800d7d20	POL
+PROG:800d7d28	WAR
+PROG:800d7d30	INT
+PROG:800d7d38	Seat
+PROG:800d7d40	Rank
+PROG:800d7d48	State
+PROG:800d7d50	Action
+PROG:800d7d58	Age
+PROG:800d7d60	Merit
+PROG:800d7d68	Loyal
+PROG:800d7d70	Years
+PROG:800d7d78	Kin
+PROG:800d7d80	Farm
+PROG:800d7d88	Comm.
+PROG:800d7d90	Build
+PROG:800d7d98	Diplo.
+PROG:800d7da0	Recr.
+PROG:800d7da8	Nin
+PROG:800d7dac	Sword
+PROG:800d7db4	Christ.
+PROG:800d7dbc	Inf.
+PROG:800d7dc4	Cav.
+PROG:800d7dcc	Guns
+PROG:800d7dd4	Navy
+PROG:800d7ddc	Volley
+PROG:800d7de4	Lance
+PROG:800d7dec	FireAr
+PROG:800d7df4	M.Gun
+PROG:800d7dfc	Tunnel
+PROG:800d7e04	Move
+PROG:800d7e0c	Treas.
+PROG:800d7e14	Couple
+PROG:800d7e1c	Tea
+PROG:800d7e24	Monk
+PROG:800d7e2c	Title
+PROG:800d7e3c	Bride
+PROG:800d7e4c	-
+PROG:800d7e50	-
+PROG:800d7e54	-
+PROG:800d7e58	-
+PROG:800d7e5c	-
+PROG:800d7e60	-
+PROG:800d7e64	-
+PROG:800d7e68	-
+PROG:800d7e6c	-
+PROG:800d7e70	-
+PROG:800d7e7c	--
+PROG:800d7e80	Done
+PROG:800d7e84	-
+PROG:800d7e88	-
+PROG:800d7e8c	-
+PROG:800d7e90	-
+PROG:800d7e94	-
+PROG:800d7e98	-
+PROG:800d7f04	-
+PROG:800d7f0c	%d mo.
+PROG:800d7f14	-
+PROG:800d7f18	None
+# daimyo list headers
+PROG:800d7f50	Clan
+PROG:800d7f58	Daimyo
+PROG:800d7f68	Cst
+PROG:800d7f6c	Seat
+PROG:800d7f74	Post
+PROG:800d7f7c	Amity
+PROG:800d7f84	Ally mo.
+PROG:800d7f8c	Marry
+PROG:800d7f94	Troops
+PROG:800d7f9c	Wounded
+PROG:800d7fa4	Ironclad
+PROG:800d7fac	Gold
+PROG:800d7fb4	Rice
+PROG:800d7fbc	Horse
+PROG:800d7fc4	Guns
+PROG:800d7fcc	Cann.
+PROG:800d7fd4	Court
+PROG:800d7fdc	Outlaw
+# treasure list: types, grade
+PROG:800d8014	Arms
+PROG:800d801c	Gear
+PROG:800d8024	Horse
+PROG:800d802c	Pistol
+PROG:800d8034	Sword Bk
+PROG:800d803c	Ride Bk
+PROG:800d8044	Gun Bk
+PROG:800d804c	War Bk
+PROG:800d8054	Med. Bk
+PROG:800d805c	Ninja Bk
+PROG:800d8064	Lore Bk
+PROG:800d806c	Farm Bk
+PROG:800d8074	Dipl. Bk
+PROG:800d807c	Mine Bk
+PROG:800d8084	Build Bk
+PROG:800d808c	Hist. Bk
+PROG:800d8094	Faith Bk
+PROG:800d809c	Lit. Bk
+PROG:800d80a4	Budd. Bk
+PROG:800d80ac	Comm. Bk
+PROG:800d80b4	Art
+PROG:800d80bc	Map
+PROG:800d80c4	Compass
+PROG:800d80cc	Abacus
+PROG:800d80d4	Cross
+PROG:800d80dc	Curio
+PROG:800d80e4	Incense
+PROG:800d80ec	Gr. %d
+PROG:800d80f4	None
+PROG:800d80fc	POL
+PROG:800d8104	-
+PROG:800d8108	WAR
+PROG:800cfe2c	%s Next{@99}Topic{@173}Sort

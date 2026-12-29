@@ -1,0 +1,133 @@
+# ui3: PROG:800d8edc - 800d9c34 (castle details, castle / unit lists, battle commands, officer / princess screens, diplomacy, supply, delegation)
+# reward result, castle detail screen
+PROG:800d8ee4	Loss
+PROG:800d8edc	Gain
+PROG:800d8efc	Edit
+PROG:800d8f24	Stock
+PROG:800d8f2c	Net
+PROG:800d8f38	Lord
+PROG:800d8f54	Idle
+PROG:800d8f5c	Max Men
+PROG:800d8f74	Ironcl.
+PROG:800d8f80	Deleg.
+PROG:800d8f90	Target
+PROG:800d8f98	Bold
+PROG:800d8fa0	Wary
+PROG:800d8fa8	Ban
+PROG:800d8fb4	-
+PROG:800d8fbc	Siege
+# castle list / unit list column headers
+PROG:800d900c	Castle
+PROG:800d9018	Lord
+PROG:800d9030	Size
+PROG:800d9070	Merch.
+PROG:800d9080	 Castle
+PROG:800d9088	Select
+PROG:800d90a0	Castle
+PROG:800d90a8	Task
+PROG:800d90b0	Target
+PROG:800d90c8	Total
+PROG:800d90d8	Left
+PROG:800d90e8	Ironcl.
+PROG:800d90f0	T.Gold
+PROG:800d90f8	T.Rice
+PROG:800d9100	T.Horse
+PROG:800d9108	T.Guns
+PROG:800d9110	T.Men
+PROG:800d9118	T.Cann.
+PROG:800d9128	Conf.
+# battle command menu
+PROG:800d9168	Joint
+PROG:800d9170	Bows
+PROG:800d9174	Rush
+PROG:800d917c	Fire
+PROG:800d918c	Taunt
+PROG:800d919c	Revel
+PROG:800d91a4	Rally
+PROG:800d91ac	Wreck
+PROG:800d91c4	Flee
+PROG:800d91dc	Taunt
+PROG:800d91ec	Revel
+PROG:800d91f4	Rally
+PROG:800d91fc	Wreck
+PROG:800d9214	Flee
+# SAVELOAD particles from / to / (object): slot %s + particle + operation -> "Slot 1: Load ..."
+PROG:800d9264	: 
+PROG:800d926c	: 
+PROG:800d9270	: 
+# full-width digits
+PROG:800d9308	-
+PROG:800d930c	-
+PROG:800d9310	-
+PROG:800d9314	-
+PROG:800d9318	-
+PROG:800d931c	-
+PROG:800d9320	-
+PROG:800d9324	-
+PROG:800d9328	-
+PROG:800d932c	-
+PROG:800d934c	-
+PROG:800d9350	-
+# officer editor / officer and princess screens
+PROG:800d9384	Duty
+PROG:800d938c	Affin.
+PROG:800d939c	Life
+PROG:800d9414	-
+PROG:800d94a0	Free
+PROG:800d94a8	Kill
+PROG:800d94b0	Captive
+PROG:800d94b8	Pr.Info
+PROG:800d94c4	%3d yr
+PROG:800d94cc	Dau. %s
+PROG:800d94d4	Wife %s
+PROG:800d94e0	Bio
+PROG:800d9500	Stop
+PROG:800d9508	Edit
+PROG:800d9534	-
+PROG:800d9554	Stats
+# diplomacy, gifts, envoy
+PROG:800d95a4	None
+PROG:800d95dc	Title
+PROG:800d95e4	Offer
+PROG:800d95f4	Truce
+PROG:800d95fc	Punish
+PROG:800d960c	Pardon
+PROG:800d9644	Ironcl.
+PROG:800d9694	Agree
+PROG:800d96a0	Refuse
+PROG:800d96b8	Gift
+PROG:800d96c0	%s Env.
+PROG:800d96d0	Funds
+PROG:800d96e8	Gold %d
+# battle formation, army organisation, delegation, supply
+PROG:800d9668	Form.
+PROG:800d9670	Held
+PROG:800d9728	Naval
+PROG:800d9748	 Cann. 
+PROG:800d9750	Ironcl.
+PROG:800d9764	Auto
+PROG:800d9774	Target
+# unit details: goods rows, then work in progress after the work's name
+PROG:800d9794	%s{@36}%6d
+PROG:800d979c	 Busy 
+PROG:800d97a4	%2d mo.
+PROG:800d97ac	Free
+PROG:800d97d4	%4d yrs
+PROG:800d986c	%s Cstl
+# scenario select, lists, treasure effects
+PROG:800d99c4	Next
+PROG:800d99f4	%d. %s
+PROG:800d99fc	%2d. %s
+PROG:800d9a04	Next
+PROG:800d9ba4	Ofcr 1
+PROG:800d9bac	Ofcr 2
+PROG:800d9bec	Ninja
+PROG:800d9c1c	-
+PROG:800d9c20	-
+PROG:800d9c24	-
+PROG:800d9c28	-
+PROG:800d9c2c	-
+PROG:800d9c30	-
+PROG:800d9c34	-
+PROG:800d93c4	Recr.
+PROG:800d943c	Recr.

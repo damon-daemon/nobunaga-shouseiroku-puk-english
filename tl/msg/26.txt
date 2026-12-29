@@ -1,0 +1,45 @@
+@26000
+Is that all right?
+
+@26001
+Choose the officer who will succeed as daimyo
+
+@26002
+Why, why is that {C8} the successor and not me? I will not accept it... I will not!
+
+@26002.1
+I could never stand below that {C8}! I will not accept it!
+
+@26003
+{020101} has broken away and become a daimyo
+
+@26004
+{020101} has succeeded as the new head of the {02010b01}
+
+@26005
+{020107} has become a nun to pray for her husband
+
+@26006
+An envoy has arrived from the Imperial Court
+
+@26007
+The late {020201} was devoted to the Emperor. We therefore appoint you {0215}.
+
+@26008
+I am deeply honoured. Like my late {C4}, I shall serve as His Majesty's shield.
+
+@26009
+{C4}... it seems your {C1} has not much longer...
+
+@26010
+What faint-hearted talk... That is not like you, {C4}...
+
+@26011
+Before I die... take this, which your {C1} has long carried, as a keepsake...
+
+@26012
+{C4}... {C4}...? {C4}!
+
+@26013
+The {0215} clan has fallen
+

@@ -1,0 +1,516 @@
+@21000
+Enter {020b01}?
+
+@21001
+Choose a target to attack.
+
+@21002
+Not enough gold for a flood attack.
+
+@21003
+The Defence of {020b01}\ncannot be lowered any further.
+
+@21004
+Not enough warships.
+
+@21005
+Some units have no ships assigned.
+
+@21006
+Choose a target to supply.
+
+@21007
+No more can be supplied.
+
+@21008
+Choose a target to incite.
+
+@21009
+There is no one in this castle.
+
+@21010
+{020101} has already promised\nto defect to us.
+
+@21011
+We are kin. Will you not serve the {02010b01} alongside me, your {C1}?
+
+@21011.1
+The {02020b01} have no future left. Will you not serve me, {020107}, from now on?
+
+@21011.2
+So long as you serve the {02020b01}, you can never raise the {020204} name.
+
+@21011.3
+You will not fare badly. Will you not lend my lord your strength, {C7}?
+
+@21011.4
+Serving the {02020b01} will do you no good, {C7}.
+
+@21012
+Blood ties or no, we serve different lords and are strangers. I refuse.
+
+@21012.1
+However kindly I look at it, I cannot think Lord {020207} a better lord than mine.
+
+@21012.2
+I am far more at home with the {02030b01}, at least, than with the {02020b01}.
+
+@21012.3
+{C151}! That master of yours, {C7}, is no match in calibre for one such as me.
+
+@21012.4
+There is no comparing Our liege with a lowborn creature like {020301}, your master, {C7}.
+
+@21012.5
+Stay or go? It is thanks to the {02010b01} that I am what I am.
+
+@21012.6
+Save your breath. I am, alas for you, the most loyal man the {02010b01} have.
+
+@21012.7
+Are you talking in your sleep? Me, turn my coat? {C151}! Absurd!
+
+@21012.8
+{C151}, you jest... It is presumption even to compare your lord with mine.
+
+@21012.9
+What nonsense... I have no ears for such shameful talk.
+
+@21013
+Guards! Guards! An intruder! Seize the scoundrel!
+
+@21013.1
+Like a summer moth flying into the flame! An intruder! Guards, to me!
+
+@21013.2
+The eyes of {020101} are no mere holes! An intruder! Guards, to me!
+
+@21014
+That I should fail... It cannot be helped. Shall I fall back to {02010c01}?
+
+@21014.1
+Careless of me... Things being as they are, there is no help for it. Back to {02010c01}?
+
+@21014.2
+The {C8} is no fool. For the sake of that face, I shall withdraw this time.
+
+@21015
+I will desert the {02010b01} at once. Arrange the way for me.
+
+@21015.1
+That settles it, then. I shall go to Lord {02020b0204} straight away.
+
+@21015.2
+I owe the {02010b01} nothing and regret nothing. I shall set out at once.
+
+@21016
+{020101} has defected\nto the {02020b01}.
+
+@21017
+So {020201} has agreed to defect? Well done, {020301}. You managed it nicely.
+
+@21018
+What!? {020201} has defected to the {02030b01}!? Betray me? I shall make them regret it!
+
+@21018.1
+...What... {020201} has gone over to the {02030b01}... Curse you... curse the {02030b01}...
+
+@21019
+Please wait
+
+@21019.1
+Wait
+
+@21019.2
+Pray wait
+
+@21019.3
+Please wait a while
+
+@21019.4
+Wait a while
+
+@21020
+From now, Lord {02020b0204} is my master. {C21019} until the appointed day.
+
+@21020.1
+I understand. I shall choose my moment and slip away.
+
+@21020.2
+...Very well... Some day, without fail, I shall present myself to the {02020b01}.
+
+@21021
+Still, there may be some truth in what you say, {C7}...
+
+@21021.1
+And yet, my lord's manner of late... It troubles me...
+
+@21021.2
+I thought my loyalty was unshakeable... but {020207}'s words... they trouble me...
+
+@21022
+That {020201} is wavering. One more push, and it may just work...
+
+@21022.1
+{020201} looked shaken. The talk of bad blood with the {02020b01} lord must be true.
+
+@21022.2
+To be so shaken... Winning {020201} over may come sooner than I thought.
+
+@21023
+Choose a target for rebellion.
+
+@21024
+Why one of your stature, {C7}, stands in the shadow of the {02020b01} is beyond me.
+
+@21024.1
+Under the {02020b01} you will never rise. You must surpass the {02020b01}!
+
+@21024.2
+The {02020b01} are nothing without {020201}. Should you not be daimyo yourself, {C7}?
+
+@21025
+I know my own calibre best. I am no fool to be led astray by clumsy flattery.
+
+@21025.1
+You thought flattery as cheap as that would move me? You will pay for it!
+
+@21025.2
+{C151}, how absurd! Did you think I would not see through the scheme of a {C8}?
+
+@21026
+...True, the {02010b01} cannot make full use of me... Is it time I took their place!?
+
+@21026.1
+...Such blatant flattery... yet so very near the truth... Yes, I must rise!
+
+@21026.2
+I need no telling from you, {C7}. I will not end my days as a mere retainer!
+
+@21027
+What an absurd tale... And yet... this unease in my breast is real too...
+
+@21027.1
+Say no more. I am the {02010b01}'s truest vassal. Can that pride be wavering...?
+
+@21027.2
+What drivel... My heart wavered for a moment... I, a retainer of the {02010b01}...
+
+@21028
+Where will you spread rumours?
+
+@21029
+{C7}, has Lord {02020b0204} not been relying on you less than before of late?
+
+@21029.1
+{C7}, I see Lord {02020b0204} makes light of you lately. Has it not struck you?
+
+@21029.2
+Watching Lord {02020b0204}, I sense some grudge being borne against you, {C7}.
+
+@21030
+{C151}! My lord and I are one in body and soul. No such rift could ever exist.
+
+@21030.1
+You try in vain to part me from my lord. Rumour cannot shake the {02010b01}.
+
+@21030.2
+Do you mean to make a fool of my lord, {C7}? Answer with care... Well, {C7}?
+
+@21031
+I would be lying if I said it had not struck me... What can my lord be thinking?
+
+@21031.1
+Now you say it, my lord has been cold towards me of late... It troubles me.
+
+@21031.2
+Hah... how absurd... No... but wait... now that you mention it...
+
+@21032
+There is no daimyo.
+
+@21033
+Choose the daimyo that\nthe {021001} is to target.
+
+@21034
+The {02030b01} seem to have their eye on you, {C7}. Should you not strike first?
+
+@21034.1
+The {02030b01} are not to be taken lightly... Best to strike before they grow.
+
+@21034.2
+Are not the {02030b01} the true foe of the {02020b01}? What say you, {C7}?
+
+@21035
+{020301}, is it...? You are right, {C7}. The {02010b01} shall strike the {02030b01}!
+
+@21035.1
+Indeed... the one to topple now... There may be no time but now to crush the {02030b01}.
+
+@21035.2
+Strike first and you prevail... As you say, {C7}, I will smite the {02030b01} before they do.
+
+@21036
+So your {02020b01} would reap the gain while the {02010b01} and {02030b01} fight? Absurd!
+
+@21036.1
+A ploy to have the {02020b01} pounce while we attack the {02030b01}? I am not so gullible.
+
+@21036.2
+I will not fall for that. You hope to see us and the {02030b01} destroy each other.
+
+@21037
+Choose a target to assassinate.
+
+@21038
+{C7}... your very existence is a menace to the {02010b01}. I will have your life!
+
+@21038.1
+This is all for the sake of the {02010b01}. {C7}, prepare yourself!
+
+@21038.2
+{020201}, bane of the {02010b01}, I will have your life! Prepare yourself!
+
+@21039
+Who goes there!? Ngh... Guh...
+
+@21039.1
+Gh... Curse you... you coward... My ghost shall plague the {02020b01} for all time...
+
+@21039.2
+Guh... To fall in battle is one thing, but to be struck down like this...
+
+@21040
+{020101} has been assassinated\nby persons unknown.
+
+@21041
+Splendid! You have slain {020201}? {020301}'s skill is something indeed.
+
+@21041.1
+{020301} has slain {020201}, whom we could not fell in battle. Worth thousands of men!
+
+@21041.2
+Splendid, {020301}! I can just picture the {02020b01} in their dismay.
+
+@21042
+What! {020201} assassinated by an agent of the {02030b01}!? Curse them, what a foul deed...
+
+@21042.1
+{020201} has been assassinated... by order of the {02030b01}? We have lost our pillar...
+
+@21042.2
+What, {020201} assassinated? By a ninja of the {02030b01}? {02030b01}... you will remember this...
+
+@21043
+{C151}, I am not one to be struck down so easily.
+
+@21043.1
+Too slow, {020201}! Did you think to fell me with swordplay like that?
+
+@21043.2
+My motto is "Ever on the battlefield". This does not count as taking me by surprise!
+
+@21044
+Which unit will you target?
+
+@21045
+Take forged letters to the army of {020201}. The {C8} will be thrown into a panic!
+
+@21045.1
+Slip into {020201}'s army, shout "Enemy to the rear!" and throw them into disarray.
+
+@21045.2
+Feed false word to {020201}'s army and throw that {C8}'s troops into confusion.
+
+@21046
+What are you panicking for!? Don't be fooled! Re-form, quickly!
+
+@21046.1
+Don't lose your heads! That was a false messenger! Calm yourselves, men!
+
+@21046.2
+Don't dance to false reports! I will cut down anyone who loses their nerve!
+
+@21047
+Fool! Did you think I would dance to a false report like this!? Find its source!
+
+@21047.1
+I praise your courage in creeping alone into our lines, but you'll never fool me!
+
+@21047.2
+As if this would rattle us! Find where the rumour started! Let no suspect escape!
+
+@21048
+Not enough gold to cultivate.
+
+@21049
+Not enough gold for flood control.
+
+@21050
+Not enough gold to build a town.
+
+@21051
+The barrier was removed.
+
+@21052
+Not enough gold to build a port.
+
+@21053
+A port is now being built.
+
+@21054
+Not enough gold to repair\nthe castle.
+
+@21055
+Not enough gold to build a castle.
+
+@21056
+No more branch castles\ncan be built.
+
+@21057
+Restored to {0215}.
+
+@21058
+Not enough gold to build a village.
+
+@21059
+Not enough gold to build\na %s.
+
+@21060
+This requires your daimyo to hold\nthe Court Title %s or higher.
+
+@21061
+{020201},\n{020101} of {020b01}\nseems to be in secret talks\nwith someone.
+
+@21062
+Ill rumours about {020101}\nseem to be going round\n{020b01}.
+
+@21063
+{020101},\nit seems someone has crept into\n{020b01}.
+
+@21064
+{020101},\nit seems a spy had slipped into\nthe unit of {020201}.
+
+@21065
+{020101}, terrible news!\nSomeone has broken the walls\nof {020b01}!
+
+@21066
+{020101},\nwe caught {020201},\nan envoy of the {02020b01},\ntravelling near {020b01}.
+
+@21067
+{020101}, sent out to scheme,\nhas been captured.
+
+@21068
+We have captured {020101},\nwho was about to plot\nagainst us.
+
+@21069
+{020101},\nthe {02020b01} have taken a gold mine\nheld by {020b01}!
+
+@21070
+{020101},\nthe {02020b01} have taken a branch\ncastle held by {020b01}!
+
+@21071
+An army cannot be organised\nwith no troops in Unit 1.
+
+@21072
+Men, on my signal, set fire to {020b01} as planned... Understood?
+
+@21072.1
+A fine breeze is up... There will be no better night than this to wrap {020b01} in flames.
+
+@21072.2
+Towers, gates, walls, it matters not. Sap the strength of {020b01}! Scatter!
+
+@21073
+{C151}, burn, burn! Let rice and towers alike burn to ashes! {C151}... {C151}!
+
+@21073.1
+At this rate the fire will reach the rice stores... {C151}!
+
+@21073.2
+The fire has reached the rice stores too... That being so, no need to linger!
+
+@21074
+Not quite stripped bare, but {020b01} has been much weakened, it seems.
+
+@21074.1
+{C151}, a fine wind! Even mighty {020b01} is no match for a blaze like this.
+
+@21074.2
+{C151}, {020b01} is nothing before a fire this fierce. Men, we withdraw!
+
+@21075
+...As expected of {020b01}. With a watch so strict, we can do nothing... Try again later...
+
+@21075.1
+No opening to exploit... How vexing... We shall withdraw this time...
+
+@21075.2
+The wind has changed... Now it would be no more than a bonfire. Withdraw before they notice.
+
+@21076
+The Ikkō are allies of the\nHonganji clan.\nThey cannot be attacked.
+
+@21077
+~
+
+@21077.1
+~
+
+@21078
+Surround {020b01} with water! We shall break the spirit of the {020b02}'s men!
+
+@21078.1
+Is the levee finished!? Good! Turn all the water upon {020b01}!
+
+@21078.2
+This moment will change the history of siegecraft! Men, pour the water into {020b01}!
+
+@21079
+{C151}, who but I could ever devise such a way of taking a castle!
+
+@21079.1
+The {020b02}'s men are agog. And no wonder, with their castle under water!
+
+@21079.2
+{C151}, {020b01} is now an islet in a marsh. Its fall is only a matter of time!
+
+@21080
+The Defence of {020b01}\nis now {021a}.
+
+@21081
+This gold mine belongs to\nthe {020104} clan.\nAn ally's branch castle\ncannot be seized.
+
+@21082
+This port belongs to the {020104} clan.\nAn ally's port cannot be seized.
+
+@21083
+The army led by {020101}\nhas fallen into confusion\nand cannot act.
+
+@21084
+The army led by {020101}\nhas recovered from confusion\nand can act again.
+
+@21085
+Attack other powers
+
+@21086
+Resupply castles and units
+
+@21087
+Develop paddies and fields
+
+@21088
+Develop towns and barriers
+
+@21089
+Build forts and villages
+
+@21090
+Negotiate with other powers
+
+@21091
+Use schemes on other powers
+
+@21092
+Move farther than other units
+

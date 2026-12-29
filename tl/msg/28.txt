@@ -1,0 +1,507 @@
+@28000
+We are about to attack the castle. {C7}, pray join us with your troops on behalf of the {02020b01}.
+
+@28001
+I can hardly refuse a request from our allies, the {02020b01}. You shall see the strength of my men!
+
+@28002
+You are our allies of the {02020b01}, but our house has troubles of its own... Pray excuse us this time.
+
+@28003
+We are also allied with the {020b02} of {020b01}, so we cannot accept your request.
+
+@28004
+{C7}, as we attack {020b01}, please send us aid from {020c01}, as you long ago promised.
+
+@28005
+Forgive me, but we have a pact with the {020b02} of {020b01}, so we cannot send troops.
+
+@28006
+Forgive me, but {020c01} has no troops to spare for an attack on {020b01}... Pray excuse us.
+
+@28007
+As you wish. I shall send {021a} men from {020c01} to {020b01} at once.
+
+@28008
+What! {020b01} is being starved out and no aid can be sent, you say!
+
+@28009
+Post troops and officers\nin the main bailey,\nbaileys and towers.
+
+@28010
+The attackers already have\nthe most units allowed, 25,\nso no one can be incited.
+
+@28011
+There is no officer\nto choose.
+
+@28012
+Choose an officer\nto do the inciting.
+
+@28013
+Choose the officer\nto win over.
+
+@28014
+The luck of {020b01} has run out. {C7}, will you not yield to us rather than die for nothing?
+
+@28014.1
+{C7}, will you not cross from the losing side to the winning one? We will welcome you at any time.
+
+@28014.2
+{C7}, come over to us now, and the highest honour in the taking of {020b01} shall be yours.
+
+@28015
+{C151}, you {C8} must see me as a great threat. Who would be fooled by such honeyed words?
+
+@28015.1
+So the strength of {020b01} has frightened you into petty tricks? Off with you, coward!
+
+@28015.2
+{C151}, men, we have our next quarry: that fellow yelling over there!
+
+@28016
+{020101} refused the\ncall to defect.
+
+@28017
+{C151}, the perfect chance has come! From this moment I, {020101}, side with the {02020b01}.
+
+@28017.1
+All my days of shame with the {020304} were for this! I, {020101}, join the attackers!
+
+@28017.2
+Until yesterday I served the {020304}. From today I, {020101}, am one of the {02020b01}!
+
+@28018
+What! {020201} has gone over!? Curse... that {C8}... I will make them the first to bleed...
+
+@28018.1
+That {020201} should go over to the enemy... I will show that {C8} how a traitor ends.
+
+@28018.2
+So that is why the attackers were so bold... But one {020201} turning will not shake {02010c01}.
+
+@28019
+They all seem to have\ncome to their senses\nat last.
+
+@28019.1
+Phew...\nThey seem to have\ncalmed down at last.
+
+@28019.2
+Be calm! I will cut down any who panic! ...Good... We seem to have our wits again.
+
+@28020
+No officer is able\nto do this.
+
+@28021
+Choose an officer to\nsend as envoy.
+
+@28022
+Cancel this?\n
+
+@28023
+The spirit of the men in {020b01} seems spent. Shall we try to talk them into surrender?
+
+@28023.1
+Now that we have shown our might, those in {020b01} may yield if we send an envoy.
+
+@28023.2
+{020b01} is as good as fallen. No need to shed more blood. Send an envoy to demand surrender.
+
+@28024
+{020201}, can you hear me? The luck of {02020c01} has run out. Will you not surrender quietly?
+
+@28024.1
+Further resistance is useless. {020201}, will you not hand over {02020c01}?
+
+@28024.2
+{02020c01} is as good as fallen. {020201}, will you not yield to us quietly?
+
+@28025
+Hear me, you in the castle! Further resistance is useless. Surrender quietly!
+
+@28025.1
+You in the castle, we have seen your spirit. Will you not surrender now?
+
+@28025.2
+Your fall is only a matter of time. You in the castle, end this useless fight and give it up!
+
+@28026
+{020101} demands that\nwe surrender the castle.\nSurrender?
+
+@28027
+Have you lost your nerve, {020201}? We and {02010c01} are still going strong!
+
+@28027.1
+{C151}, unlike the cowards of the {02020b01}, we of the {02010b01} do not yield. Come and fight!
+
+@28027.2
+Surrender? Don't make me laugh! To die in battle with {02010c01} is all we wish!
+
+@28028
+The defenders refused\nto surrender.
+
+@28029
+Are these all the men left... {02010c01} is finished... There is no choice... We surrender.
+
+@28029.1
+Even {02010c01} cannot be held by so few against that host... Tell {020201} we surrender...
+
+@28030
+The defenders agreed\nto surrender.
+
+@28031
+Cough... cough...\nPut it out, quickly!\nWe will burn to death!
+
+@28031.1
+Put it out, quickly! To fall by the sword is one thing, but to burn is no death at all!
+
+@28031.2
+Put it out before it spreads! At this rate the whole place will burn down!
+
+@28032
+{020101}\nburned to death.
+
+@28033
+Still in high spirits after a cannonball like that? Load the gun!
+
+@28033.1
+Now let us see what this cannon can do. Make ready!
+
+@28033.2
+I will frighten those in the castle out of their wits. Load, quickly!
+
+@28034
+Choose a target\nfor the cannon.
+
+@28035
+Take good aim...\nFire!
+
+@28035.1
+{C151}!\nTake that!
+
+@28035.2
+Make ready, you in the castle! Fire!
+
+@28036
+Wh-what!\nThey are firing cannon\nat us from outside!?
+
+@28036.1
+!! A-any wounded? ...To attack like this, instead of fighting fair and square...
+
+@28036.2
+D-don't panic! It will take more than this to shake {02010c01}!
+
+@28037
+Can't you tell your own lord from the enemy!? Aim properly, you fool {C5}!
+
+@28037.1
+Where are you aiming!\nWe are on your side!\nDon't shoot!
+
+@28037.2
+{C6}, do you mean to kill me!? It's me! It's {020101}! Aim more carefully!
+
+@28038
+The main bailey's\nDefence has fallen to 0.
+
+@28039
+The main bailey's defender\nwent over, and the main\nbailey has been seized.
+
+@28040
+All the defending officers\nhave gone over.
+
+@28041
+All the defending soldiers\nhave fallen.
+
+@28042
+Charge!\nThis bailey shall be ours!
+
+@28042.1
+The likes of these are nothing to fear! Charge!
+
+@28042.2
+Don't flinch! In we go! Show the men of this bailey how strong we are!
+
+@28043
+Don't be fooled! That was a false messenger! Men, stay calm!
+
+@28043.1
+Curse it! We have been disrupted! We must restore order fast or we are easy prey!
+
+@28043.2
+Don't panic! I am still alive! Pay no heed to false reports!
+
+@28044
+You cannot attack past\na gate that is not open.
+
+@28045
+You cannot attack the gate\nbeyond until the bailey's\ndefenders are wiped out.
+
+@28046
+There is no more room in\nthis bailey for another\nattacking unit.
+
+@28047
+Take good aim! Win us what edge you can over the attackers!
+
+@28047.1
+Don't hold back because they were once comrades! Falter, and you will lose your own life!
+
+@28047.2
+Unless the attackers win, our lives are forfeit. Don't let up!
+
+@28048
+We miners will put our skill to use and dig a tunnel to that gate!
+
+@28049
+A tower cannot\nattack a gate.
+
+@28050
+Now to show the ninja arts! Get behind the gate and lift the bar before they notice!
+
+@28050.1
+We can manage fittings like these. Men! Break them quickly! Now for the ninja arts!
+
+@28050.2
+What a careless gate! Ninja, climb over and get behind it! Lift the bar!
+
+@28051
+The wind is perfect!\nMen! Loose the fire!\nBurn it down!
+
+@28052
+You cannot attack\nthat tower.
+
+@28053
+Target the tower that bars our comrades' way! Bring it down at all costs!
+
+@28053.1
+Unless that tower falls, our losses will be terrible. That tower is our target!
+
+@28053.2
+It would be a disaster to lose all our men to one tower. Aim for it!
+
+@28054
+Burn this down and victory is ours! Men! Loose the fire!
+
+@28055
+With defences this tight, we do not seem able to get round behind and open the gate.
+
+@28055.1
+There is no gap to exploit... It seems there is no way to open this gate but head-on.
+
+@28056
+Don't flinch! We stop the attackers here! Follow me!
+
+@28056.1
+Teach them the valour of the {02010b01} and the strength of {02010c01}!
+
+@28056.2
+These fools think so few men can take {02010c01}. Give them a nasty shock!
+
+@28057
+Aim for that tower!\nFirst we settle with\nthe traitors!
+
+@28057.1
+Teach those in that tower how a traitor meets their end!
+
+@28058
+Out of range.\nYou cannot attack.
+
+@28059
+Let not one man escape! Make the attackers rue the day they assaulted {02010c01}!
+
+@28059.1
+Here come the attackers like ducks bringing their own leeks! Aim at them!
+
+@28059.2
+How unlucky for them to show themselves before us! They are our target!
+
+@28060
+The defenders\nwere defeated.
+
+@28061
+The attackers\nwithdrew.
+
+@28062
+The last turn\nis over.
+
+@28063
+The attackers were\nwiped out.
+
+@28064
+The attackers\nwere defeated.
+
+@28065
+{020b01}\nhas been taken.
+
+@28066
+{020b01}\nhas been held.
+
+@28067
+{020b01}\ncould not be taken.
+
+@28068
+{020b01}\nhas been seized.
+
+@28069
+{020b01}\nhas been taken.
+
+@28070
+{020b01}\ncould not be taken.
+
+@28071
+Of the troops sent as aid,\n{021a} have returned.
+
+@28072
+Your aid was a great help. Thanks to you, {020b01} has fallen to us.
+
+@28073
+I never break a promise once made. Our alliance grows ever firmer.
+
+@28074
+You think you have brought many men, but against me they are still far from enough!
+
+@28074.1
+It will be a hard fight, but we will battle to the very last and show them the might of the {02010b01}!
+
+@28075
+It will be an uphill fight, but so long as we have these guns, we will not lose.
+
+@28075.1
+I'll make targets of the {02020b01}! Fire, fire, keep on firing!!
+
+@28076
+That {020201}, bringing so great a force... So they feared me.
+
+@28076.1
+It takes that many men to bring down {020101}. But I shall not fall so easily!
+
+@28077
+...We must not give up.\nI will hold {02010c01},\nyou shall see.
+
+@28077.1
+All of you, do not give up because we are outnumbered. The fight is not yet decided!
+
+@28078
+I, {020101}, will hold\n{02010c01}!
+
+@28078.1
+Learn how fearsome\na cornered foe can be!
+
+@28079
+Bringing all those men for nothing! They will only be prey for our guns!
+
+@28079.1
+Before my gunners, such odds are as nothing!
+
+@28079.2
+It is I, {020101}, who holds {02010c01}. Can you win with numbers like those...?
+
+@28080
+To the gunners of {020101}, odds like these are nothing!
+
+@28080.1
+Bah, odds like these! They will only learn the power of our guns!
+
+@28081
+Rest easy, all! While I, {020101}, am here, {02010c01} will not be given up.
+
+@28081.1
+{02010c01}, held by {020101}, will not fall so easily!
+
+@28082
+So you have come,\n{020201}!! I will turn\nthe tables on you!
+
+@28082.1
+{020201}! I will teach you the might of the {02010b01}!
+
+@28083
+Against odds like these we can still win! Come, let us fight!
+
+@28083.1
+{020201}! Did you think to win with odds like these? I will turn the tables on you!
+
+@28084
+Must you really do this? ...You cannot win!
+
+@28084.1
+That reckless {020207}! Don't think you will go home alive!
+
+@28084.2
+I will wipe you out! You may regret in hell that you challenged {020107}!
+
+@28085
+Behold the power\nof my guns!
+
+@28085.1
+Take the gunners of {020101} lightly and you will pay for it!
+
+@28086
+To assault a castle with so paltry a force! You must not value your lives.
+
+@28086.1
+With so few men you cannot take {02010c01} while I hold it!
+
+@28087
+{020207}! You cannot win with so few men!
+
+@28087.1
+I await you in the main bailey, {020207}! Can you get this far with so few men?
+
+@28088
+Is that all who came to attack? So {020107} is taken lightly indeed!
+
+@28088.1
+{C151}, {020207}, do you think you can win with so few men?
+
+@28089
+With a host like this I fear nothing! {020b01} is ours!
+
+@28089.1
+Beg for your lives while you can! Learn the might of the {02010b01}!!
+
+@28089.2
+Victory is before us!\nForward!!
+
+@28090
+All of you, follow me!\nForward!!
+
+@28090.1
+We make for the main bailey! All of you, follow and don't fall behind!
+
+@28091
+These men are enough to take {020b01}. Forward, all!
+
+@28091.1
+Even with no greater numbers than these, I, {020101}, will lead us to victory!
+
+@28092
+Do you not see this cannon? Beg for your lives while you still can!
+
+@28092.1
+Feel for yourselves the power of this black cannon that leads us to victory!
+
+@28093
+The {02020b01} unit under {020201} has been wiped out! Well done, well done!
+
+@28093.1
+{C151}, we wiped out the {02020b01} unit under {020201}!
+
+@28093.2
+{C151}, that {020201} took me lightly, and so was wiped out!
+
+@28093.3
+The {02020b01} unit under {020201} is wiped out. Do they see the might of the {02010b01} yet?
+
+@28094
+Good, we are gaining the upper hand! Don't let this chance slip!!
+
+@28094.1
+Victory is before us! One more push! Hold on for me!
+
+@28094.2
+The {02020b01} are no great matter. Victory is already in sight!
+
+@28095
+The {02020b01} troops have dwindled a good deal.
+
+@28095.1
+The {02020b01} troops are down to about half what they were when they attacked.
+

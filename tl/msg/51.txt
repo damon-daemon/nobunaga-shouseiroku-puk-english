@@ -1,0 +1,2139 @@
+@51000
+Before You Expand (Beginner)
+
+@51001
+Before You Expand (Advanced)
+
+@51002
+Expanding Your Domain
+
+@51003
+Controls
+
+@51004
+Command Reference
+
+@51005
+Data Reference
+
+@51006
+Domestic Affairs First
+
+@51007
+Making a Unit
+
+@51008
+Building Towns
+
+@51009
+Making Fields and Paddies
+
+@51010
+Building Villages
+
+@51011
+Building Branch Castles
+
+@51012
+Gaining Officers
+
+@51013
+Raising Loyalty
+
+@51014
+Raising Rank
+
+@51015
+Trading Goods
+
+@51016
+Limits on Movement
+
+@51017
+Events
+
+@51018
+Terrain
+
+@51019
+Growing Stronger
+
+@51020
+Plots
+
+@51021
+Diplomacy
+
+@51022
+Transporting Goods
+
+@51023
+Moving Officers
+
+@51024
+Building Barriers
+
+@51025
+Gunsmith Villages
+
+@51026
+Buying Cannon and Ironclads
+
+@51027
+Training Officers
+
+@51028
+Delegating Castles
+
+@51029
+Expanding by War
+
+@51030
+Making an Army
+
+@51031
+Fighting Armies
+
+@51032
+Field Battles
+
+@51033
+Unit Types
+
+@51034
+Attacking Branch Castles
+
+@51035
+Attacking Castles
+
+@51036
+The Siege Screen
+
+@51037
+Fighting a Siege
+
+@51038
+Starving and Flooding
+
+@51039
+Strategy Screen
+
+@51040
+Entering Numbers
+
+@51041
+List Screens
+
+@51042
+Power Map
+
+@51043
+Options
+
+@51044
+Castle Commands
+
+@51045
+Unit Commands
+
+@51046
+Army / Navy Unit
+
+@51047
+Cargo Unit
+
+@51048
+Farming Unit
+
+@51049
+Commerce Unit
+
+@51050
+Building Unit
+
+@51051
+Diplomacy Unit
+
+@51052
+Spy / Ninja Unit
+
+@51053
+Field Battle Commands
+
+@51054
+Siege Battle Commands
+
+@51055
+Daimyo Data
+
+@51056
+Castle Data
+
+@51057
+Officer Data
+
+@51058
+Unit Data
+
+@51059
+That is all for this chapter. Would you\nlike to see the next chapter?\n\n
+
+@51060
+That is all for this chapter.\nBack to the menu.
+
+@51061
+I am Oda Nobunaga.
+
+@51062
+I was once a minor daimyo of Owari. That I could build so great a power is thanks to certain secrets.
+
+@51063
+As you know, in this age of war the strong devour the weak. Only those with power survive.
+
+@51064
+The road to uniting the realm is long. More than a few have been ruined by a moment's carelessness.
+
+@51065
+Strike before you are struck. That is the iron rule. Carve it into your heart.
+
+@51066
+But haste is forbidden. Rush blindly into battle and you have no hope of winning.
+
+@51067
+Even if luck wins you that battle, you cannot keep it up. To wage war you need military strength.
+
+@51068
+Fight battle after battle without a plan, and your realm will weaken and fall prey to other powers.
+
+@51069
+Before you burn with ambition to expand your domain, see to your domestic affairs.
+
+@51070
+Many pull a bored face at the very words "domestic affairs". Do not make that mistake.
+
+@51071
+Domestic affairs means raising your castles' income and building up your military strength.
+
+@51072
+Without a mighty army you cannot even guard your own land. Invading others would be a dream within a dream.
+
+@51073
+You might say the struggle with other daimyo has already begun with domestic affairs.
+
+@51074
+In this beginner's course, I shall teach you how to manage those affairs.
+
+@51075
+First, I will explain how the game proceeds.
+
+@51076
+When you start a game, a screen like this appears. It is called the Strategy Screen.
+
+@51077
+You play a daimyo, ruling one power and governing a number of castles.
+
+@51078
+You give orders to your power, castles and officers, develop the land, and deal with other powers.
+
+@51079
+All this is called "strategy". On the Strategy Screen you pursue it and so run your domestic affairs.
+
+@51080
+On the Strategy Screen, a year is divided into 12 months.
+
+@51081
+Once a month, each daimyo gets a chance to give orders: a turn.
+
+@51082
+When your turn comes, you give orders by using commands on your castles and officers.
+
+@51083
+To give an order, first choose a castle on the Strategy Screen.
+
+@51084
+The castle window appears.
+
+@51085
+Choose a command from the castle window and carry it out.
+
+@51086
+Then you make units to develop the land and raise the castle's income,
+
+@51087
+or form alliances with other powers.
+
+@51088
+As you pursue your strategy by giving commands turn after turn,
+
+@51089
+gold, rice and other goods pile up in your castles.
+
+@51090
+But do not let your guard down.
+
+@51091
+If another power attacks you, or you attack them, during strategy, it means war.
+
+@51092
+In war you fight other powers and widen your domain. Win a siege and a new castle is yours.
+
+@51093
+Once you have more castles, return to strategy and see to domestic affairs again.
+
+@51094
+Store up still more goods and troops, and make ready for the next war.
+
+@51095
+Now, the first step in domestic affairs is making a unit. I will show you how.
+
+@51096
+Oh, but before that, a few words on what units are.
+
+@51097
+Units move about the strategy map and develop the land.
+
+@51098
+The strategy map is divided into squares. A unit moves and develops the land one square at a time.
+
+@51099
+What matters here is the castle's income range. The income range is also called its domain.
+
+@51100
+A castle earns income from the squares in its income range. How far they are developed decides the income.
+
+@51101
+Develop the squares in that range with your units, and you raise the castle's income.
+
+@51102
+Each kind of unit can develop different terrain, so what you make depends on what you want to develop.
+
+@51103
+Units also handle war and diplomacy with other powers. I explain those in <3 Expanding Your Domain>.
+
+@51104
+So much for what units are. Now I will show you how to make one.
+
+@51105
+Units are made with the castle command [Sortie].
+
+@51106
+Move the cursor to the castle command [Sortie] in the castle window and press {B} there.
+
+@51107
+Next, choose the kind of unit.
+
+@51108
+As you move the cursor, a description of each kind of unit is shown.
+
+@51109
+Move the cursor to your choice and press {B} to select it.
+
+@51110
+Next, choose the officer who will form the unit.
+
+@51111
+Take care: if the castle has not a single officer, you cannot make a unit.
+
+@51112
+Each unit needs one officer. Nor can one officer be made into several units.
+
+@51113
+Next, choose on the strategy map where to place the unit.
+
+@51114
+The unit is placed.
+
+@51115
+Next, choose where to go. {B} marks squares in the income range, {B} those outside it.
+
+@51116
+When it has moved, the Unit Commands appear.
+
+@51117
+I explain the Unit Commands in <5-3 Unit Commands>.
+
+@51118
+That completes making a unit. While making one, press {B} to go back one step.
+
+@51119
+Move a unit into a castle and it becomes an officer again. To remake it as another unit, just return it to the castle.
+
+@51120
+Now I will show you how to build a town.
+
+@51121
+With a town in its income range, a castle receives gold every month.
+
+@51122
+Early in the game, you tend to run short of funds for developing the land.
+
+@51123
+Your retainers must also be paid a stipend in gold each month by rank: 30 for a Senior Elder, 6 for a Captain.
+
+@51124
+If you cannot pay, their loyalty drops sharply. Build plenty of towns early and life gets easier later.
+
+@51125
+Towns are developed by Commerce units.
+
+@51126
+First, make a Commerce unit with the castle command [Sortie].
+
+@51127
+It helps to choose an officer with "Comm." aptitude.
+
+@51128
+Towns can be built on plains or roads within the income range.
+
+@51129
+Let us move the Commerce unit onto a plain.
+
+@51130
+Once it has moved, choose the unit command [Town]. Building it costs 200 gold.
+
+@51131
+With that, work on the town begins.
+
+@51132
+In a few months, the town is complete!
+
+@51133
+Towns have levels, from LV1 to LV3.
+
+@51134
+Develop a LV1 town further and it becomes a LV2 town.
+
+@51135
+Develop a LV2 town further and it becomes a LV3 town.
+
+@51136
+Each month a LV1 town yields 30 gold, a LV2 town 66, and a LV3 town 108.
+
+@51137
+Now I will show you how to make fields and paddies.
+
+@51138
+With fields or paddies in its income range, a castle receives rice in the 9th month.
+
+@51139
+If a castle runs short of rice, its hungry soldiers will desert. Always keep an eye on its rice.
+
+@51140
+Fields and paddies are developed by Farming units.
+
+@51141
+First, make a Farming unit with the castle command [Sortie].
+
+@51142
+It helps to choose an officer with "Farm" aptitude.
+
+@51143
+Fields and paddies can be made on plains, marsh and hills within the income range.
+
+@51144
+Let us move the Farming unit onto a plain.
+
+@51145
+Once it has moved, choose the unit command [Till]. Building it costs 200 gold.
+
+@51146
+With that, work on the fields begins.
+
+@51147
+In a few months, the fields are complete!
+
+@51148
+They have three levels: field, LV1 paddy and LV2 paddy.
+
+@51149
+Develop a finished field further and it becomes a LV1 paddy.
+
+@51150
+Develop a LV1 paddy further and it becomes a LV2 paddy.
+
+@51151
+In the 9th month a field yields about 500 rice, a LV1 paddy about 850 and a LV2 paddy about 1500.
+
+@51152
+However, there are conditions for making paddies.
+
+@51153
+Only fields on plains, or marsh, can be made into paddies. Hill fields can be developed no further.
+
+@51154
+Now I will show you how to build villages.
+
+@51155
+With a village in its income range, a castle gains soldiers each month. The more villages, the more soldiers.
+
+@51156
+Soldiers are vital to war. You will want at least 10000.
+
+@51157
+But soldiers eat rice every month. A castle needs rice to match the number of its soldiers.
+
+@51158
+Soldiers who cannot eat will desert. Develop nothing but villages and you will not break even.
+
+@51159
+Villages are developed by Building units.
+
+@51160
+First, make a Building unit with the castle command [Sortie].
+
+@51161
+It helps to choose an officer with "Build" aptitude.
+
+@51162
+Villages can be built on plains and roads within the income range.
+
+@51163
+Move the Building unit onto a plain.
+
+@51164
+Once it has moved, choose the unit command [Village]. Building it costs 400 gold.
+
+@51165
+With that, work on the village begins.
+
+@51166
+In a few months, the village is complete!
+
+@51167
+Now I will show you how to build branch castles.
+
+@51168
+A branch castle widens a castle's income range. Build one, and up to 8 squares around it join the range.
+
+@51169
+Develop the land that has joined the range, and your income grows all the more.
+
+@51170
+But branch castles are limited: 3 to a province. Beyond that, you cannot widen the income range.
+
+@51171
+Now, branch castles are built by Building units.
+
+@51172
+First, make a Building unit with the castle command [Sortie].
+
+@51173
+It helps to choose an officer with "Build" aptitude.
+
+@51174
+Branch castles can be built on plains and hills, even outside the income range.
+
+@51175
+Move the Building unit onto a plain or hill.
+
+@51176
+Once it has moved, choose the unit command [Fort]. Building it costs 1000 gold.
+
+@51177
+With that, work on the branch castle begins.
+
+@51178
+In a few months, the branch castle is complete!
+
+@51179
+Now I will show you how to gain more officers.
+
+@51180
+Please wait, my lord!
+
+@51181
+What is it, Monkey? Such a racket.
+
+@51182
+This lesson -- please, do leave it to your humble Monkey!
+
+@51183
+Butting in again. You are after a reward, I see. Very well, I leave it to you.
+
+@51184
+What joy and honour!
+
+@51185
+Now then, I shall explain how to gain more officers.
+
+@51186
+There are four ways: recruiting ronin, capturing other powers' officers, inciting them with spies or ninja,
+
+@51187
+and absorbing independent powers.
+
+@51188
+First, how to recruit ronin.
+
+@51189
+A ronin is a warrior who serves no daimyo and wanders. Recruit one and he is your retainer. My lord will be delighted!
+
+@51190
+Sometimes amazing talent lies buried among them. I myself was one such... but this is no time to sing my own praises.
+
+@51191
+When there is a ronin in a castle town, a ronin marker is shown in the castle window.
+
+@51192
+Ronin are recruited with <Recruit> under [Staff].
+
+@51193
+Move the cursor there and press {B} to choose it.
+
+@51194
+Next, choose which officer is to do the recruiting.
+
+@51195
+Choose an officer with "Recr." aptitude, and recruiting comes easier.
+
+@51196
+It does no good to anger the ronin, so... whatever you do, not Shibata... er, no, pretend you never heard that.
+
+@51197
+Choose [Ronin] and press {B} there.
+
+@51198
+Choose which ronin to recruit. The most gifted first!
+
+@51199
+Last, choose [OK] and press {B} to finish.
+
+@51201
+If it succeeds, he becomes your retainer. Why, Sir Hachisuka Masakatsu! Now there is a fine man.
+
+@51202
+Right. Next, how to capture another power's officers.
+
+@51203
+Capture officers in war, or by attacking units other than armies, and they become your prisoners.
+
+@51204
+Once you have taken another power's officer prisoner, you decide their fate.
+
+@51205
+"Recruit" makes him your retainer. But some stubborn officers refuse to serve, so it is not so simple.
+
+@51206
+"Free" lets the officer go. It seems one who gets away becomes a ronin, or goes back to his old daimyo.
+
+@51207
+"Kill" parts you from him forever. Cruel, even by the custom of the age. To lose your temper because he will not serve is poor policy.
+
+@51208
+"Details" shows the officer's data. When unsure whether to recruit him, look there.
+
+@51209
+Now then, next: how to incite officers with spies or ninja.
+
+@51210
+Inciting means tempting another power's officer to defect to your side.
+
+@51211
+Officers who resent their daimyo, or get on badly with him, have low loyalty.
+
+@51212
+You tempt such disloyal officers and talk them into changing sides.
+
+@51213
+This method is a bit tricky, so I shall explain it in <2-2 Plots>.
+
+@51214
+Last is how to absorb independent powers.
+
+@51215
+An independent power is an officer who serves no daimyo. He has no castle and appears as an army on the strategy map.
+
+@51216
+You persuade this officer of an independent power to serve your daimyo.
+
+@51217
+His army has soldiers in it, so you gain not only the officer but his troops as well!
+
+@51218
+Sorry, the finer points of this too must wait. I shall explain it in <2-3 Diplomacy>.
+
+@51219
+Oh, I just remembered an errand. It is time to warm the sandals!
+
+@51220
+Now I will explain how to raise your officers' loyalty.
+
+@51221
+My lord, one moment, please.
+
+@51222
+Ah, Mitsuhide. What is it?
+
+@51223
+Pray let me do the explaining. I believe I, Mitsuhide, am the very man for it.
+
+@51224
+Oho! Say that once more. Insolent fellow.
+
+@51225
+Pardon?
+
+@51226
+Whether you are the man for it is for me to decide, you fool!
+
+@51227
+Quite so, my lord...
+
+@51228
+Very well. I shall go and have some tea. The explaining is yours.
+
+@51229
+Yes, my lord. Leave it to Akechi Mitsuhide. Now, I will explain how to raise officers' loyalty.
+
+@51230
+An officer's loyalty shows his devotion to the daimyo. The lower it is, the likelier he is to rebel or desert.
+
+@51231
+Officers are the keystone of the realm... To keep them from leaving, we must raise their loyalty.
+
+@51232
+However, depending on his nature, an officer may betray you even with a fair measure of loyalty.
+
+@51233
+Like myself, discontented with... Pardon me, I have strayed from the subject.
+
+@51234
+Now, to the matter at hand. There are two ways to raise loyalty: rewarding officers, and betrothing princesses to them.
+
+@51235
+First, we shall reward an officer.
+
+@51236
+Only treasures can be given as rewards. Without one, you cannot reward. How to obtain them is explained in <1-10 Trading Goods>.
+
+@51237
+Rewards are given with <Award> under the [Staff] command.
+
+@51238
+Move the cursor there and press {B} to choose it.
+
+@51239
+Oh, how unlike me, I forgot to mention something.
+
+@51240
+A treasure given to an officer as a reward can be taken back.
+
+@51241
+However, the officer's loyalty will drop sharply...
+
+@51242
+So, since we are giving a reward here, choose [Award] and press {B} there.
+
+@51243
+Next, choose which officer to give it to.
+
+@51244
+With many treasures, it is hard to decide which to give, is it not?
+
+@51245
+The costlier and higher in grade the treasure, the more loyalty rises.
+
+@51246
+Last, choose [OK] and press {B} to finish.
+
+@51247
+Next, how to betroth a princess.
+
+@51248
+A betrothal weds a princess of the clan to a retainer. Without a princess, there can be no betrothal.
+
+@51249
+The officer so wed joins the daimyo's kin, and his loyalty rises greatly.
+
+@51250
+Kin are the daimyo's family: officers related by blood or marriage. When the daimyo dies, a successor is chosen from the kin.
+
+@51251
+With no kin, a successor may be chosen from other officers, but the retainers' loyalty may drop sharply.
+
+@51252
+Betrothals are made with <Match> under the [Staff] command.
+
+@51253
+Move the cursor there and press {B} to choose it.
+
+@51254
+Next, choose which officer to betroth.
+
+@51255
+If there are several princesses, choose which one is to be betrothed.
+
+@51256
+Last, choose [OK] and press {B} to finish.
+
+@51257
+Naturally, a princess officer cannot be betrothed. A princess officer is a woman who serves as an officer.
+
+@51258
+Usually a princess joins the daimyo on reaching a certain age. You may then choose whether she stays a princess or becomes an officer.
+
+@51259
+A princess officer cannot be betrothed, but she should make a fine officer who has inherited the daimyo's gifts.
+
+@51260
+Still, it is hard to send a dear girl to war. Tamako belongs with Lord Hosokawa, after all... no, it is nothing.
+
+@51261
+Now, lastly: an officer's loyalty rises a little each month even without rewards or betrothal.
+
+@51262
+However, if he gets on badly with the daimyo, his loyalty rises less readily.
+
+@51263
+Now I will explain how to raise your officers' rank.
+
+@51264
+Each officer has a "Rank". From the lowest: Captain, General, Commander, Elder, Senior Elder and Daimyo. A recruited ronin starts as a Captain.
+
+@51265
+The higher the rank, the more troops he can lead in an army. To raise it, he must earn "Merit".
+
+@51266
+Each command an officer carries out earns a little Merit. When it reaches a set amount, his rank rises by itself.
+
+@51267
+But promotion stops at Senior Elder. No one can be promoted to Daimyo. The Merit each rank needs is as follows.
+
+@51268
+General: 50\nCommander: 150\nElder: 300\nSenior Elder: 500
+
+@51269
+The troops each rank can lead in an army are as follows.
+
+@51270
+Captain: 400\nGeneral: 500\nCommander: 600\nElder: 750\nSenior Elder: 900\nDaimyo: 1000
+
+@51271
+I explain armies in <3-2 Making an Army>.
+
+@51272
+Now I will explain how to trade goods.
+
+@51273
+Now hold on there, sir! When it comes to business, leave it to us merchants.
+
+@51274
+Oh, is that so? Then please do.
+
+@51275
+Right you are. Let me tell you all about trading goods.
+
+@51276
+You can trade rice, horses, guns, cannon, ironclads and treasures. But only while there's a merchant in the castle.
+
+@51277
+While a merchant is in the castle, a merchant marker shows in the castle window.
+
+@51278
+Sakai, Kyōto and Hakata are great cities, so a castle with one in its income range always has a merchant.
+
+@51279
+Each merchant deals in different goods, too. Few sell cannon or ironclads, and they seldom call at a castle.
+
+@51280
+Now, when there's a merchant in the castle, it's the [Trade] command. Put the cursor on it and press {B} there.
+
+@51281
+Dummy
+
+@51282
+Then you choose <Buy> or <Sell>.
+
+@51283
+Take buying, for example. You choose <Buy> and press {B} there.
+
+@51284
+Next, pick the officer who's to do the trading.
+
+@51285
+Now comes deciding how much to buy. You can buy several kinds at once.
+
+@51286
+Put the cursor on the goods you want and enter the number.
+
+@51287
+The going price of each good is shown here. The higher the price, the more the same amount costs. Buy cheap: that's the heart of trade.
+
+@51288
+Goods this merchant doesn't carry are shown in blue. You can't enter a number for them.
+
+@51289
+Choose [Treas.] and press {B} to see a list of the treasures this merchant owns.
+
+@51290
+Choose the treasures to buy. You can pick several at once.
+
+@51291
+The treasures you've picked are shown here.
+
+@51292
+When all's entered, the castle's remaining gold shows here. You can't buy beyond the gold in the castle.
+
+@51293
+Last, choose [OK] and press {B} to finish. Easy, isn't it?
+
+@51294
+Selling goes the same way. But a castle holds 50000 gold at most. You can't sell for more than that.
+
+@51295
+Ah, and another thing: merchants we may be, but we can't get into a castle surrounded by the enemy to do business.
+
+@51296
+No merchant will ever come to a castle being starved out, so do remember that.
+
+@51297
+Now I will explain the limits on unit movement.
+
+@51298
+Once a unit is made and placed on the strategy map, it can move about the map. But there are some limits.
+
+@51299
+First, how far it can move.
+
+@51300
+Each unit has a "Move" value. How far it can go in one move depends on it.
+
+@51301
+It differs by kind of unit. The points needed to move also differ with the terrain crossed.
+
+@51302
+The range of movement is shown on the map, so just choose your destination within it.
+
+@51303
+Next, about the units of other powers.
+
+@51304
+Like your own, other powers make units and move them about the map.
+
+@51305
+If your unit moves to a square touching another power's main castle, army or navy unit,
+
+@51306
+its move for that turn ends there, even with Move left over.
+
+@51307
+But Diplomacy, Spy, Ninja and Move units are not hindered by other powers. Nor do allies' castles and units hinder you.
+
+@51308
+Dummy
+
+@51309
+Next, about units overlapping.
+
+@51310
+Two units cannot move onto the same square.
+
+@51311
+For instance, you cannot put a Commerce unit and a Farming unit together on one square.
+
+@51312
+But a unit can pass through a square held by your own or an ally's unit and move on to another square.
+
+@51313
+Diplomacy, Spy, Ninja and Move units, however, can share a square with other units.
+
+@51314
+Next, about placement points.
+
+@51315
+A new unit is placed beside the castle. These squares around the castle are called placement points.
+
+@51316
+If Army, Cargo, Farming, Commerce or Building units already made stand on them, you cannot place a unit.
+
+@51317
+In other words, you can no longer make units.
+
+@51318
+But there are exceptions. Diplomacy, Spy, Ninja and Move units can be placed even if other units are there.
+
+@51319
+Each castle has at most 4 placement points, but with some surrounding terrain there are only 2 or 3.
+
+@51320
+Block every placement point and you leave yourself unable to make units, so take care.
+
+@51321
+But you can also turn this against other powers. That is starving out and flooding.
+
+@51322
+I explain starving out and flood attacks in <3 Expanding Your Domain>.
+
+@51323
+Now I will explain events.
+
+@51324
+As your strategy unfolds, events may occur. Their effects are as varied as their kinds.
+
+@51325
+You can roughly predict when an event will strike, but not where.
+
+@51326
+When a disaster strikes, the stricken provinces are shown on the map of all Japan.
+
+@51327
+It can ruin the land you worked so hard to develop and deal a heavy blow, so it is a daimyo's constant worry.
+
+@51328
+Now, some events happen at set times, and others at any time through the year.
+
+@51329
+First, the regular ones.
+
+@51330
+"Good / Poor Harvest", 9th month. A good harvest increases your rice income.
+
+@51331
+A poor one cuts it. If famine follows, your castle may lose soldiers, and the peasants may rise in an uprising.
+
+@51332
+"Heavy Snow", months 12, 1 and 2, in Kōshin'etsu and the north-east. Units need more Move and work slows.
+
+@51333
+Next, events that may happen at any time.
+
+@51334
+"Ronin Banner": ronin raise their banner in an ungoverned or empty castle and become a daimyo or independent power.
+
+@51335
+"Rebellion": an officer rebels and becomes a daimyo, or revives a house and brings in a new daimyo.
+
+@51336
+"Desertion": an officer deserts to another power or turns ronin. An army unit becomes an independent power.
+
+@51337
+"Missionary Visit": a missionary comes to preach Christianity. Allow it, and you can trade Nanban goods with merchants.
+
+@51338
+Nanban goods are a kind of treasure brought in from abroad.
+
+@51339
+"Gunsmith's Visit": a gunsmith comes to your castle town. A Building unit's [Smithy] can then make a Gunsmith Village.
+
+@51340
+I explain Gunsmith Villages in <2-7 Gunsmith Villages>.
+
+@51341
+That is about the sum of it.
+
+@51342
+There are a few other special events as well... but those you should see with your own eyes.
+
+@51343
+Now I will explain the kinds of terrain.
+
+@51344
+Each square of the strategy map has its terrain, and the income and terrain effects differ by kind.
+
+@51345
+Terrain affects units' attack and defence in field battles. I explain this in <3-4 Field Battles>.
+
+@51346
+There are two kinds of terrain: that made by development, and that there before it.
+
+@51347
+First, the terrain made by development.
+
+@51348
+"Town": yields gold. It has three levels, LV1 to LV3. The higher the level, the greater the income.
+
+@51349
+I explain how to build towns in <1-3 Building Towns>.
+
+@51350
+"Fields": yield rice. Three levels: field, LV1 and LV2 paddy. The higher the level, the greater the income.
+
+@51351
+I explain how to make them in <1-4 Making Fields and Paddies>.
+
+@51352
+"Village": increases the castle's troops.
+
+@51353
+I explain how to build villages in <1-5 Building Villages>.
+
+@51354
+"Branch Castle": widens the castle's income range.
+
+@51355
+I explain how to build them in <1-6 Building Branch Castles>. Army units can also seize other powers' branch castles.
+
+@51356
+"Barrier": yields gold. It may catch other powers' Diplomacy and Spy units.
+
+@51357
+I explain how to build barriers in <2-6 Building Barriers>.
+
+@51358
+"Gunsmith Village": increases the castle's guns.
+
+@51359
+I explain how to build them in <2-7 Gunsmith Villages>.
+
+@51360
+Next, terrain that is there before you develop. A Horse Pasture, Gold Mine, Port or great city within your income range brings you income.
+
+@51361
+"Port": brings in gold. Units can pass through a port and move out on to the sea or a lake.
+
+@51362
+A unit that has moved on to the sea or a lake is shown in the shape of a ship.
+
+@51363
+"Horse Pasture": adds to the castle's horses.
+
+@51364
+"Gold Mine": brings in gold. A Gold Mine has 3 levels, LV1 to LV3. The higher the level, the greater the income.
+
+@51365
+"great city": brings in gold. There are 3: Sakai, Kyōto and Hakata. They earn more than a Town LV3.
+
+@51366
+"Mountains": units cannot enter.
+
+@51367
+"River"
+
+@51368
+"Plain": you can develop Towns, fields and paddies, Villages, branch castles and Gunsmith Villages here.
+
+@51369
+"Hills": you can develop fields and paddies and branch castles here.
+
+@51370
+"Road": you can develop Towns, Villages, Gunsmith Villages and barriers here.
+
+@51371
+"Marsh": with [Till], you can develop paddies here from the start.
+
+@51372
+"Sea"
+
+@51373
+"Lake"
+
+@51374
+"River Mouth"
+
+@51375
+"Bridge"
+
+@51376
+Those are all the kinds of terrain.
+
+@51377
+By the way, put the cursor on a square, and its terrain is shown in the square info at the upper right of the strategy map.
+
+@51378
+I am Mōri Motonari. I have something to pass on to you, so I have come from Yoshida-Kōriyama in Aki.
+
+@51379
+Old age, it may be -- long sittings tell on me. So I will be brief... To put it bluntly, Nobunaga is too soft.
+
+@51380
+Enriching your lands and gathering officers is not enough, I tell you.
+
+@51381
+Other powers see to their domestic affairs too... By the time yours are done, they will have grown strong as well.
+
+@51382
+Even if you threw your whole strength at them and won, your losses would be too great, and a third power would take advantage.
+
+@51383
+Fighting a strong power calls for preparation to match.
+
+@51384
+The Beginner part is the barest of basics. With that alone, you will never take the realm.
+
+@51385
+So says the man who conquered Chūgoku. There is no falsehood in it.
+
+@51386
+What? "Stop putting on airs," you say? Come now, do not be so hard on an old man.
+
+@51387
+Now, the preparation for fighting strong powers falls broadly into two kinds.
+
+@51388
+First, ways to strengthen your own land further by means other than domestic affairs.
+
+@51389
+Second, ways to whittle down the strength of other powers, and so gain the upper hand.
+
+@51390
+In this Advanced part, I shall explain how to prepare for war with these strong powers. Listen well.
+
+@51391
+Now then, I shall explain how to lay plots against other powers.
+
+@51392
+Plots means schemes and stratagems. In these turbulent times, clean hands alone will not win you the realm.
+
+@51393
+When I was young, I too cut my way through with my wits. High spirits alone will not do.
+
+@51394
+What? "Get on with it," you say? There you go again, hurrying an old man. Very well, on to the explanation.
+
+@51395
+To lay plots, you need a Spy or Ninja unit. First, how to make one.
+
+@51396
+Spy and Ninja units are made with [Sortie] in the castle window. Move the cursor there and press {B} to choose it.
+
+@51398
+Choose <Spy>.
+
+@51399
+Next, choose which officer to form into the unit.
+
+@51400
+Choose an officer high in Intellect and War, and your plots are likelier to succeed.
+
+@51401
+Oh, one thing more. Choose an officer with the "Ninja" calling, and you can make a Ninja unit.
+
+@51402
+Compared with a Spy unit, a Ninja unit succeeds more often, is harder for the enemy to catch, and has greater "Move".
+
+@51403
+The "Ninja" calling can be acquired through a treasure or training.
+
+@51404
+I explain training in <2-9 Training Officers>.
+
+@51405
+Once you have chosen the officer, decide how much gold to take. Put the cursor on the gold and enter the amount.
+
+@51406
+A plot uses up gold each time you try it, succeed or fail. Better to take a little extra.
+
+@51407
+Last, choose [OK].
+
+@51408
+Once you have placed it on the strategy map, you can move it like any other unit.
+
+@51409
+Spy and Ninja units are unseen by other powers... That is, they can act in secret, without being attacked directly.
+
+@51410
+Now I shall introduce the plots that Spy and Ninja units can lay.
+
+@51411
+"Disrupt": throws another power's army unit into confusion.
+
+@51412
+You can lay it on the square where the other army is, or on a square next to it.
+
+@51413
+If it succeeds, the army unit is confused. For several turns, it may be unable to move or carry out commands.
+
+@51414
+And if you attack a confused army, it cannot carry out commands, so you gain a great advantage.
+
+@51415
+"Slay": assassinates another power's officer.
+
+@51416
+It can be done from a square next to another power's castle.
+
+@51417
+If it succeeds, the officer dies.
+
+@51418
+You call it base? How soft. Cut down their officers, and the enemy land suffers a heavy blow.
+
+@51419
+"Incite": makes another power's officer defect and become your own retainer.
+
+@51420
+It can be done on a square with another power's unit, or next to another power's castle or unit.
+
+@51421
+If it succeeds, the officer defects and becomes your retainer. Incite an officer who leads a unit, and the whole unit comes over.
+
+@51422
+What is more, if that unit is in a branch castle, the branch castle falls to you as well.
+
+@51423
+You weaken the foe by taking an officer, and add him to your own side. Inciting serves better than assassination.
+
+@51424
+"Rebel": eggs on another power's officer to rebel.
+
+@51425
+It can be done on a square with another power's unit, or next to another power's castle or unit.
+
+@51426
+If it succeeds, the other power's officer rises in rebellion.
+
+@51427
+How he rebels depends on the situation. He may seize a castle and become daimyo, lead off an army as an independent power, or desert and turn ronin.
+
+@51428
+Those are the chief plots. The plots not shown here I explain in <5-10 Spy / Ninja Unit>.
+
+@51429
+Now then, I shall explain how to conduct diplomacy with other powers.
+
+@51430
+Ally with another power through diplomacy, and you can narrow your enemies to one side, or even act together with your ally.
+
+@51431
+Ally with every neighbouring power, and you cannot be attacked. While your power is weak, it is the best way to guard your land.
+
+@51432
+Ho ho, just so. Quite so indeed.
+
+@51433
+My lord shogun, when did you come here?
+
+@51434
+Hm. We came to see Motonari's face. You seem in good health.
+
+@51435
+You honour me... But you look pale, my lord. Has something happened?
+
+@51436
+Wh-what? It is nothing. (We cannot say We fled here because Nobunaga was bullying Us...)
+
+@51437
+There! Rejoice, Motonari. We, Ashikaga Yoshiaki, shall explain it in your stead. (We do not want to go back...)
+
+@51438
+Well then, We, Ashikaga Yoshiaki, shall explain how to conduct diplomacy with other powers.
+
+@51439
+Diplomacy requires a Diplomacy unit. First, how to make one.
+
+@51440
+Diplomacy units are made with [Sortie] in the castle window. Move the cursor there and press {B} to choose it.
+
+@51441
+Choose <Diplo.>.
+
+@51442
+Next, choose which officer to form into the unit.
+
+@51443
+Choose an officer with "Diplo." aptitude, and you succeed more often. One high in Politics is good, too.
+
+@51444
+Once you have chosen the officer, decide how much gold to take. Put the cursor on the gold and enter the amount.
+
+@51445
+Gold is needed for negotiation. It is a present to the other power, so the more the better.
+
+@51446
+In one negotiation you can give up to 1000 gold. If your daimyo owns treasures, those can be given as gifts too.
+
+@51447
+Last, choose [OK].
+
+@51448
+Once you have placed it on the strategy map, you can move it like any other unit.
+
+@51449
+Diplomacy units are unseen by other powers... That is to say, they can act in secret, without being attacked directly.
+
+@51450
+By the way, this is the diplomatic negotiation screen.
+
+@51451
+To offer terms in a negotiation, choose either gold or a treasure.
+
+@51452
+To offer gold as the term, enter the amount.
+
+@51453
+Last, choose [OK].
+
+@51454
+Now then, We shall introduce the kinds of diplomacy a Diplomacy unit can conduct.
+
+@51455
+"Annex": takes in an independent power and makes it your own.
+
+@51456
+It can be done on the square with the independent power, or on a square next to it.
+
+@51457
+If it succeeds, the independent officer comes over, army and all. If he was in a branch castle, the branch castle is yours at once too.
+
+@51458
+"Ally": forms an alliance with another power.
+
+@51459
+It can be done on a square next to the castle where the other daimyo is.
+
+@51460
+If it succeeds, you are allied with that power.
+
+@51461
+How long an alliance lasts depends on how well the two daimyo get on. The better they do, the longer each alliance runs.
+
+@51462
+While the alliance lasts, you cannot attack that power's units or castles, nor lay plots against them.
+
+@51463
+"Break": tears up an alliance with another power.
+
+@51464
+It can be done on a square next to the castle where the allied daimyo is.
+
+@51465
+It is not likely to fail, but break it without good reason, and your retainers' loyalty may drop.
+
+@51466
+"Threat": threatens another daimyo into surrender.
+
+@51467
+It can be done on a square next to the castle where the other daimyo is.
+
+@51468
+If it succeeds, all that power's officers and castles are yours. But threaten an ally, and your retainers' loyalty drops.
+
+@51469
+It only works on the weakest of powers -- those with but a single castle or so.
+
+@51470
+"Aid": asks an allied power for reinforcements.
+
+@51471
+It can be done on a square next to the castle where the allied daimyo is.
+
+@51472
+If it succeeds, you have their promise of reinforcements.
+
+@51473
+Reinforcements are troops sent to you when you attack another power's castle. Make use of them against a well-guarded one.
+
+@51474
+However, only allied castles that are linked by road to the castle can send reinforcements.
+
+@51475
+Those are the main kinds of diplomacy. The ones not shown here We explain in <5-9 Diplomacy Unit>.
+
+@51476
+Now then, I shall explain how to transport goods.
+
+@51477
+The goods in a castle can be transported. Goods means gold, rice, horses, guns, troops and cannon.
+
+@51478
+A castle just won in a siege, above all, is short of goods. You must bring gold and rice from another castle at once and guard it.
+
+@51479
+Once domestic work there brings a steady income, there is no need to transport. Until then, you must send goods regularly.
+
+@51480
+You can also transport to armies. An army unit on the move on the strategy map eats rice equal to 1/20 of its troops each month.
+
+@51481
+To keep an army in the field for long, you must supply it with goods regularly.
+
+@51482
+There is one exception, however. An army in a branch castle of your own eats the castle's rice, not its own.
+
+@51483
+So as long as the castle does not run short of rice, the army can wait in the branch castle.
+
+@51484
+Now, to transport goods, you need a Cargo unit.
+
+@51485
+Cargo units are made with [Sortie] in the castle window. Move the cursor there and press {B} to choose it.
+
+@51486
+Choose <Cargo>.
+
+@51487
+Next, choose which officer to form into the unit.
+
+@51488
+Once you have chosen the officer, decide how much to take. Put the cursor on each item and enter the number.
+
+@51489
+What you must watch here is the balance of rice and troops.
+
+@51490
+A Cargo unit too, like armies and castles, eats rice equal to 1/30 of its troops each month.
+
+@51491
+If rice runs short for the troops, men desert and your numbers fall. When you transport troops, you must take rice with them.
+
+@51492
+Last, choose [OK].
+
+@51493
+Once you have placed it on the strategy map, you can move it like any other unit.
+
+@51494
+A Cargo unit cannot fight, even when carrying troops. If attacked, it is crushed at a blow and all its goods are taken.
+
+@51495
+Stolen goods are sent of their own accord to the home castle of the army unit that attacked.
+
+@51496
+When a unit is broken up, even its officer may be taken prisoner, so take the utmost care.
+
+@51497
+Now, how is it done in practice? Here I take transport to a castle as the example.
+
+@51498
+Transport is done from a square next to the castle or army that is to receive it.
+
+@51499
+First, move to a square next to the castle.
+
+@51500
+Choose where to move and press {B} there.
+
+@51501
+Next, choose [Supply] and press {B} there.
+
+@51502
+Here, put the cursor on the castle you wish to supply and press {B} there.
+
+@51503
+Here you decide how much to transport.
+
+@51504
+On the left are the goods of the Cargo unit.
+
+@51505
+On the right are the goods of the castle.
+
+@51506
+You make your entries in the Cargo unit's goods on the left.
+
+@51507
+Lower the Cargo unit's goods, and the castle's goods rise,
+
+@51508
+and conversely, raise the Cargo unit's goods, and the castle's goods fall.
+
+@51509
+So it is not only one-way: you can move goods from the castle to the Cargo unit at the same time.
+
+@51510
+Last, choose [OK].
+
+@51511
+With that, the transport is done. I explain transport to army units in <5-5 Cargo Unit>.
+
+@51512
+Now then, I shall explain how to move officers.
+
+@51513
+Officers can move across the strategy map. Which castle you move an officer to matters greatly.
+
+@51514
+To develop a newly won castle, for one, gather officers there and work at it in force. You develop much land in less time.
+
+@51515
+And in castles on the front line, such as those next to the enemy, the more officers the better.
+
+@51516
+A castle can send out as many armies as it has officers. The more it can send, the better for attack and defence alike.
+
+@51517
+Moreover, in a siege, the more officers there are inside, the harder the castle is to take.
+
+@51518
+Now, to move an officer, form him into a unit.
+
+@51519
+The officer in the unit moves across the strategy map and enters another castle.
+
+@51520
+On entering, the unit is broken up and he becomes an officer of that castle.
+
+@51521
+But if you merely wish to move an officer, there is a unit just for moving.
+
+@51522
+That is the Move unit. It can only move, but has the greatest "Move" of all units and reaches another castle the fastest.
+
+@51523
+Move units are unseen by other powers, so they can act in secret. While on the move, they may come upon ronin.
+
+@51524
+Also, any unit but a Move unit turns into a Move unit when broken up. A unit is broken up when an army unit is wiped out,
+
+@51525
+when a Commerce, Farming, Building or Cargo unit is attacked by another power, when a Spy, Ninja or Diplomacy unit fails, and so on.
+
+@51526
+Now, I will explain how to make a Move unit.
+
+@51527
+Move units are made with the castle command [Sortie]. Move the cursor there and press {B} to choose it.
+
+@51529
+Choose <Move>.
+
+@51530
+Choose which officer to form into the unit.
+
+@51531
+Then place it.
+
+@51532
+Set a destination, and it starts to move.
+
+@51533
+Now, this will do if there is just one officer to move, but as your officers grow in number, you will want to move many at once.
+
+@51534
+"Move Ofcrs" is handy at such times.
+
+@51535
+But if you hold only one castle, there is no moving from castle to castle, so this command cannot be used.
+
+@51536
+To move many officers, press {B} while no command is chosen.
+
+@51537
+The Options menu appears.
+
+@51538
+Choose <Move Ofcrs> and press {B} there.
+
+@51539
+Next, on this map, decide which castle to move the officers to.
+
+@51540
+Choose the castle to move to and press {B} there.
+
+@51541
+A list of the officers who can move is shown.
+
+@51542
+Choose the officers to move.
+
+@51543
+It does not matter which castle each officer is in. All can be moved to the castle you named.
+
+@51544
+When you have chosen all the officers, choose [OK].
+
+@51545
+Move units are made and placed at your own castles of their own accord.
+
+@51546
+Move units made this way are delegated to travel to the named castle by themselves. In a few months they arrive there.
+
+@51547
+Now then, I will explain how to build barriers.
+
+@51548
+A barrier within your income range brings the castle gold every month.
+
+@51549
+It brings in less than a Town LV1. But another power's spy or Diplomacy unit stopping on its square may have its officer caught.
+
+@51550
+Envoys aside, it stops spies from slipping in to lay plots before they can. Ninja, mind, are beyond it.
+
+@51551
+It is poor for raising a castle's income, but it is terrain you need to ward off enemy plots.
+
+@51552
+Now, barriers are built by Commerce units.
+
+@51553
+Commerce units are made with the castle command [Sortie]. Move the cursor there and press {B} to choose it.
+
+@51554
+Choose <Comm.>.
+
+@51555
+Next, choose the officer to form into the unit. It helps to choose an officer with "Comm." aptitude.
+
+@51556
+Last, choose [OK] and press {B} to finish.
+
+@51557
+Place the Commerce unit you have made.
+
+@51558
+Now, barriers can only be built on roads.
+
+@51559
+Move the Commerce unit on to a road.
+
+@51560
+Choose a road and press {B} there.
+
+@51561
+Once it has moved, choose the unit command [Toll].
+
+@51562
+With that, work on the barrier begins.
+
+@51563
+In a few months, the barrier is complete!
+
+@51564
+Now then, I will explain how to build a Gunsmith Village.
+
+@51565
+A Gunsmith Village is a village that makes guns. To add to your guns... ugh.
+
+@51566
+Urgh, my belly aches. Forgive me, I must go to the privy. Wait a while.
+
+@51567
+Heh heh... (So the purge I slipped into his breakfast has taken effect.) Now is the time.
+
+@51568
+Nobunaga is here! Leave guns to me. I know more of them than any daimyo.
+
+@51569
+There is no time. Let me get it done before Motonari comes back.
+
+@51570
+Now then, I, Nobunaga, the foremost man of the age where guns are concerned, shall explain how to build a Gunsmith Village.
+
+@51571
+A Gunsmith Village within your income range adds to the castle's guns every month.
+
+@51572
+As a rule, guns can only be bought dear from merchants. Chances to trade are few, and at such prices you cannot get all you wish.
+
+@51573
+With a Gunsmith Village, they grow a little each month, free of charge. You will even have spare guns to sell back to merchants.
+
+@51574
+Another terrain works much like the Gunsmith Village: the Horse Pasture. It adds to the castle's horses.
+
+@51575
+Weigh guns against horses, and the Gunsmith Village matters far more.
+
+@51576
+What is more, a Horse Pasture is there before any development, so you can neither add to them nor lessen them.
+
+@51577
+To return to the matter. The number of guns gained each month depends on the number of Gunsmith Villages.
+
+@51578
+But mind your officers' unit aptitude. It shows which kind of unit an officer is suited to command.
+
+@51579
+In the officer data, it is shown in six grades: S, A, B, C, D and E.
+
+@51580
+S is the highest and E the lowest.
+
+@51581
+In short, it pays to fight with the unit of the highest aptitude. In my own case, Gunners serve me best.
+
+@51582
+So if, say, many of your officers have high Cavalry aptitude, it pays to gather more horses than guns.
+
+@51583
+Think well on how you fight before you gather goods. Still, guns sell dear, so there is no loss in keeping some.
+
+@51584
+Now, I have gone on long, but the Gunsmith Village has just one drawback.
+
+@51585
+A Gunsmith Village cannot be built unless the "Gunsmith's Visit" event has occurred.
+
+@51586
+This is the Gunsmith's Visit. It occurs by chance, some time after the game begins.
+
+@51587
+Here I explain on the footing that the Gunsmith's Visit has occurred.
+
+@51588
+Gunsmith Villages are developed by Building units.
+
+@51589
+Building units are made with the castle command [Sortie]. Move the cursor there and press {B} to choose it.
+
+@51591
+Choose <Build>.
+
+@51592
+Next, choose the officer to form into the unit. It helps to choose an officer with "Build" aptitude.
+
+@51593
+Last, choose [OK] and press {B} to finish.
+
+@51594
+Place the Building unit you have made.
+
+@51595
+Now, a Gunsmith Village can be developed on plains or roads within the income range.
+
+@51596
+Move the Building unit on to a plain or road.
+
+@51597
+Choose a plain or road and press {B} there.
+
+@51598
+Once it has moved, choose the unit command [Smithy].
+
+@51599
+Mind you, the [Smithy] command is not shown until the Gunsmith's Visit has occurred.
+
+@51600
+With that, work on the Gunsmith Village begins.
+
+@51601
+In a few months, the Gunsmith Village is complete!
+
+@51602
+Now then, I will explain how to buy cannon and ironclads.
+
+@51603
+With cannon and ironclads, field and siege battles go much in your favour.
+
+@51604
+Of course, merely owning them does no good. The cannon and ironclads you own are put to use by fitting them out with an army unit.
+
+@51605
+How to fit them out I explain in <3-2 Making an Army>.
+
+@51606
+Cannon are used in field and siege battles. They can strike several enemy units at once, and may throw them into confusion too.
+
+@51607
+In a siege, the more armies with cannon you have, the easier the castle falls. The defender cannot use them: it would be wrecking their own castle.
+
+@51608
+Mind, a cannon fitted to an army may break. Once broken, it is as if none were fitted.
+
+@51609
+Ironclads can only be used in field battles. When an army fitted with one fights while a navy, it becomes an ironclad unit.
+
+@51610
+An army that passes through a port on to the sea or a lake becomes a navy.
+
+@51611
+An ironclad never breaks as a cannon does. But if the army fitted with it is wiped out, the ironclad is destroyed too.
+
+@51612
+Cannon and ironclads are bought from merchants. But few deal in them, and those seldom come to a castle.
+
+@51613
+Even the merchants always found in Sakai, Kyōto and Hakata do not carry them. And their price will make your eyes pop.
+
+@51614
+Only the Cannon Dealer, the Ship Dealer and the Black Market deal in cannon and ironclads.
+
+@51615
+You can see which merchant has come from the details in the Castle List. That is rather a bother, though.
+
+@51616
+For now, if you trade every time a merchant comes to your castle, your chances to buy cannon and ironclads will grow.
+
+@51617
+Now, when a merchant is at a castle, a merchant marker is shown in the castle window.
+
+@51618
+You trade with the castle command [Trade]. Move the cursor there and press {B} to choose it.
+
+@51620
+Choose <Buy>.
+
+@51621
+Choose the officer to do the trading.
+
+@51622
+On this screen, where you enter goods to trade, if you can enter a number for cannon or ironclads, you can buy them.
+
+@51623
+Oh, you are in luck. This time they seem to carry both cannon and ironclads. Sometimes they carry only one of the two.
+
+@51624
+Last, choose [OK].
+
+@51625
+With that, the cannon and ironclads are yours.
+
+@51626
+By the way, ironclads are held by each power, not by each castle. One power can hold up to 7 ironclads.
+
+@51627
+To check how many you have now, look at the daimyo info.
+
+@51628
+For the daimyo info, choose the castle command [Info],
+
+@51629
+and then choose <Daimyo>.
+
+@51630
+Early in the game, you will hardly have gold to spare for cannon and ironclads. No need for haste: other powers are no better off.
+
+@51631
+It is not too late to gather cannon and ironclads after you have widened your lands somewhat.
+
+@51632
+Now then, I will explain how to raise officers' abilities through training.
+
+@51633
+I am Yoshihiro, second son of Shimazu Takahisa of Satsuma. I will explain it for you now. It is about training, yes?
+
+@51634
+Hey, wait! The one explaining is I, Motonari. I know not who you are, but kindly take your leave.
+
+@51635
+Training is hard. But if you bear it through, you are sure to gain something.
+
+@51636
+I told you to wait...
+
+@51637
+When I was young, I too threw myself into training with my elder brother on Sakurajima.
+
+@51638
+Confound it, will you not wait!
+
+@51639
+Hm? There is some noisy fly about. Hyah!
+
+@51640
+Eek! That was close. One step more and I would have been skewered...
+
+@51641
+Gahahaha! For a warrior to be distracted by a mere fly! I see I still need more training.
+
+@51642
+It is no use... There seems to be no part for me this time. I shall go home.
+
+@51643
+Right! Let us begin the explanation.
+
+@51644
+Officers' abilities rise through training. By training for a set time, an officer acquires aptitudes, skills and callings.
+
+@51645
+Training can only be done at certain castles. They are the 7 castles that follow.
+
+@51646
+Iwadeyama Castle: the "M.Gun" skill can be acquired.
+
+@51647
+Kaizu Castle: Cavalry unit aptitude rises. The "Lance" skill may also be acquired.
+
+@51648
+Kannonji Castle (Azuchi Castle): the "Ninja" calling can be acquired.
+
+@51649
+Saika Castle: Gunner unit aptitude rises. The "Volley" skill may also be gained.
+
+@51650
+Yuzuki Castle: Navy unit aptitude rises. The "FireAr" skill may also be gained.
+
+@51651
+Yamaguchi Castle: you can gain the ability that raises a unit's "Move".
+
+@51652
+Utsu Castle: Infantry unit aptitude rises.
+
+@51653
+Now, to train in practice, you must hold these castles. Nor can you train while all the castle's officers are out of it in units.
+
+@51654
+If there is an officer in a castle where training can be done, you may be asked at the start of a month whether to train. It costs no gold, by the way.
+
+@51655
+Choose "Yes".
+
+@51656
+Next, choose the officer to send to training.
+
+@51657
+Officers whose ability to be trained is already at its highest, and so cannot train further, cannot be chosen.
+
+@51658
+Choose [Yes].
+
+@51659
+An officer sent to training is "in training" for a set time. He cannot carry out commands or form a unit.
+
+@51660
+You can check on an officer in training in the officer info.
+
+@51661
+Choose the castle command [Info].
+
+@51662
+Choose <Ofcrs>.
+
+@51663
+Choose the officer you sent to training from the list.
+
+@51664
+It is shown here.
+
+@51665
+Choose [Stop] to break off training. If broken off, abilities do not rise. Training also breaks off if the castle is attacked and taken meanwhile.
+
+@51666
+Once the set time has passed safely, the officer returns from training with his abilities raised.
+
+@51667
+Giving a treasure is another way to raise an officer's abilities, but treasures are costly and hard to come by, and their number is limited.
+
+@51668
+You can see which abilities a treasure raises in the treasure info.
+
+@51669
+You see the treasure info with the castle command [Info].
+
+@51671
+Next, choose [Treas.].
+
+@51672
+Choose the treasure you want to see.
+
+@51673
+The treasure info is shown.
+
+@51674
+Some treasures are precious, raising abilities that cannot be acquired by training.
+
+@51675
+Now then, I will explain how to delegate a castle.
+
+@51676
+Wait, now.
+
+@51677
+W-why, if it is not Lord Yoshitaka! It is unkind of you to startle Motonari so.
+
+@51678
+Ho ho, what a timid heart. This time We have come to make sure of your loyalty.
+
+@51679
+Why, I am overwhelmed. I, Motonari, mean to serve the Ōuchi with my whole clan.
+
+@51680
+Heh, do not be so stiff. If We could not trust you, We would not have come here in the first place.
+
+@51681
+Yes, my lord.
+
+@51682
+Ho ho ho, a winning fellow. Now, Motonari, We have a little matter to put to you...
+
+@51683
+What might that be, my lord?
+
+@51684
+Of late, We have had too much time on Our hands. Pray let Us explain how to delegate a castle.
+
+@51685
+Y-you honour us too much. But for you, Lord Yoshitaka, to take such pains...
+
+@51686
+Fear not. The one to explain is Sue, who waits here.
+
+@51687
+S-Sue... Sir Sue, is it?
+
+@51688
+I am Sue Harukata. I am grateful for your trust. By all means, leave the explaining to me.
+
+@51689
+(Hm... a strange light lurks in this man's eyes... This will not do.)
+
+@51690
+Lord Yoshitaka, might I have your ear a moment?
+
+@51691
+What is it?... What?... Hm... What did you say?! I-in such a place... ah.
+
+@51692
+Please do not make odd noises.
+
+@51693
+More to the point, did you take in what I told you?
+
+@51694
+Forgive me, but surely not Sue, of all people...
+
+@51695
+Do you have some objection?
+
+@51696
+No, it is nothing. (Sooner or later, I shall have to cross swords with this man.)
+
+@51697
+Well then... I shall explain. (Motonari, is it... A dangerous fellow.)
+
+@51698
+When you rule more castles, those that no longer border another power can be delegated, without the daimyo giving orders directly.
+
+@51699
+Delegate a castle, and its domestic affairs and trade with merchants are carried out of their own accord. The daimyo's castle cannot be delegated.
+
+@51700
+To delegate, first bring up the castle window of the castle in question.
+
+@51702
+Choose [Auto].
+
+@51703
+Here you settle how it is delegated.
+
+@51704
+First, choose [Attack]. Here you choose whether or not to make war.
+
+@51705
+With "Ban", it never makes war.
+
+@51706
+With "Bold", it boldly sends out armies to attack other powers' castles.
+
+@51707
+With "Wary", it sends out armies to fight back only when attacked by another power.
+
+@51708
+Last, choose the "Target" item. Here you name the castle to be attacked.
+
+@51709
+Choose the target castle from this map.
+
+@51710
+Last, choose [OK].
+
+@51711
+With that, this castle is delegated.
+
+@51712
+The castle window of a delegated castle shows a delegation marker.
+
+@51713
+And on the strategy map, a delegated castle is shown like this.
+
+@51714
+If an army sent from a delegated castle meets another power in a field battle, its handling is delegated too.
+
+@51715
+But if you started the field battle by giving orders yourself, you give the orders in the battle yourself as well.
+
+@51716
+Now, to cancel the delegation, choose [Auto], just as when delegating.
+
+@51717
+Choose [Clear]. This cancels the delegation made before.
+
+@51718
+Last, choose [OK], and the delegation is lifted.
+
+@51719
+As castles grow in number, giving orders to each one becomes a chore. Master delegation like this, and they govern themselves.
+

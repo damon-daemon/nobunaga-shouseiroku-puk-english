@@ -1,0 +1,300 @@
+@33000
+Ippi-ryū Gunnery
+
+@33001
+Book of the secrets and essentials of Ippi-ryū gunnery, a Sengoku-era school said to have been founded by Tomari Hyōbu-no-shō Ippi.
+
+@33002
+Hōjutsu Shingyōroku
+
+@33003
+By Tabuse Tadamune, founder of Tabuse-ryū. A gunner from Kawachi, said to have studied guns in Nanban, or under Tsuda Jiyūsai, son of Kenmotsu.
+
+@33004
+Nishimura-ryū Gunnery
+
+@33005
+Book of the secrets and essentials of Nishimura-ryū gunnery, a Sengoku-era school said to have been founded by Nishimura Tadatsugu, Governor of Tango.
+
+@33006
+Kasumi-ryū Gunnery
+
+@33007
+Manual of Kasumi-ryū, founded by Maruta Moritsugu, a gunner of the Uesugi who won full mastery from 18 teachers in many provinces. Skilled with cannon.
+
+@33008
+Geki-ryū Gunnery
+
+@33009
+Secrets of Geki (Inoue)-ryū gunnery. Its founder Inoue Masatsugu served the Tokugawa as shogunal gunner, but he and Inatomi Naokata killed each other.
+
+@33010
+Teppō Uchikata
+
+@33011
+Gunnery secrets of Tatsuke Kagesumi of Ōmi, who served Tokugawa Ieyasu and fought in the Ōsaka summer campaign. He also wrote the Kyūchūshū.
+
+@33012
+Kishiwada-ryū Gunnery
+
+@33013
+Book of the secrets and essentials of Kishiwada-ryū gunnery, a Sengoku-era school said to have been founded by Kishiwada Sakyō-no-shin Moritaka.
+
+@33014
+Ami-ryū Gunnery
+
+@33015
+Gunnery secrets by Ami Katsuyuki of Kawachi, a famed marksman who served Toyotomi Hideyoshi and, after Sekigahara, Maeda Toshinaga.
+
+@33016
+The Art of War
+
+@33017
+Ancient Chinese military classic, one of the Seven, loved by many warlords. Takeda Shingen's "Fūrinkazan" banner quotes the words of Sun Tzu.
+
+@33018
+Six Secret Teachings
+
+@33019
+Ancient Chinese classic, one of the Seven. Six volumes of past wisdom on government, tactics and strategy. The tō of its name is a leather case for war books.
+
+@33020
+Three Strategies
+
+@33021
+Ancient Chinese classic, one of the Seven. Three volumes of rules for government, command and strategy, often named together with the Six Secret Teachings.
+
+@33022
+Tōsenkyō
+
+@33023
+Japanese military treatise of the late Heian period. It only views combat philosophically, with no practical detail, and was little valued in Sengoku times.
+
+@33024
+Wu Zi
+
+@33025
+Ancient Chinese classic, one of the Seven. Deals with ruling a state, intelligence and leading troops. Said to be no less than Sun Tzu.
+
+@33026
+Isho Taizen
+
+@33027
+Medical book from Ming China. Sakai doctor Asaino Sōzui paid to correct its errors and reprint it, making it Japan's first printed medical book.
+
+@33028
+Sanki Kaiō Isho
+
+@33029
+By Tashiro Sanki, doctor to the Koga Ashikaga, who studied medicine in Ming China and spread it in the Kantō. His pupils included Manase Dōsan.
+
+@33030
+Classic of Difficulties
+
+@33031
+Old Chinese medical book, checked by a monk and printed for Asakura Takakage of Echizen. A relic of Ichijōdani; blocks saved at the clan's fall survive.
+
+@33032
+Geryō Shinmeishū
+
+@33033
+Work on surgery by Takatori Hidetsugu of Harima, gathering the treatment of sword wounds that warriors sorely needed. His school was called Takatori-ryū.
+
+@33034
+Keitekishū
+
+@33035
+Eight-volume medical work by Manase Dōsan, father of early modern Kampō, presented to Emperor Ōgimachi, who was deeply moved that it covers most ills.
+
+@33036
+Bansenshūkai
+
+@33037
+Ninja manual in 22 volumes, completed in 1676 by Fujibayashi Yasutake of Iga. Details the secret arts and gear of 49 branches of Iga-ryū ninjutsu.
+
+@33038
+Ninpiden
+
+@33039
+Written late in life by Hattori Hanzō, Iga master ninja serving the Tokugawa. With the Shōninki and Bansenshūkai, a basic text of Iga and Kōka ninjutsu.
+
+@33040
+Shōninki
+
+@33041
+Ninja manual by Natori Sanjūrō, military scholar of the Kii Tokugawa. Sets out Kii-ryū techniques and the mindset for using them. Handed down in the house.
+
+@33042
+Ninpō Hikan
+
+@33043
+Ninja manual from about 1647. Inoue Shozaemon Masayasu copied out the secrets of the Unshū line of Iga-ryū to pass them to his pupils.
+
+@33044
+Ninjutsu Hisho
+
+@33045
+Kōka ninja manual of unknown date and author. Much of it concerns magic. It also says some of ninjutsu must not be taught even to one's own heir.
+
+@33046
+Chirizuka Monogatari
+
+@33047
+Collection of tales from 1552: 65 old and medieval stories in 6 volumes, many of them instructive and engaging for warriors living in troubled times.
+
+@33048
+Sekiso Ōrai
+
+@33049
+Miscellany copied in 1522 by the court noble Hashimoto Kinnatsu. It ranges very widely, from politics to fine sakes and the local goods of the provinces.
+
+@33050
+Jōei Code Commentary
+
+@33051
+Commentary by the Confucian scholar Kiyohara Nobukata on the Jōei Code, the Kamakura warrior law that every Sengoku warrior's son had to read.
+
+@33052
+Essentials of Government
+
+@33053
+Extracts on political ethics from the dialogues of the Tang emperor Taizong. A model of good rule, loved by emperors and nobles and by Tokugawa Ieyasu.
+
+@33054
+Setsuyōshū Dictionary
+
+@33055
+Sengoku-era Japanese dictionary, named for "saving expense" (money, effort and time). From it one can grasp most of the vocabulary of the age.
+
+@33056
+Rōeishū
+
+@33057
+Essential reading for high-ranking warriors. Read near coming of age with the Confucian and military classics, it was a source for their poetry and waka.
+
+@33058
+Nippo Jisho
+
+@33059
+Dictionary compiled by Jesuit missionaries in 1603, with some 32,800 words, including poetic words, court ladies' speech and dialects.
+
+@33060
+Nihon Daibunten
+
+@33061
+By the missionary Rodrigues the Interpreter, on Japanese parts of speech, syntax and style. A precious source for the study of Sengoku Japanese.
+
+@33062
+Nōsei Zensho
+
+@33063
+Great work on farming by Xu Guangqi of China: tools, irrigation, gardening and more. In the Sengoku age intensive farming took hold and yields soared.
+
+@33064
+Seiryōki
+
+@33065
+Life of Doi Seiryō, a wise and brave warrior of the Saionji, in 30 volumes. Its 7th, Shinmin Kangetsushū, is known as Japan's oldest farming book.
+
+@33066
+Masamoto Travel Diary
+
+@33067
+Diary kept by the regent Kujō Masamoto for some three and a half years from 1501, vividly showing his rule of Hine estate in Izumi and its villages.
+
+@33068
+Mi no Kagami
+
+@33069
+Autobiography finished in 1617 by Tamaki Yoshiyasu, who served Mōri Motonari, Terumoto and Hidenari. A prized source on provincial warrior life.
+
+@33070
+Zenrin Kokuhōki
+
+@33071
+Three volumes by Zuikei Shūhō, Zen monk and Muromachi diplomat, detailing relations with Ming China and Korea from ancient times to his own day.
+
+@33072
+Karafune Diary
+
+@33073
+By Jinson, abbot of Kōfukuji. Records trading advice and price gaps between Japan and Ming China heard from Kusuba Sainin, a merchant of the Ming trade.
+
+@33074
+Kaitō Shokokuki
+
+@33075
+Gazetteer by the Korean Sin Sukju on Korea's relations with Japan and the Ryūkyū. A valuable source on medieval Japanese-Korean relations.
+
+@33076
+Shukuen Zakki
+
+@33077
+By Lu Rong of Ming China, on cupellation, a metallurgical method that reached Japan in 1533 and made its mining advance by leaps and bounds.
+
+@33078
+Umezu Masakage Diary
+
+@33079
+Diary of Umezu Masakage, Satake retainer, silver mine and town magistrate. A precious record of mining, castle finances and the life of all classes.
+
+@33080
+Shōmyō
+
+@33081
+Japan's oldest book on timber proportions, by Heinouchi Masanobu, master builder to the Edo shogunate: timber sizes, part names and other carpentry lore.
+
+@33082
+Shikan Yōhō
+
+@33083
+Castle-building book by Hōjō Ujinaga, founder of Hōjō-ryū strategy, who is said to have studied under Obata Kagenori. Records late Sengoku methods.
+
+@33084
+Heihō Yūkan
+
+@33085
+Castle-building book by Hōjō Ujinaga, founder of Hōjō-ryū strategy. Explains with diagrams how to choose a site, lay out the ground and what to heed.
+
+@33086
+Heihō Shikan
+
+@33087
+Castle-building book by Hōjō Ujinaga, founder of Hōjō-ryū. To lay out a mountain castle, it says, model it in sand, not on paper, before building.
+
+@33088
+Bukyō Zensho
+
+@33089
+Castle-building book by Yamaga Sokō, founder of Yamaga-ryū, Confucian and military scholar of the Akō domain. Records late Sengoku methods well.
+
+@33090
+Chikujōki
+
+@33091
+Sengoku-era guide to castle building, treating mountain castles and castles on the plain separately. The Asakura of Echizen secretly held a copy.
+
+@33092
+Gushikenki
+
+@33093
+Edo-period book on building given to Hōryūji by temple carpenter Taira Masataka. Teaches a carpenter's craft and says Niwa Nagahide devised the keep.
+
+@33094
+Records of the Historian
+
+@33095
+History by Sima Qian, who served Emperor Wu of Han; one of the Twenty-Four Histories. 130 volumes on China from the Yellow Emperor to Emperor Wu.
+
+@33096
+Kojiki
+
+@33097
+Japan's oldest history, compiled in the early Nara period: legends of the imperial line from the age of gods to Empress Suiko, such as the Heavenly Cave.
+
+@33098
+Bible
+
+@33099
+Holy book of Christianity, teaching the words of Jesus Christ. The one the missionary Francis Xavier gave Ōuchi Yoshitaka is said to have been leather-bound.
+

@@ -1,0 +1,816 @@
+@25000
+Choose a gift.
+
+@25001
+Enter the amount of\ngift money.
+
+@25002
+Choose a treasure\nto send as a gift.
+
+@25003
+This {0215} is surely fit for none but {C7}, so I had it readied for you.
+
+@25003.1
+My lord was most eager that {C7} should have this {0215}, so I have brought it with me.
+
+@25003.2
+This {0215} is a token of the {02010b01}'s heartfelt regard...
+
+@25004
+By way of greeting, if I may say so, I have brought you {021a} gold.
+
+@25004.1
+Forgive my bluntness, but here are {021a} gold from the {02010b01}.
+
+@25004.2
+It grieves me that I can show our good faith only in this way, but I bring {021a} gold.
+
+@25005
+I see armour peeping out of your robe. You mean to get something in return for that gift, don't you?
+
+@25005.1
+{C151}! So whether I get that gift depends on my answer, does it?
+
+@25005.2
+Such a trinket will not dazzle me... State your business.
+
+@25006
+Choose a title to\nrecommend.
+
+@25007
+Choose what you\nask for in return.
+
+@25008
+Enter the amount\nyou ask for.
+
+@25009
+Choose the treasure\nyou ask for.
+
+@25010
+It seems they have\nno {0215}.
+
+@25011
+I thank you most sincerely for granting me an audience. I am {020101} of {020b01}.
+
+@25011.1
+I am {020101} of {020b01}. I come bearing a message from my lord, {020301}.
+
+@25011.2
+To be received by you is the greatest honour. I am {020101} of {020b01}.
+
+@25012
+It has been a long while, {C7}. Today I come as envoy of the {02010b0204} clan.
+
+@25012.1
+It has been a long while, {C7}. Forgive my rudeness in calling unannounced.
+
+@25013
+{C7}... I humbly beg your pardon for this sudden visit...
+
+@25013.1
+{020107}, head of the {02010b0204} clan. {C7}... the matter is so grave that I have come in person.
+
+@25014
+Oh? {C13} has sent you... What is your errand? Speak.
+
+@25014.1
+An envoy from {C13}? That is a rare thing... Well, what is your business?
+
+@25014.2
+A messenger from {C13}, eh... I can guess most of it, but state your business.
+
+@25015
+{C7}, spare me the stiff greetings... Make yourself at ease.
+
+@25015.1
+{C7}... no need to act like strangers... Let me hear your business.
+
+@25015.2
+Ah, {C7}... It has been a long while... I am glad above all to see you so well.
+
+@25016
+{C7} in person? I, {020107}, am deeply honoured... And what brings you here?
+
+@25016.1
+For the head of a clan to come in person is no small matter... Let me hear it.
+
+@25016.2
+Ah, {C7}... Why have you come before me, {020107}, this day?
+
+@25017
+{C154}, I am grateful... It was well worth coming all this way!
+
+@25017.1
+{C154}, that is {C7} for you. You have my thanks!
+
+@25017.2
+That is {C7} indeed. It was well worth coming to ask you.
+
+@25017.3
+Nothing could please me more. I must return at once and tell my lord.
+
+@25018
+You dare make a fool of me, {020101}? You have some nerve... Remember this...
+
+@25018.1
+I never thought {C7} would turn so stubborn... There is no talking to you... I am going home.
+
+@25018.2
+I have begged you so earnestly, and still you refuse? How very regrettable...
+
+@25018.3
+{C7}, I only hope you will not come to regret this...
+
+@25018.4
+That is rather a convenient offer for you... I might consider it, if you were to say...
+
+@25018.5
+If you let them marry into my house, I will accept. What do you say?
+
+@25018.6
+There is no use lingering in your company... Farewell.
+
+@25019
+{020101} refused.\nThe diplomacy failed.
+
+@25020
+The alliance still has\nample time to run.\nNo need to extend it.
+
+@25021
+My lord desires a pact, for the prosperity of both the {020204} and {02010b0204} houses.
+
+@25021.1
+I bring my lord's words: "A pact with the {02010b0204} rests upon the will of Lord {020207}."
+
+@25022
+{C7}, for the good of both our houses, become an ally of the {02010b0204} clan.
+
+@25022.1
+Strife between us would profit neither side. Will you not make a pact with our house?
+
+@25023
+My lord does not wish to see the pact with Lord {020204} come to an end.
+
+@25023.1
+I bring my lord's words: "I wish the pact of {02020b0204} and {02010b0204} to last for ever."
+
+@25024
+Would the pact with the {02020b0204} lapse? The thought gave me no rest, so I came to ask in person.
+
+@25024.1
+The {02020b0204} and {02010b0204} are as one. Surely you do not wish our pact to lapse?
+
+@25025
+When {C7} asks me in person, I cannot refuse. I accept.
+
+@25025.1
+I accept. I cannot refuse a request from {C7}!
+
+@25025.2
+An offer beyond my hopes... It is I, {020107}, who should ask. Let us make a pact.
+
+@25025.3
+I am not without objections... but for the good of both houses, I shall accept.
+
+@25025.4
+Please, raise your head. {02020b0204} and {02010b0204} are good friends; no need for such ceremony.
+
+@25026
+{C7} has come in person, but this is too grave for a hasty answer. Please withdraw for now...
+
+@25026.1
+Even at the request of {C7}, this is one thing I cannot agree to...
+
+@25026.2
+Hmm... I am sorry, but I cannot give you a favourable answer.
+
+@25026.3
+I cannot answer at once. Please take your leave for today...
+
+@25026.4
+I am sorry, but the {02010b0204} clan has its own affairs to consider. Please take your leave...
+
+@25027
+The {02010b0204} and {02020b0204}\nclans formed an alliance.
+
+@25028
+The {02010b0204} clan extended\nits alliance with the\n{02020b0204} clan.
+
+@25029
+This daimyo is already\nbound by marriage.
+
+@25030
+There is no princess\nto give in marriage.
+
+@25031
+This daimyo is a woman.\nNo marriage is possible.
+
+@25032
+This daimyo is close kin.\nNo marriage is possible.
+
+@25033
+This daimyo has no kin\nofficer free to marry.
+
+@25034
+Choose the princess\nto give in marriage.
+
+@25035
+Choose which of your\nkin is to marry.
+
+@25036
+To build friendship between our houses, will you take our {020307} as your lawful wife?
+
+@25036.1
+My lord seeks friendship between our houses, and as proof wishes Princess {020307} to wed {C7}.
+
+@25037
+To bind our two houses fast, will you take our {020307} as your lawful wife?
+
+@25037.1
+Lasting friendship is my lord's dearest wish, and as proof, Princess {020307} would wed {C7}.
+
+@25038
+Ah... Princess {020307} as my wife! It is more than I could hope. Of course I accept!
+
+@25038.1
+I have heard of Princess {020307}; a lady worthy of the {02010b0204}. I eagerly await her.
+
+@25039
+Somehow I cannot warm to it... It is not a bad offer, but... I mean nothing more.
+
+@25039.1
+There must be a far better match for Princess {020307}... I must decline.
+
+@25040
+A princess of the {02010b0204}\nhas married into the\n{02020b0204} clan.
+
+@25041
+You have no alliance\nwith this daimyo.
+
+@25042
+I will speak plainly. Our pact with the {020204} clan ends this very day.
+
+@25042.1
+I bring my lord's words: "For good reason, the pact of {02010b0204} and {02020b0204} is now void."
+
+@25043
+Is that so...... Then you mean to destroy our house......
+
+@25043.1
+I see. Then from tomorrow we are foes. When next we meet, it will be on the battlefield.
+
+@25043.2
+But why? Do you mean to say you wish to cross swords with our house?
+
+@25043.3
+What...! It seems Lord {02020b0204} does not know the meaning of good faith.
+
+@25044
+The strong devour the weak; such is this age of strife... {C7} must surely know it... Farewell.
+
+@25044.1
+It pains me, but it is my lord's command and cannot be helped. Farewell.
+
+@25045
+The {02010b0204} clan broke\nits alliance with the\n{02020b0204} clan.
+
+@25046
+You broke an alliance\none-sidedly. Your officers\nare upset; Loyalty fell.
+
+@25047
+You broke a long alliance\none-sidedly. Many officers\ndespair of your bad faith.\nLoyalty fell sharply.
+
+@25048
+The fortune of the {02020b0204} is spent. {C7}, why not live out your days under my banner?
+
+@25048.1
+{C7}, before the {02020b0204} line is ended, join the {02010b0204} clan with good grace.
+
+@25048.2
+{C7}, join the {02010b0204} clan. I promise you will be generously treated!
+
+@25049
+I must preserve the {02010b0204} name at all costs... It has come to this: I will serve {C6}.
+
+@25049.1
+......Very well...... Together with {C7}, I will become a retainer of Lord {02020b0204}...
+
+@25049.2
+My fortune ends here... I humbly accept your offer. Please tell Lord {02020b0204}.
+
+@25049.3
+...Our house lacks the strength to win the realm... Better, then, to follow {02020b0204} for now.
+
+@25050
+You came all this way to say such a thing? Hmph... Kindly take your leave.
+
+@25050.1
+{C7}... did you think I would bend so easily? Never show your face before me again.
+
+@25050.2
+Tell Lord {02020b0204}... I will never bow to a fool such as you!
+
+@25050.3
+{020207}... I will let you keep that head this time. Now get out of my sight!
+
+@25050.4
+What nonsense! Someone throw this fellow out of the castle!
+
+@25051
+Our wish is to crush the ambition of {02020b01}! Do you imagine such as we would surrender!?
+
+@25051.1
+Brute force cannot rule a land... We are the last bulwark against {02020b01}'s tyranny. Begone.
+
+@25051.2
+Arms cannot master justice. We are the last loyal men in Japan. Do you think we will yield to you!
+
+@25052
+Even I, {020101}, have my pride as {0215}! Go, and mend your manners!
+
+@25052.1
+You dare threaten me, the {0215}? Quit my lands at once!
+
+@25052.2
+The people of {02020b01} know nothing of how to speak... Such insolence to the {0215}!
+
+@25053
+The {02020b0204} clan\nsurrendered and joined\nthe {02010b0204} clan.
+
+@25054
+{C6}, many retainers grumble at you: "To threaten an ally, of all things..."
+
+@25055
+Word spread that you\nthreatened an ally.\nLoyalty fell.
+
+@25056
+You have no gift money\nor treasure to send\nas tribute.
+
+@25057
+I have brought this {0215} as one fit for none but {C7}. Please accept it.
+
+@25057.1
+My lord was most anxious that {C7} should have this {0215}...
+
+@25057.2
+This {0215} is a token from the {02010b0204} for the {02020b0204} clan's constant support...
+
+@25058
+{C151}! Today I merely pay my respects. It is not much, but please accept these {021a} gold.
+
+@25058.1
+My lord entrusted me with {021a} gold, for {C7} to add to your war funds.
+
+@25058.2
+I bring {021a} gold, nothing less, as proof of friendship between {02020b0204} and {02010b0204}.
+
+@25059
+You came all this way, and with such fine gifts! You have my deepest gratitude.
+
+@25059.1
+Well, well... Please tell Lord {02020b0204} that I am grateful for this kindness.
+
+@25059.2
+Lord {02020b0204} is a thoughtful one, sending the very thing I have been wanting.
+
+@25060
+You have taken the trouble to come, but I am sorry: I cannot accept such a thing.
+
+@25060.1
+I see I am held cheap. To think such a thing would sway my heart...
+
+@25060.2
+Tell Lord {02020b0204} that I am not one to dance to so petty a scheme.
+
+@25061
+Friendship with the {02010b0204}\nclan is now {021a}.
+
+@25062
+You have no alliance with\nthis daimyo, so you cannot\nask for reinforcements.
+
+@25063
+You have already promised\ntroops to the {02010b01},\nso you cannot accept\nthis offer.
+
+@25064
+The {02010b01} already\nhave your promise to\nborrow troops.
+
+@25065
+The promise to borrow\ntroops from {02020b01}\nwill be cancelled.\nIs that all right?
+
+@25066
+It is because you are {C7} that I ask: please lend me troops when I attack a castle.
+
+@25066.1
+I come as deputy of the {02010b0204} to lean on {C7}. Please lend us troops for a siege.
+
+@25067
+Asked to my face like this, I can hardly refuse. I will help you any time.
+
+@25067.1
+Lord {02020b0204} is a dear ally. I will gladly lend them; call on me whenever you like.
+
+@25068
+I am sorry... Even though {C7} asks in person, I cannot give what I do not have.
+
+@25068.1
+As the {02020b0204} have their affairs, so do we... Please take your leave for today.
+
+@25069
+The {02010b0204} clan has promised\nto send reinforcements\nwhen you attack a castle.
+
+@25070
+The {02010b0204} clan's promise\nof reinforcements has\nbeen cancelled.
+
+@25071
+The {02010b01} cancelled\ntheir promise to borrow\ntroops from you.
+
+@25072
+There is no title\nyou can recommend.
+
+@25073
+This daimyo already holds\na higher title than any\nyou can recommend.
+
+@25074
+There is no post\nfit for this daimyo.
+
+@25075
+No post fit for this\ndaimyo is vacant.
+
+@25076
+Decide whether to\nrecommend a title\nor a post.
+
+@25077
+Choose a title to\nrecommend.
+
+@25078
+I deem {C7} a person fit to be {0215}, and I would recommend you myself, but...
+
+@25078.1
+As proof of the friendship of {02020b0204} and {02010b0204}, my lord would name {C7} {0215}.
+
+@25079
+That {C7} should bring me such a proposal in person... I accept it with all humility.
+
+@25079.1
+What a gracious offer. Please tell Lord {02020b0204} that I humbly accept.
+
+@25080
+"You fish for a dragon with minnow bait." Do you grasp my meaning, {C7}? Take your leave.
+
+@25080.1
+To fish for a woman with rank and honour, how very shallow! It shows Lord {02020b0204}'s calibre.
+
+@25080.2
+A kind offer, but my present station is quite enough for me... Please take your leave.
+
+@25081
+I am {020104} %s {020107}, retainer of the {02010b0204}. To be received is the highest honour.
+
+@25081.1
+I have come to court as envoy of {020301}. I am {020104} %s {020107}.
+
+@25082
+It is a joy beyond measure to learn that His Majesty enjoys good health.
+
+@25082.1
+I am {020104} %s {020107}. To be granted this audience is the highest honour.
+
+@25083
+You have come a long way from the backwoods. We permit it: draw a little nearer.
+
+@25084
+Choose a diplomatic\naction.
+
+@25085
+There is nothing\nyou can present.
+
+@25086
+No title is vacant.
+
+@25087
+You are allied with every\nother clan. No mediation\nis needed.
+
+@25088
+You are allied with every\nother clan. There is no\nclan to be punished.
+
+@25089
+Every clan but yours\nis already an Enemy of\nthe Court.
+
+@25090
+Your house is not an Enemy\nof the Court. No pardon\nis needed.
+
+@25091
+Choose what to present.
+
+@25092
+Enter the amount\nto present.
+
+@25093
+Choose a treasure\nto present.
+
+@25094
+Choose the clan the Court\nis to mediate with.
+
+@25095
+Choose the clan to be\npunished by the Court.
+
+@25096
+Choose the clan to be\nnamed Enemy of the Court.
+
+@25097
+My lord says he wishes to be of service to His Majesty. Pray accept this...
+
+@25097.1
+This is a proof of my lord's loyalty. Pray accept it...
+
+@25098
+It is but a little, yet it carries my lord's feelings. Pray accept it...
+
+@25098.1
+Whether it will please His Majesty or not...
+
+@25099
+My lord was most eager that His Majesty should have this, so I have come to court.
+
+@25099.1
+I have come to court to present this as a token of loyalty to His Majesty.
+
+@25100
+I have come to court to show my lord's loyal heart... and this gift is the proof of it.
+
+@25100.1
+In hope that it may please His Majesty, I have brought this offering.
+
+@25101
+Might I be granted a court title worthy of my devotion to the Emperor?
+
+@25101.1
+To serve His Majesty better, I beg a new title for my lord. He laments that his present one is far too poor for his strength.
+
+@25102
+Only His Majesty can settle the strife of our {02010b0204} and the {02030b0204}. Pray mediate between the two houses.
+
+@25103
+The {02030b0204} are sure to trouble His Majesty's heart. Pray sanction their punishment!
+
+@25104
+The {02030b0204} are rebels who disorder Japan. Pray order our {02010b0204} to strike them as Enemies of the Court!
+
+@25105
+You know how devoted our house is to the throne. To be an Enemy of the Court is sheer shame. Pray lift that stain!
+
+@25106
+Oh, We are much obliged.
+
+@25106.1
+We shall engrave your devotion to the Emperor upon Our heart.
+
+@25106.2
+We have taken Lord {02020b0204}'s devotion to the Emperor well to heart.
+
+@25107
+Only this much...? This is why the lower orders... Do not wonder if your sincerity is doubted!
+
+@25108
+Pray give Our regards to Lord {02020b0204}.
+
+@25108.1
+Never forget your devotion to the Emperor.
+
+@25109
+We appoint you {0215}.\n{C25108}
+
+@25109.1
+We confer {0215} upon you.\n{C25108}
+
+@25110
+A higher title is beyond us. Yet We can hardly send you off empty-handed... We grant you the right to name a {0215}.
+
+@25111
+What a shabby way to speak... We must be shown proof of your devotion in a form We can see...
+
+@25111.1
+Until you show proof of your devotion in a more visible form, a rank higher than now is...
+
+@25112
+Know your place! There is no cause for one of your lowly rank to be granted such a thing.
+
+@25113
+What are you saying? The {02020b0204} are in no position to call the {02030b0204} Enemies of the Court!
+
+@25114
+Even if Lord {02020b0204} asks it, that is a thing We cannot do.
+
+@25115
+If it is a request from none other than %s {02020b03}, We have no objection. We shall go to {020301} at once.
+
+@25116
+What, an envoy of His Majesty has come from the capital...? Show him in at once.
+
+@25117
+We come as His Majesty's deputy... You are Lord {020201}, are you not?
+
+@25118
+I am {020104} %s {020107}. It is a joy to learn that His Majesty enjoys good health.
+
+@25119
+We shall convey His Majesty's edict to Lord {02020b0204}. Listen with all reverence.
+
+@25120
+Yes, at once!
+
+@25121
+Good. See that you do not stray from the edict in any way...
+
+@25122
+Do you mean to slight His Majesty? We see it clearly. We shall not forget this day!
+
+@25123
+His Majesty is grieved by the strife of {02020b0204} and {02030b0204}. Make peace at once.
+
+@25124
+...If it is an imperial edict, there is no help for it... I humbly accept, and will make peace with {02030b0204}.
+
+@25125
+...That edict is a forgery... Likely the work of the {02030b0204}... I cannot obey such a thing.
+
+@25126
+As one who troubles His Majesty's heart, {02020b0204} shall be the target of a Punitive Order.
+
+@25127
+Indeed, the {02020b0204} are deeply devoted to the throne... Very well. From today they are Enemies of the Court no more.
+
+@25128
+We thank you. We shall go on serving His Majesty.
+
+@25129
+An Enemy of the Court may not even attend, yet We have allowed it. Be content with that mercy today.
+
+@25130
+...I understand... But we will come to court again and again until our name is cleared.
+
+@25131
+The conduct of the {02020b0204} gravely disturbs the peace of Japan. We declare them Enemies of the Court.
+
+@25132
+Wh...what...... We, Enemies of the Court......
+
+@25133
+Whether you perish as Enemy of the Court or soothe His Majesty's wrath rests with Lord {02020b0204}.
+
+@25134
+The Court's favour rose\nto {021a}.
+
+@25135
+The Court's favour fell\nto {021a}.
+
+@25136
+You gained the right to\nappoint a {0215}.
+
+@25137
+No new title\nwas granted.
+
+@25138
+No titles are\nleft vacant.
+
+@25139
+By imperial edict, the\n{02010b0204} and {02020b0204}\nclans made peace.
+
+@25140
+The Court would not mediate\nwith the {02020b0204} clan.
+
+@25141
+The Court issued a Punitive\nOrder against the\n{02010b0204} clan.
+
+@25142
+The Court would not issue\na Punitive Order against\nthe {02010b0204} clan.
+
+@25143
+The Court named the\n{02010b0204} clan an Enemy\nof the Court.
+
+@25144
+The Court refused to name\nthe {02010b0204} clan an\nEnemy of the Court.
+
+@25145
+The Court no longer treats\nthe {02010b0204} clan as\nan Enemy of the Court.
+
+@25146
+The Court would not stop\ntreating them as an Enemy\nof the Court.
+
+@25147
+The {02020b0204} clan rejected\nthe Court's mediation.
+
+@25148
+No daimyo is selected.
+
+@25149
+It cannot be cancelled.
+
+@25150
+You are Lord {020201}, I take it? I am {020101}, head of the {02010b0204} clan.
+
+@25150.1
+I am {020101}, retainer of the {02010b0204}. Today I come as my lord's deputy.
+
+@25151
+For the head of the {02020b0204} to walk into such a place... whatever can your business be?
+
+@25151.1
+You come in person to the likes of me... It seems you have something up your sleeve.
+
+@25151.2
+Oh? An envoy of {02020b0204}... I do not know what you will chirp, but I will at least hear it.
+
+@25152
+I will confirm your lands, so why not submit to me? I think it is for your own good, {C5}.
+
+@25152.1
+Will you not serve the {02010b0204} with your {C1}? Your {C1} will guarantee your lands.
+
+@25152.2
+The strong grow stronger; such are these warring times. Will you not come under the {02010b0204}?
+
+@25153
+You are true to your word? If my lands are confirmed, I will gladly come under your banner.
+
+@25153.1
+Even I do not think I can win with the {02020b0204} as my foe... So I will join the {02020b0204}.
+
+@25153.2
+If my lands are confirmed, it matters not whom I serve... Let me be counted among the {02020b0204}.
+
+@25154
+To perish in battle is a warrior's wish. If you would have me submit, beat me in war!
+
+@25154.1
+Better the head of a cockerel than the tail of an ox. I will submit to no man.
+
+@25154.2
+It seems Lord {02020b0204} fears me greatly. All the more reason not to submit!
+
+@25155
+Serve well and you shall have more than your own lands. I look to you to do great things!
+
+@25155.1
+{C154}, is that so? Leave the matter of your lands to me. I will report to my lord at once.
+
+@25155.2
+War is not the only way through these warring times. I thank you for your wise answer.
+
+@25156
+It seems you are set on crossing swords with me. It will be too late for regrets!
+
+@25156.1
+Is that so? You will learn in time what comes of scorning our {02010b0204} clan.
+
+@25156.2
+Have you not heard it is wise to shelter under a great tree? You will learn how fearsome that tree is.
+
+@25157
+I am {020101}, come from {02010c01}. Where is your village headman?
+
+@25158
+I am the headman who leads the uprising. What is it...?
+
+@25159
+How much gold will you hand out to calm the uprising?
+
+@25160
+We suffer just the same. When things improve, we will treat you well, so will you not stand down for now?
+
+@25161
+It may be only a stopgap, but we will give you {021a} gold. Will you not withdraw for now?
+
+@25161.1
+We are hard pressed too. I have found {021a} gold, so will you not bear with it for now?
+
+@25162
+...We will withdraw this time. But if you ever slight us again, we will rise at any moment!
+
+@25163
+...We understand how you feel. Even so, those still not content will carry on the uprising.
+
+@25164
+...Do you think so little will calm our anger? Please go home.
+
+@25165
+Some {021a} people were\nsatisfied and left the\nuprising.
+
+@25166
+The uprising has died down.
+
+@25167
+The people grew angrier,\nand some {021a} more\njoined in.
+
+@25168
+Mediation needs a daimyo of\nJunior 6th Rank Lower\nor higher.
+
+@25169
+A Punitive Order needs a\ndaimyo of Senior 5th Rank\nUpper or higher.
+
+@25170
+Naming an Enemy of the Court\nneeds a daimyo of Senior 4th\nRank Lower or higher.
+
+@25171
+There is no daimyo left\nbut you.
+

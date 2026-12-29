@@ -1,0 +1,1056 @@
+@19000
+~
+
+@19000.1
+~
+
+@19000.2
+~
+
+@19000.3
+~
+
+@19000.4
+~
+
+@19000.5
+~
+
+@19001
+...
+
+@19002
+!...
+
+@19003
+Yes, sir!
+
+@19004
+Yes!
+
+@19007
+W-What do you think you are doing!
+
+@19008
+...And why?
+
+@19009
+...May I ask why?
+
+@19010
+Understood. I shall see to it at once.
+
+@19011
+My apologies. The offer was turned down.
+
+@19012
+...Is that so.
+
+@19013
+...What is it?
+
+@19014
+Lord {020101}, an envoy from the Imperial Court has arrived.
+
+@19015
+{C7}, an envoy from the Imperial Court has come.
+
+@19016
+Welcome, and thank you for coming. ...Now, what brings you here today?
+
+@19017
+We wish to recommend you as shogun. Will you accept?
+
+@19018
+Accept the Imperial Court's request?
+
+@19019
+...It is an honour far above one such as me. I humbly accept.
+
+@19020
+His Majesty, too, dearly wishes for peace in the land. We are counting on you.
+
+@19021
+{020101} has been appointed shogun! The retainers seem delighted.
+
+@19022
+The burden is too heavy for me. Forgive me, but I must decline.
+
+@19023
+Lord {020101}, how very regrettable.
+
+@19024
+Lord {020101}, it seems a missionary has come calling at {02010c01}.
+
+@19025
+Allow him to preach Christianity?
+
+@19026
+Christianity has spread among the people of {020b01}.
+
+@19027
+The missionary went home.
+
+@19028
+It seems a missionary has come calling at {020b01}.
+
+@19029
+Lord {020101}, it seems a gunsmith has come calling at {02010c01}.
+
+@19030
+A Gunsmith Village can now be built.
+
+@19031
+It seems a gunsmith has come calling on {020101}.
+
+@19032
+It is I who am fit to rule the {0216} region. From this day, I am {0215}.
+
+@19033
+{C7}, congratulations on uniting the {0216} region.
+
+@19033.1
+{C7}, at last we have managed to unite the {0216} region.
+
+@19034
+Yes, at last we have reached a milestone. To mark it, I mean to take the title of {0215}.
+
+@19035
+What! {C7}, to hold the post of {0215}... I feel all our hardships have been repaid.
+
+@19035.1
+{C154}, is that so! Everyone will surely rejoice.
+
+@19036
+I shall need you all to keep working your hardest... I am counting on you.
+
+@19037
+Lord {020107}, I hear you have managed to unite the {0216} region.
+
+@19038
+Yes. To mark it, I intend to take the title of {0215}.
+
+@19039
+Oh... the post of {0215}, is it... Of what use is such an office in this day and age?
+
+@19040
+Unless I make use of every authority, I cannot keep my retainers bound to me. Please understand my plight.
+
+@19041
+It seems {020101} has been appointed {0215} by the {02020b01}.
+
+@19042
+It seems {020101} has assumed the title of {0215}.
+
+@19043
+Lord {020101}, an envoy from the shogunate has come.
+
+@19044
+{C7}, an envoy from the shogunate has come.
+
+@19045
+Welcome, and thank you for coming. ...Now, what brings you here today?
+
+@19046
+I wish to recommend you as {0215}. Pray accept.
+
+@19047
+...It is an honour far above one such as me. I humbly accept.
+
+@19048
+We would have you go on guarding His Lordship the shogun. We are counting on you.
+
+@19049
+{020101} has been appointed {0215}! The retainers seem delighted.
+
+@19050
+Hyōsuke, I hear you have something to tell me.
+
+@19051
+It hardly seems right that you, as father-in-law, have never once met your son-in-law.
+
+@19052
+What do you say... The season is pleasant. Why not meet him?
+
+@19053
+Propose a meeting with Lord {020201}?
+
+@19054
+Hmm, well... I may as well have a good look at what a fool my son-in-law is.
+
+@19055
+I am a busy man! I have no time to idle away with my son-in-law.
+
+@19056
+I hear my father has sent word that he wishes to meet you, my lord...
+
+@19057
+What... So you knew?
+
+@19058
+What do you intend to do?
+
+@19059
+Accept Lord {020101}'s proposal for a meeting?
+
+@19060
+I will meet him. The Fool face to face with the Viper... Does that not sound amusing?
+
+@19061
+What!?... It may be one of my father's schemes. Please do not go!
+
+@19062
+Never fear... I shall knock the wind out of the Viper.
+
+@19063
+No. He is a viper. There is no telling what he would do to me.
+
+@19064
+I see... I am relieved to hear that...
+
+@19065
+A few days later... {020107} had already reached Shōtokuji, the meeting place, and was awaiting {020207}.
+
+@19066
+Now then, I shall steal an early look at my son-in-law... Hyōsuke, come with me!
+
+@19067
+{020107} hid in a shabby hut by the highway and waited for {020207}'s party.
+
+@19068
+My lord, here comes Lord {020207}'s party.
+
+@19069
+Oh, is that so. Let's see... Hm? Hm! This is...
+
+@19070
+When did he raise troops like these? Grr... He is not to be taken lightly...
+
+@19071
+...But what on earth is that get-up of his? So the rumours are true after all?...
+
+@19072
+...Hyōsuke! I have had enough! I am going home to {02010c01}!
+
+@19073
+What are you saying at this late hour? Surely you need only meet him in informal dress, my lord.
+
+@19074
+That is true... but I have rather lost the appetite for it...
+
+@19075
+{020107}'s party returned to Shōtokuji unnoticed by {020207}. An hour later...
+
+@19076
+My son-in-law is slow... Hm? Hyōsuke, who is that?
+
+@19077
+Who indeed? That should be Lord {020207}'s waiting room...
+
+@19078
+...Oh! I see! That is my son-in-law!
+
+@19079
+What!?... ...Ah! It is indeed Lord {020207}!
+
+@19080
+That a single change of clothes could alter a man so... His folly may be nothing but an act...
+
+@19081
+...Hyōsuke! Show my son-in-law to the seat prepared for him.
+
+@19082
+...Lord {020204}, Lord {020107} is already here. Please come this way, Lord {020204}.
+
+@19083
+Is that so. You have done your duty well!
+
+@19084
+...I am {020107}.
+
+@19085
+I am {020201}.
+
+@19086
+Thereafter the meeting ended without the two exchanging another word.
+
+@19087
+On the way home after parting from {020207}... Hyōsuke spoke to the pensive {020107}.
+
+@19088
+{020207} really was as great a fool as the rumours said, was he not?
+
+@19089
+Hyōsuke... your eyes seem to be mere knotholes. When I am dead...
+
+@19090
+...{020307} will surely end up tying his horse at my son-in-law's gate...
+
+@19091
+W-What did you say!?
+
+@19092
+...I said that {020307} will one day become my son-in-law's retainer...
+
+@19093
+C-Can that truly be so!?
+
+@19094
+It is a pity, but... {020307} is far too small a man to match my son-in-law...
+
+@19095
+...It might not be such a bad thing to entrust my dream to my son-in-law...
+
+@19096
+A few days later, these words of {020107}'s reached the ears of {020307}.
+
+@19097
+What!? I am to end up as that fool's retainer!?
+
+@19098
+Who has said such a thing! ...Father!?
+
+@19099
+Grrrr... There are limits to how far a man may be mocked...
+
+@19100
+A firm alliance has been formed between the {020104} and {020204} clans.
+
+@19101
+The retainers all seem glad that {020207} is safe.
+
+@19102
+It seems Lord {020301} is indignant at Lord {020101}'s words.
+
+@19103
+From this day I, {020201}, make {02020c01} my base and set my sights on ruling the realm!
+
+@19104
+Lord {020107}, Lord {020201} has come. Will you receive him?
+
+@19105
+{020101} and {020201} have formed an alliance!
+
+@19106
+To lay a foundation of friendship between our houses, I would have Lord {020307} take our {020407} as his lawful wife.
+
+@19107
+It is a match far too good for the likes of {020307}. He will surely cherish her.
+
+@19108
+Soon after, Princess {020407} went as a bride to {020307}, {020201}'s heir.
+
+@19109
+Some time after {020101} moved to {02010c01}... Takugen Sōon, a monk of Zuisenji in Owari, visited {02010c01} at {020107}'s invitation.
+
+@19110
+{02010c01} has been renamed Gifu Castle. The retainers seem delighted.
+
+@19111
+It seems {020101} has begun building a new castle.
+
+@19112
+Welcome. I hear you have something to tell me today...
+
+@19113
+Lord {020107}, this is an ideal site for building a castle.
+
+@19114
+It will cost 15000 gold. What is your will?
+
+@19115
+Accept Okabe Mataemon's proposal?
+
+@19116
+I leave it to you! Build me a splendid castle, worthy of one who rules the realm by force!
+
+@19117
+What an honour! I will surely raise a magnificent castle! Please be patient for one year.
+
+@19118
+I still have things I must do. I have no money to build a castle.
+
+@19119
+Grrr... So {020b01} has been taken by the enemy... But I will not give up!
+
+@19120
+With Lord Nobunaga dead, there is no help for it... The building is called off...
+
+@19121
+With the Oda clan destroyed, there is no help for it... The building is called off...
+
+@19122
+Lord {020107}, the castle is complete! Please, come and see it.
+
+@19123
+...Yes! This is a marvellous castle! Well done, Mataemon!
+
+@19124
+With a prayer for peace and ease in the land, I name this castle "Azuchi Castle"!
+
+@19125
+Fine weather today... Right! {020207}! I am off for a long ride. Follow me!!
+
+@19126
+Please wait, my liege! Where are you going!?
+
+@19127
+To Chikubu Island!!
+
+@19128
+{020107} set off on a long ride with {020207} and five or six other mounted pages.
+
+@19129
+I hear His Lordship has gone all the way to Chikubu Island.
+
+@19130
+It is fifteen ri each way to that island... He will not be back today.
+
+@19131
+Say, say, then it would be all right for us to go out and have some fun in town, wouldn't it?
+
+@19132
+Well... Shall we go?
+
+@19133
+Yes, let's!
+
+@19134
+{020107}'s maids went out together to Kuwanomi-dera in the castle town, and passed a happy time hearing sermons and drinking tea. But...
+
+@19135
+His Lordship has returned!!
+
+@19136
+That did me good...
+
+@19137
+Contrary to the maids' expectations, {020107} came home while the sun was still high!
+
+@19138
+...Hm? Hey! Why have the maids not come out to greet me!?
+
+@19139
+?...They say they went to worship at Kuwanomi-dera...
+
+@19140
+What!? Unforgivable! Call every one of them back to the castle at once!!!
+
+@19141
+The maids who had gone out to enjoy themselves all came back deathly pale. The abbot of Kuwanomi-dera came too, to plead for them.
+
+@19142
+You lot! What do you mean by slipping out of the castle while I am away!
+
+@19143
+W-We are so sorry. We felt sure you would not return until tomorrow...
+
+@19144
+Unforgivable! What would you have done if anything had befallen the castle in your master's absence!!
+
+@19145
+Death for every last one of you!!
+
+@19146
+My liege, I beg you, pardon these women! Even at the cost of this humble monk's life...
+
+@19147
+So you dare shield them! Then you share their guilt!!
+
+@19148
+And so all the maids who had left the castle without leave, and the abbot of Kuwanomi-dera, were put to the sword...
+
+@19149
+All of you, are you ready! Lord {020301} has just brought us His Lordship's command!
+
+@19150
+We are to parade our forces for his inspection. The whole army now marches to Kyōto!
+
+@19151
+But as the army neared Kyōto, {020107}'s orders plainly changed to those for going into battle. The words {020107} spoke next astounded every man...
+
+@19152
+Hear me, all of you! Our enemy... is at Honnōji!!!
+
+@19153
+All of you, find {020207}! Take {020207}'s head, whatever the cost!
+
+@19154
+{020107}!!!
+
+@19155
+! M-My li... no, {020207}! So here you are!
+
+@19156
+What is the meaning of this outrage!?
+
+@19157
+...For the sake of all the people under heaven, I will have your life!
+
+@19158
+For all the people under heaven?... You colossal fool!!!
+
+@19159
+It is because the likes of you make playthings of the realm that the people suffer!
+
+@19160
+Can you... can you not understand that!!
+
+@19161
+...No matter. A realm seized by you will not last three days.
+
+@19162
+You are sure to fall to the Monkey, or to {020807}. Till then, cling to life as long as you can...
+
+@19163
+Wait, {020207}!
+
+@19164
+Hold, {020107}! I, {020307}, will be your opponent!
+
+@19165
+Out of my way, {020307}! I have no time to deal with you!
+
+@19166
+Taah!!
+
+@19167
+Grr, you insolent pup!
+
+@19168
+At that moment crimson flames burst up from {020207}'s bedchamber!!
+
+@19169
+My lord! It is dangerous! Please fall back for now!
+
+@19170
+I must, I must have {020207}'s head...
+
+@19171
+Thus {020201} vanished into the raging fire of Honnōji. {020107} never did lay hands on {020207}'s head.
+
+@19172
+{020107} at once sent spies across the land with news of {020207}'s violent death. However...
+
+@19173
+What? You have seized a man carrying a suspicious secret letter? ...Show me this letter.
+
+@19174
+"...The other day I slew {020201} at Honnōji..." ...{020107}!?
+
+@19175
+Lord {020207} is dead... through the treason of {020107}...
+
+@19176
+...It cannot be! W-What in the world am I to do now!?
+
+@19177
+My lord, pray keep your head. This is a chance in a thousand. If you seize it...
+
+@19178
+Hold your impudent tongue! ...Yet you have a point. First of all, we avenge Lord {020207}!
+
+@19179
+...There is no time to lose! {020907}! Order the whole army to withdraw at once!
+
+@19180
+{020401} gathered the entire army and raced for Kyōto with lightning speed. This is the famed "Great Return from Chūgoku" of {020407}.
+
+@19181
+At the report "The {020404} army is marching on Kyōto", {020107} cried out in alarm.
+
+@19182
+What!? {020407}'s army is coming this way!? That cannot be!
+
+@19183
+Shōbei! What has become of Lord {020607}!
+
+@19184
+When our envoy called, he was handed a letter and told that this was the answer.
+
+@19185
+"We owed Lord {020207} a great debt. We shall now shave our heads and console Lord {020207}'s spirit."
+
+@19186
+"We cannot side with a great criminal who has slain his own lord."
+
+@19187
+In that case our hope lies in Lord {020704}'s army. All of you, we make for Horagatōge!
+
+@19188
+My lord! What will you do at Horagatōge?
+
+@19189
+We wait at Horagatōge for Lord {020704}'s army to arrive!
+
+@19190
+...But however long {020107} waited, the army of {020701} never came.
+
+@19191
+Has heaven forsaken me... So be it, men! We shall meet {020407} on our own!
+
+@19192
+But against {020107}'s 13,000 stood {020407}'s 27,000. With even the key height of Mount Tennō lost, {020107} was ever a step behind, and was routed.
+
+@19193
+...Shōbei, where are we?
+
+@19194
+A place called Ogurusu, my lord.
+
+@19195
+I see...
+
+@19196
+I have avenged Lord Nobunaga. There is none but I to carry on his will.
+
+@19196.1
+Lord {020507} cannot ride out this crisis. The best he can hope for is to be flung into a storehouse.
+
+@19196.2
+I have nothing to lose even if I die here. I shall show them the mettle of a self-made man!
+
+@19197
+{020401} has become daimyo at {02040c01}.
+
+@19198
+I will not let a mere monkey put on airs. It is I, a hereditary vassal, who shall carry on Lord Nobunaga's will.
+
+@19198.1
+I would sooner die than live under {020407}. But first I will treat him to a taste of my spear!
+
+@19198.2
+What is that flatterer prating about? I will rip his tongue out!
+
+@19199
+{020501} has become daimyo at {02050c01}.
+
+@19200
+Continue the game as {020401}?
+
+@19201
+Continue the game as {020501}?
+
+@19202
+A visitor?... Show him in.
+
+@19203
+This is our first meeting. My name is {020107}.
+
+@19204
+Hmm... You appear to be a priest of the Tendai school...
+
+@19205
+...Indeed. I serve as abbot of the Nankōin on Mount Hiei.
+
+@19206
+?...I have a feeling I have met you somewhere before...
+
+@19207
+...! C-Can it be... ...Lord Mitsuhide?
+
+@19208
+So there is no deceiving your eyes, Lord {020207}... I live on in my shame.
+
+@19209
+Not at all... Lord Nobunaga was punished for treating a man of your calibre so poorly...
+
+@19210
+My own son, too, lost his life at a single word from that man...
+
+@19211
+...Lord Mitsuhide, or rather, Lord {020107}... Will you not serve me?
+
+@19212
+It was with that very intent that I came down from the mountain.
+
+@19213
+How welcome! I shall be relying on you, Lord {020107}!
+
+@19214
+Thus {020107} came to serve {020201}. In time {020107} would be feared as "the Black-Robed Chancellor".
+
+@19215
+This is a strange tale of what befell {020101} on a visit to Kamakura...
+
+@19216
+Ooh... So this is the wooden image of Lord Minamoto no Yoritomo...
+
+@19217
+...The road here seems to have been long, yet short...
+
+@19218
+To rise from empty hands to the very highest rank... Only you and I have done such a thing.
+
+@19219
+Though you, of course, came of a house descended from the Imperial line...
+
+@19220
+Your forebears, Lords Yoriyoshi, Yoshiie, Tameyoshi and Yoshitomo, all laboured for the warriors of the east.
+
+@19221
+So when you raised your banner to overthrow the Taira, they all rushed to your side.
+
+@19222
+Whereas I, {020107}, climbed to my present rank from lowly birth, with neither name nor lineage, so...
+
+@19223
+...if our deeds were compared, might one not say that I, {020107}, stand the higher...
+
+@19224
+The moment {020107} laid a hand on the image, it turned into Yoritomo himself!
+
+@19225
+...Now, I wonder about that...
+
+@19226
+!?... C-Can it be... L-Lord Yoritomo...?
+
+@19227
+Listen well, {020107}. It is not by your own strength alone that you are what you are today.
+
+@19228
+There was Lord Oda Nobunaga, who prized your talents and gave you every chance to use them...
+
+@19229
+There was Lady Nene, who supported you from the shadows...
+
+@19230
+...and the many officers and men who fought and threw away their lives for you...
+
+@19231
+It is with the support of so many that you stand where you do. Never think lightly of it.
+
+@19232
+Y-Yes, my lord! I shall engrave your precious lesson on my heart.
+
+@19233
+...Still, there is no denying that you and I are comrades who both reached the highest rank in the land.
+
+@19234
+Should you ever be in any difficulty, come and call on me whenever you like...
+
+@19235
+Y-Yes, my lord! ...Lord Yoritomo? Lord Yoritomo?
+
+@19236
+When {020107} looked up, Yoritomo had already vanished, and only the wooden image sat there as before...
+
+@19237
+{020101} was then in a very tangled position. His wife, Princess {020507}, was Imagawa Yoshimoto's adopted daughter; {020607}, wife of his heir {020401}, was {020201}'s daughter.
+
+@19238
+And the slayer of Imagawa Yoshimoto was none other than {020207}. Princess {020507} resented that her husband had joined his foe and wed her son to that foe's daughter.
+
+@19239
+Well, well, my lady. How good to find you in such health.
+
+@19240
+Lord {020307}, I hear you are going to {02020c01}. There is something I would ask of you.
+
+@19241
+Please deliver this letter to my father at {02020c01}.
+
+@19242
+Certainly! Leave it to me, {020307}. I shall be on my way.
+
+@19243
+Take care on the road...
+
+@19244
+That this one letter would plunge the {020104} clan into peril, neither {020307}, who bore it, nor {020607}, who wrote it, could know...
+
+@19245
+You have done well, {020307}. And in what humour did you find Lord {020207}?
+
+@19246
+My lord!... S-Something terrible has happened!
+
+@19247
+Calm yourself, {020307}! This is not like you. What is so terrible?
+
+@19248
+Lord {020207} says... the y-young lord and Lady Tsukiyama... are to cut their bellies at once...
+
+@19249
+Before I set out, her ladyship entrusted me with a letter to Lord {020207}...
+
+@19250
+And in that letter were set down twelve charges in all against the young lord and Lady Tsukiyama.
+
+@19251
+...Tell me what they are charged with.
+
+@19252
+Pale-faced, {020307} told Ieyasu the charges. As he heard them one by one, {020107}'s despair grew ever deeper...
+
+@19253
+That Lady Tsukiyama is in secret league with the {020804} clan, plotting to destroy both the {020104} and {020204} clans...
+
+@19254
+...Enough. And did Lord {020207} say anything?
+
+@19255
+That if the lady's grudge against the {020204} clan joins with {020407}'s rashness, they will surely bring harm on the {020104} clan...
+
+@19256
+...and that, for the future of both {020104} and {020204}, they must cut their bellies without delay...
+
+@19257
+I see... If that is what Lord {020207} has said, then my mind is made up...
+
+@19258
+Order {020401} and Princess {020507} to commit seppuku, as {020201} commands?
+
+@19259
+...I will go to {020407}!
+
+@19260
+...You are under grave suspicion. I banish you from {02040c01}. Leave this castle at once.
+
+@19261
+Do not play the innocent! Who was it that lost himself in those ruinous dances, and shot dead a man for dancing badly!
+
+@19262
+What!? Th-That was...
+
+@19263
+Do you not recall killing a blameless monk on your way from hawking, and drawing your bow on Yasumasa? Or beating Lady {020607}...
+
+@19264
+...Th-That was all, er...
+
+@19265
+...And to crown it all, you side with your mother, treat secretly with {020804} and plot to strike down me, {020107}...
+
+@19266
+...Do you still claim there is nothing suspicious! Someone drag this scoundrel out!
+
+@19267
+P-Please wait! I have never been in league with {020804}!
+
+@19268
+Father! Faaather!
+
+@19269
+{020407} was banished from {02040c01}. A few days later... the banished {020407} appeared before the despondent {020107}.
+
+@19270
+Father!
+
+@19271
+!?... W-Why are you here! Have you no shame, clinging on like this!
+
+@19272
+I know full well that I am clinging. I, {020401}, am ready to accept any punishment.
+
+@19273
+If you command it, I will not shrink even from death. But to say I plotted treason against you, Father, is too cruel...
+
+@19274
+Do you bid me go to my grandfather and great-grandfather as a son who turned against his father?
+
+@19275
+You disgrace yourself, {020407}! Enough of your pleas. Stay in confinement! Do you hear!
+
+@19276
+Father! Then do you truly believe that I was in league with {020804}!?
+
+@19277
+Enough! Go back at once!
+
+@19278
+Father... ...Very well. I will go back...
+
+@19279
+...Forgive me, {020407}! If the house of {020104} is to survive, there is no other way!
+
+@19280
+Meanwhile Princess {020507} was thrown into dismay at news of {020407}'s banishment. Just as she sought to explain, a messenger came from {020107}...
+
+@19281
+His Lordship says he wishes to speak with you about the young lord.
+
+@19282
+Very well. I shall make ready at once. Pray wait a moment...
+
+@19283
+Princess {020507} fearfully entered her palanquin. The party halted to rest near {02010c01}. Then, the very moment she made to step out!
+
+@19284
+My lady... Forgive me!
+
+@19285
+Aah! Is th...this... {020107}'s command... or is it Lady {020607}...
+
+@19286
+It is for the sake of the {020104} clan. Forgive me, my lady!
+
+@19287
+As long as... the house of {020104}... endures... I will c...curse it...
+
+@19288
+Lady Tsukiyama begged for the young lord's life, and took her own.
+
+@19289
+I see... She was a woman; something might have been arranged... So she took her own life...
+
+@19290
+Thus Princess {020507} departed this world. She, too, was one of the victims of an age of war.
+
+@19291
+I see... Mother is... Then I, {020407}, can no longer go on living either.
+
+@19292
+{020707}, I shall now take my own life. I ask you to be my second.
+
+@19293
+Tell my father this much: I, {020407}, never once plotted with {020804}...
+
+@19294
+...No, this too is clinging. Father surely knows well that I am innocent.
+
+@19295
+Young lord!
+
+@19296
+No, do not say what I just said. Tell him only that {020407} took his life with good grace.
+
+@19297
+Well then... ready? Do not miss your stroke and make me suffer...
+
+@19298
+!... Young lord!! Forgive me!!
+
+@19299
+Young loord!! Oooh...
+
+@19300
+Thus the affair of {020407} came to an end. Lady {020607}, admonished by {020107}, returned to the {020204} clan...
+
+@19301
+Even if {020407} were at fault, I can no longer endure such inhuman treatment!
+
+@19302
+Tell every commander: hold your own domains fast!
+
+@19303
+A few days later... {020107}, Princess {020507} and {020407} were face to face for the first time in many a day...
+
+@19304
+Lord {020207} is surely the man to bring peace to Japan... So I believed, and endured. But...
+
+@19305
+I can bear no more... {020407}, my lady, I, {020107}...
+
+@19306
+...mean to break with Lord {020207} and give battle. Will you lend me your strength?
+
+@19307
+What a thing to ask! I, {020407}, have been ready for it all along.
+
+@19308
+My lady... I have caused you nothing but hardship. Forgive me.
+
+@19309
+I am so happy... I feel all my past sufferings have been swept away.
+
+@19310
+Let us send Lady {020607} back to Lord {020207}... I cannot bring myself to kill her.
+
+@19311
+I agree. It is best that no blood be shed needlessly...
+
+@19312
+All shall be as you say...
+
+@19313
+Until now, each day was spent doing nothing but watching Lord {020207}'s face, but...
+
+@19314
+From today the whole {020104} clan shall join its strength and fight to the end!
+
+@19315
+{020207} meddled even in other houses' affairs, and at last {020107} declared the tie severed. What will become of the {020104} clan...?
+
+@19316
+First of all, I shall crush that {020104} whelp underfoot.
+
+@19317
+The 5th month of {021a}... {020201} left {02020c01} with some 40,000 men, to fulfil his ambition: "march on Kyōto and command the realm".
+
+@19318
+Meanwhile at {02010c01}, where word had come that {020207} was marching west, a war council dragged on with no end in sight...
+
+@19319
+My lord, do we sally out or hold the castle? Decide, I beg you! My lord!!
+
+@19320
+...I am sleepy. I am off to bed. All of you, get to sleep early.
+
+@19321
+My lord!! ...Ngh... Is this the end of the {020104} clan...?
+
+@19322
+With nothing decided, the council ended when {020107} left the room. That night...
+
+@19323
+My lord, news! {020207} is said to be resting at this very moment in Dengaku-hazama!
+
+@19324
+This is the perfect chance to take {020207}'s head. Your decision, my lord!
+
+@19325
+Will you march out?
+
+@19326
+Man's fifty years, set against the realms of heaven, are like a dream, an illusion...
+
+@19327
+Bring me my armour!! We march!!
+
+@19328
+{020107} dashed out of {02010c01} with only five horsemen. His men caught up in twos and threes, and by the time they sighted Yoshimoto's army they numbered hundreds.
+
+@19329
+Rain had begun to fall. When {020107}'s force reached Dengaku-hazama, {020207}'s men had taken off their armour to cool themselves and were all but naked...
+
+@19330
+The victory... is mine...
+
+@19331
+Listen! We want one thing only: {020207}'s life! Seek no other trophies!
+
+@19332
+Hm? Hm!? W-What is it, what is it!?
+
+@19333
+Lord {020201}, prepare to die!!
+
+@19334
+W-Who the devil are you!!
+
+@19335
+I am Mōri Shinsuke Hidetaka, page to {020101}! Lord {020207}, your life is mine!
+
+@19336
+Gwah!... T-To die... in a place... like this...
+
+@19337
+I, Mōri Shinsuke Hidetaka, have taken Lord {020201}'s head!!
+
+@19338
+Well done, Shinsuke!! All of you! Raise the victory cry!!
+
+@19339
+Ei, ei!!
+
+@19340
+Ooooh!!
+
+@19341
+Thus, by the surprise attack of a lifetime, {020101} slew {020207}. From then on the name of {020101} spread across the land in no time.
+
+@19342
+...Do not press me so. Let me think a little longer...
+

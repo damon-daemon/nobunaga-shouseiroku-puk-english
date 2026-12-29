@@ -1,0 +1,498 @@
+@38000
+Lord {020201}, I hear the missionary Father Valignano is going back to his homeland.
+
+@38001
+Shall I send for Lord {020101} and Lord {020301}?
+
+@38002
+Lord {020101}, Lord {020201} says there is an important matter. Will you go to see Lord {020207}?
+
+@38003
+Lord {020301}, Lord {020201} says there is an important matter. Will you go to see Lord {020207}?
+
+@38004
+Lord {020201}, the Christians among your retainers seem to be discontented.
+
+@38005
+Lord {020101}, the Christians among your retainers seem to be discontented.
+
+@38006
+Lord {020301}, the Christians among your retainers seem to be discontented.
+
+@38007
+The 1st month of 1582... Three of the foremost Christian warlords of Japan, {020101}, {020201} and {020301}, met together...
+
+@38008
+Lord {020207}, what business makes you summon us today?
+
+@38009
+I have sad news... The missionary Father Valignano is returning to his homeland.
+
+@38010
+What!... We shall miss him sorely.
+
+@38011
+So I have a proposal for you two.
+
+@38012
+What might it be?
+
+@38013
+What say we each send one person from our house as envoys to the Pope in Rome?
+
+@38014
+Oho... And Father Valignano would take them there, you mean.
+
+@38015
+Exactly. We can hardly go ourselves, after all...
+
+@38016
+Very well.
+
+@38017
+I agree too.
+
+@38018
+Then... from my house I shall send Hara Martinho, one of my kin.
+
+@38019
+I shall send Itō Mancio, the grandson of my niece.
+
+@38020
+And I, my cousin Chijiwa Miguel, and Nakaura Julian, who studies at the seminary in my domain...
+
+@38021
+Valignano gladly agreed to the request of the three. Then came the day four boys set out into the world...
+
+@38022
+Take good care of yourselves on the journey, all four of you.
+
+@38023
+Mancio! You are the chief envoy. See that you carry out your duty well!
+
+@38024
+I understand!
+
+@38025
+You other three, help Martinho, and be good friends.
+
+@38026
+Yes!
+
+@38027
+Then we are off!
+
+@38028
+Father Valignano, I put the four of them in your care.
+
+@38029
+Me understand. Me bring four boys safe to Pope, for sure.
+
+@38030
+May God's protection go with you...
+
+@38031
+And so the four boys, hearts swelling with hope, set sail for Europe, a land they had never seen...
+
+@38032
+Monkey! What is it you want to talk about?
+
+@38033
+Do you know of a man named Tsubouchi Sekisai, held in the dungeon of {02010c01}?
+
+@38034
+...Ah, I seem to recall some such fellow. What of him?
+
+@38035
+They say that man trained in Kyōto and is a superb cook.
+
+@38036
+What say you to formally taking him into service?
+
+@38037
+Take {020201}'s advice?
+
+@38038
+Very well! Have him make tomorrow's breakfast. If it is good, I will take him on.
+
+@38039
+Yes, my lord! I shall arrange it at once.
+
+@38040
+The next morning... a feast too lavish to be breakfast was set before {020101}.
+
+@38041
+Hmph... It looks none too bad. Let us see...
+
+@38042
+Munch, munch... ......... ...Sekisai!!!
+
+@38043
+Yes... Is something amiss?
+
+@38044
+Who could eat such watery fare! I have no use for a poor cook. Off with his head at once!
+
+@38045
+Please wait! Will you not grant me one more chance?
+
+@38046
+If that too displeases you, you may carve me up however you like.
+
+@38047
+So this time you are confident? Hm... Very well! Make tomorrow's breakfast too. And if it is bad,
+
+@38048
+off comes your head!
+
+@38049
+As you command.
+
+@38050
+And the next morning...
+
+@38051
+Sekisai!! This meal is no different at all from yesterday's!!!
+
+@38052
+I made it the same on purpose, so you might compare the taste. Please, try it first.
+
+@38053
+Hmph... Let us see... Munch... Hm? Hey! Did Sekisai make this?
+
+@38054
+Indeed, my lord.
+
+@38055
+If you can make food this good, make it from the start!! Oh well, I'll take you on.
+
+@38056
+I am most grateful for your kindness. Now I shall take my leave.
+
+@38057
+When Sekisai left the room, {020207} was standing there.
+
+@38058
+Master Sekisai, what on earth was all that about?
+
+@38059
+Yesterday's meal was seasoned in the finest Kyōto style. It seems that did not suit his palate.
+
+@38060
+So today I tried seasoning it in the country style.
+
+@38061
+Later these words of Sekisai's travelled round to {020107}'s ears. They say {020107} answered thus:
+
+@38062
+If he is to be my cook, it is only natural that he cook to suit my palate!
+
+@38063
+I am content with what I eat now. Cooking up the realm comes before that.
+
+@38064
+...Now you say it, so it does. Forgive me, I spoke out of turn.
+
+@38065
+Oh, Monkey! How did it go? Did you get the Ranjatai?
+
+@38066
+...My apologies. It seems His Majesty's sanction is needed. First, my report...
+
+@38067
+What do you mean by bringing troops into these precincts! Do you dare such violence knowing this is Tōdaiji?
+
+@38068
+I am {020201}, retainer of the {020104} clan! By my lord's order, I come for Tōdaiji's treasured incense, the Ranjatai!
+
+@38069
+What?... {020107} wants the Ranjatai? Ha ha ha! How absurd! ...{020207}, was it? Listen well.
+
+@38070
+The Ranjatai is held in trust from the Court. Without His Majesty's sanction, no one may so much as touch it.
+
+@38071
+If you want the Ranjatai so badly, tell {020107} to obtain the imperial sanction!
+
+@38072
+Though not even Taira no Kiyomori or Minamoto no Yoritomo could win it. Can {020107}, I wonder?
+
+@38073
+...Understood. I shall faithfully convey those words to Lord {020107}.
+
+@38074
+...So there you have it. What will you do?
+
+@38075
+Send an envoy to tell the Court you wish for the Ranjatai?
+
+@38076
+I see. Then send an envoy to the Court at once and petition for the Ranjatai.
+
+@38077
+Once I have the Ranjatai, it proves the Court ranks me above Kiyomori and Yoritomo.
+
+@38078
+It proves they accept me as master of the realm. To win the Ranjatai is worth an army of a million.
+
+@38079
+Understood! I shall leave for the Court at once.
+
+@38080
+News that {020107} sought the Ranjatai raced across the land. Many daimyo mocked it as {020107}'s folly. And yet...
+
+@38081
+Wh-what!? The Court has given {020107} sanction to cut the Ranjatai!?
+
+@38082
+H-how in the world did that happen!! I c-can't believe it!!
+
+@38083
+Curse {020107}... To put pressure on His Majesty! What disrespect!!
+
+@38084
+Against every daimyo's expectation, {020107} was granted the sanction, and headed straight for Tōdaiji...
+
+@38085
+I am {020101}!! By His Majesty's sanction, I shall cut a piece of the Ranjatai!
+
+@38086
+Kh... With the sanction, there is no help for it. I will show you to the Shōsōin.
+
+@38087
+Hmph... So this is the Ranjatai. Carry it to {020b01}! We cut it in the castle!
+
+@38088
+Wait! The Ranjatai never leaves these gates! You may not take it out of this temple!
+
+@38089
+Where I cut it is my affair. Would you slight the sanction? Everyone! We are leaving!
+
+@38090
+Curse {020107}... Buddha will surely punish you...
+
+@38091
+This affair shocked the daimyo of the land. Not at {020107} for winning the Court over, but at {020107} for bending it to his will...
+
+@38092
+I have no time to fret over the Ranjatai now. Monkey! Forget this business. I shall forget it too.
+
+@38093
+Lord {020107}, I must speak. If Suruga, Kai and Sagami go on fighting, only our enemies will profit.
+
+@38094
+With respect, I, {020407}, have some little confidence in my powers of speech.
+
+@38095
+I shall reason with Lord {020204} and Lord {020304} and put an end to this strife without fail.
+
+@38096
+Lord {020107}, I beg you, leave it to this humble monk!
+
+@38097
+Entrust the talks to {020401}?
+
+@38098
+You honour me! Then I shall set out for the {020204} clan at once.
+
+@38099
+Ah, Master {020407}. Is Lord {020107} in good health? And what brings you here today?
+
+@38100
+Lord {020207}, if Kai, Sagami and Suruga go on fighting, only your enemies will profit.
+
+@38101
+Will you not agree to an alliance of the three houses, {020204}, {020304} and {020104}?
+
+@38102
+Agree with {020407} and join the alliance?
+
+@38103
+It is as you say. I, {020207}, will consent to this proposal.
+
+@38104
+I am most grateful! Then I shall go to Lord {020307} at once.
+
+@38105
+Ah, Master {020407}. Is Lord {020107} in good health? And what is your business today?
+
+@38106
+Lord {020307}, if Sagami, Kai and Suruga go on fighting, only your enemies will profit.
+
+@38107
+Will you not agree to an alliance of the three houses, {020304}, {020204} and {020104}?
+
+@38108
+Agree with {020407} and join the alliance?
+
+@38109
+It is as you say. I, {020307}, consent to this proposal.
+
+@38110
+I am most grateful! Now the three-province alliance is sealed. I shall report to my lord at once.
+
+@38111
+My lord, splendid! The three-province alliance is sealed. Now our lands need not be drained.
+
+@38112
+Later the daughters of {020107}, {020207} and {020307} married into the {020204}, {020304} and {020104} clans, sealing the Sagami-Kai-Suruga alliance.
+
+@38113
+Your smooth talk will not sway me. Tell Lord {020107} his designs are all too plain.
+
+@38114
+What... I never thought Lord {020307} would be so deaf to reason...
+
+@38115
+My lord, my deepest apologies. Lord {020307} has refused us.
+
+@38116
+You have a glib tongue. Tell Lord {020107} his designs are all too plain.
+
+@38117
+What... I never thought Lord {020207} would be so deaf to reason...
+
+@38118
+My lord, my deepest apologies. Lord {020207} has refused us.
+
+@38119
+What... I never thought my lord would be so deaf to reason...
+
+@38120
+One day... {020201} was summoned by an old acquaintance, Kimura Hitachi-no-suke, a retainer of the {020104} clan.
+
+@38121
+Well, well, Lord Hitachi! Good to see you looking well. What brings this about today?
+
+@38122
+Lord {020207}... This is truly a difficult thing to ask of you...
+
+@38123
+What, what! After all we are to each other? Out with it!
+
+@38124
+...Then I will say it. I want you to do away with Lord {020107}.
+
+@38125
+Oh, is that all... ...What!? Kill {020107}!? What on earth is this about!
+
+@38126
+Lord {020107} once named Lord {020307} as heir, but last year little Lord Ohiroi was born...
+
+@38127
+Aha, so {020307} has become a nuisance to {020107}, is that it?
+
+@38128
+Indeed... Of late Lord {020307} has grown reckless with despair. At this rate, Lord {020107} will...
+
+@38129
+...Right! Very well. Since it is you who ask, I will do it for you!
+
+@38130
+...I am in your debt. If you succeed, I will recommend you for Middle Counsellor.
+
+@38131
+Oh! Middle Counsellor! As Middle Counsellor, with a fair princess, I could... Heh heh heh...
+
+@38132
+...Well then, I am counting on you.
+
+@38133
+A few days later, {020207} stole into {02010c01}. The guard was lax, and he easily slipped into {020107}'s bedchamber.
+
+@38134
+Zzz... Zzz...
+
+@38135
+So this is {020107}... Aye, seen up close, he truly has a monkey's face.
+
+@38136
+...{020307}!!! What do you think you're doing!! ...Zzz...
+
+@38137
+...Phew, that gave me a start. Now then... prepare yourself.
+
+@38138
+...Hm? Is this not the famed celadon treasure, the Seiji Chidori?
+
+@38139
+While I'm at it, I think I'll take this home with me. Don't mind if I do...
+
+@38140
+The moment {020207} laid a hand on the Seiji Chidori, the bird ornament on its lid let out a shrill cry!!
+
+@38141
+D-damn!
+
+@38142
+Intruder!! Guards! Guards!! Hm! You're {020201}!!
+
+@38143
+...Ha ha ha!! Now there's no help for it. Indeed, I am {020201}!
+
+@38144
+What are you here for, thief! Did {020307} hire you to steal my life?
+
+@38145
+Thief... Ha ha! What talk from the great robber who stole all sixty-odd provinces of Japan!!
+
+@38146
+This Seiji Chidori is worth far more to me than your life!!
+
+@38147
+You dare, thief! Is anyone there! Seize this insolent wretch!!
+
+@38148
+{020207} was seized by {020107}'s guards and, for plotting to kill {020107}, sentenced to be boiled alive. And then the day came...
+
+@38149
+{020207}! Do you still refuse to name the one who hired you? Well!
+
+@38150
+Enough! How many times must I say I was after the Seiji Chidori!!
+
+@38151
+Grr... Stubborn wretch! Officers! Light the fire under the cauldron!!
+
+@38152
+Yes, sir!
+
+@38153
+Ngh... This little heat is nothing to the great {020207}!!
+
+@38154
+Big words, {020207}! Officers! Pile on more firewood!
+
+@38155
+W-wa ha ha... This is nothing...
+
+@38156
+As his senses began to fade, {020207} saw Hitachi-no-suke watching the execution from afar. The two spoke with their eyes.
+
+@38157
+Lord Hitachi! ...As you see. Forgive me.
+
+@38158
+Not at all... It is I who must apologise for drawing you into such a plot.
+
+@38159
+{020107}'s inquiries will grow harsh now. You had best be ready.
+
+@38160
+I am fully resolved... We shall meet soon in the world beyond.
+
+@38161
+I see... Then I'll go on ahead...
+
+@38162
+Everyone! Hear {020207}'s death poem! Carve it deep in your hearts!!
+
+@38163
+The beach at Ishikawa may run out of sand, but the world will never run out of thieves...
+
+@38164
+So {020201} ended his turbulent life by an execution without precedent: boiled alive in a cauldron...
+
+@38165
+{021a}, month {021b}. At last the Ten Braves have gathered under {020101}.
+

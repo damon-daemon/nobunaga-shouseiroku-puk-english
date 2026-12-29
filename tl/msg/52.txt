@@ -1,0 +1,2448 @@
+@52000
+I am Takeda Shingen, head of the Takeda. I've come from Tsutsujigasaki in Kai to teach you the art of war.
+
+@52001
+Enriching and guarding your land matter, but alone they won't widen your domain.
+
+@52002
+One road to a wider domain can't be avoided: war.
+
+@52003
+Castles can be taken without bloodshed, but only great powers can do it.
+
+@52004
+For a small power to grow, it must first win in battle.
+
+@52005
+Yet don't let hot blood carry you off. First, learn what war is.
+
+@52006
+As the old saying goes, "Know your enemy, and in a hundred battles you will be in peril..."
+
+@52007
+M-My lord, that is not how the saying goes...
+
+@52008
+Forgive me, I seem to have muddled something. Well, do not fret over trifles.
+
+@52009
+Now, fighting another power is called war. It breaks out in three cases.
+
+@52010
+One: you attack another power's army, or yours is attacked. That is a "field battle", army against army.
+
+@52011
+If you wipe out an enemy army in a field battle, you may take its officer prisoner.
+
+@52012
+Two: you attack another's castle, or yours is attacked. That is a "siege battle", armies against a castle.
+
+@52013
+Attack another power's castle and win the siege, and that castle becomes yours.
+
+@52014
+Last, when you join others' siege as "reinforcements".
+
+@52015
+As reinforcements, you gain neither castle nor officers.
+
+@52016
+I, who have seen countless battlefields, am explaining this. So deer it well in mind.
+
+@52017
+M-My lord, you mean "bear" it in mind, not "deer". (So a double really won't do...)
+
+@52018
+Now I will explain how to make an army unit.
+
+@52019
+An army unit can attack enemy armies and castles, and seize branch castles.
+
+@52020
+Make army units with the castle command [Sortie]. Move the cursor to it and press {B}.
+
+@52022
+Choose <Army>.
+
+@52023
+Choose the officer to make into a unit.
+
+@52024
+"WAR" and unit aptitude affect the army's attack strength. High "INT" also makes an officer harder to trick.
+
+@52025
+Once you have chosen the officer, you set the army's troops and so on on this screen.
+
+@52026
+First, have a look at the screen.
+
+@52027
+These are the goods held in that castle.
+
+@52028
+You share these goods out to the army.
+
+@52029
+Ironclads are special: your power owns them, not a castle. Any it has are shown here.
+
+@52030
+These are the army's units and placement. An army can field up to 5.
+
+@52031
+The 5 are Units 1 to 5, and Unit 1 is the army's headquarters.
+
+@52032
+The officer leading the army is in this headquarters. It looks unlike the other units.
+
+@52033
+If headquarters hits 0 troops in a field battle, the army is wiped out. Place it with care.
+
+@52034
+Next, these are each unit's troops.
+
+@52035
+The maximum troops depend on the officer's rank.
+
+@52036
+Captain 400, General 500,\nCommander 600, Elder 750,\nSenior Elder 900, Daimyo 1000,\nroughly speaking.
+
+@52037
+The placement of the units is the army's "formation". It sets where they stand on the field map.
+
+@52038
+I explain formations in <3-3 Fighting Armies>.
+
+@52039
+Now, more about the screen.
+
+@52040
+This shows whether the army has cannon and ironclads.
+
+@52041
+"Yes" means the army is equipped with them.
+
+@52042
+This is the amount of rice.
+
+@52043
+It holds up to 3000. Short of rice, soldiers flee. At 0 troops the army is wiped out and the unit disbands.
+
+@52044
+Now, as for the controls,
+
+@52045
+look here.
+
+@52046
+You are now in "Confirm Mode".
+
+@52047
+Press {B} and
+
+@52048
+you are in "Troop Count Mode".
+
+@52049
+Press {B} once more and
+
+@52050
+you are in "Placement Mode".
+
+@52051
+Press {B} yet again and
+
+@52052
+you return to "Confirm Mode".
+
+@52053
+So each press of {B} switches between "Confirm", "Troop Count" and "Placement" modes.
+
+@52054
+What you can enter or change differs in each mode.
+
+@52055
+First, "Confirm Mode".
+
+@52056
+Choose the cannon and press {B} there.
+
+@52057
+"No" changes to "Yes".
+
+@52058
+Choose the cannon again and press {B}, and
+
+@52059
+it returns to "No".
+
+@52060
+Each press of {B} switches between "No" and "Yes".
+
+@52061
+Ironclads work the same way.
+
+@52062
+With 0 cannon or ironclads, pressing {B} will not switch it to "Yes".
+
+@52063
+Choose the rice bar and press {B}, and
+
+@52064
+you enter the amount of rice.
+
+@52065
+But it starts at the maximum, 3000, so leave it unless the castle is short of rice.
+
+@52066
+Choose [Max] and press {B}, and
+
+@52067
+troops, rice and every other figure are set to the maximum.
+
+@52068
+But these too are at their maximum from the start,
+
+@52069
+so leave them be unless you want to enter the figures again one by one.
+
+@52070
+Now, next is "Troop Count Mode".
+
+@52071
+Choose a unit and press {B}, and
+
+@52072
+you enter that unit's troops again.
+
+@52073
+They start at the maximum, so only enter them to lower them.
+
+@52074
+Choose a unit and press {B}, and
+
+@52075
+you change the type of unit.
+
+@52076
+Each press of {B} switches to another type.
+
+@52077
+Each type of unit looks different.
+
+@52078
+This is Infantry.
+
+@52079
+This is Cavalry.
+
+@52080
+This is Gunners.
+
+@52081
+And this is Mounted Gunners.
+
+@52082
+All start as Infantry. Cavalry or Gunners need as many horses or guns as troops.
+
+@52083
+Mounted Gunners need an officer with the "M.Gun" skill, and as many horses and guns as troops.
+
+@52084
+Last, "Placement Mode".
+
+@52085
+Choose a unit, press {B},
+
+@52086
+then choose another square.
+
+@52087
+Choose a square that another unit holds, and
+
+@52088
+the two swap places.
+
+@52089
+Then return to "Confirm Mode",
+
+@52090
+choose [OK] and press {B}, and
+
+@52091
+the army unit is made and can be placed on the strategy map.
+
+@52092
+Now I will explain how to fight another power's army.
+
+@52093
+War between armies is called a field battle. Attack another power's army, or be attacked, and one begins.
+
+@52094
+You attack with an army unit.
+
+@52095
+I explain how to make one in <3-2 Making an Army>.
+
+@52096
+To attack, first move to a square next to the other power's army.
+
+@52097
+Choose the square and press {B} there.
+
+@52098
+When the move ends, the unit window appears.
+
+@52099
+Choose [Attack].
+
+@52100
+Move the cursor toward the enemy army to attack and press {B}.
+
+@52101
+Now it is a field battle, and the view switches to the field map.
+
+@52102
+Your units' places on the field map depend on the army's "formation" and "facing".
+
+@52103
+First, an army has a "facing": front, back, left and right.
+
+@52104
+The way the army unit is heading is its front.
+
+@52105
+The formation also faces as the army does on the strategy map.
+
+@52106
+Front left is the front.
+
+@52107
+For example, fight a field battle in this formation, and
+
+@52108
+the field map shows it like this.
+
+@52109
+Mind you, this holds only when you attack, or are attacked from the front.
+
+@52110
+Attacked from the left or right, it is like this,
+
+@52111
+and attacked from behind, they are placed like this.
+
+@52112
+Attacked from the side or rear, you also can't give commands for 1 turn, and units may become confused.
+
+@52113
+Your army could be wiped out while you can do nothing.
+
+@52114
+In short, attack the enemy from the side or rear,
+
+@52115
+and take attacks from the front. That gives you the edge.
+
+@52116
+But take care: an army on a branch castle turns to face any attacker.
+
+@52117
+Now I will explain how to fight a field battle.
+
+@52118
+When a field battle starts, the battle screen appears.
+
+@52119
+First, I will explain how to read it.
+
+@52120
+These are the name of the officer leading each army, his "WAR", and the army's morale.
+
+@52121
+Morale falls little by little as the enemy attacks. At 0 morale, the army is wiped out.
+
+@52122
+These are the year, month, weather and turns left.
+
+@52123
+The weather affects which commands units can use and how fire spreads.
+
+@52124
+In rain or snow you can't set fires or shoot guns and cannon. Fires may also go out.
+
+@52125
+The field map shows the units of both the attackers and the defenders.
+
+@52126
+A line in the middle divides the two sides. No one can cross it to the enemy's side.
+
+@52127
+At most 3 units can touch the line, but if all 3 are wiped out,
+
+@52128
+the unit behind moves up 1 square to the line by itself.
+
+@52129
+The terrain of the army's square on the strategy map becomes that of the field map.
+
+@52130
+Each terrain looks different. There are 10 kinds, as follows.
+
+@52131
+Top left: Hills, Horse Pasture\nBottom right: Marsh
+
+@52132
+Top left: Field\nBottom right: Paddy
+
+@52133
+Top left: Town, Village, Gunsmith Village\nBottom right: Road
+
+@52134
+Top left: Sea, Lake, River Mouth\nBottom right: River
+
+@52135
+Top left: Plain\nBottom right: Branch castle
+
+@52136
+Terrain effects also differ with the kind of terrain.
+
+@52137
+The higher the terrain effect, the stronger a unit's attack and defence.
+
+@52138
+It is high on branch castles, barriers, towns and hills, low on water, marsh and the like.
+
+@52139
+This is a unit.
+
+@52140
+Attackers and defenders alike have up to 5 units in an army.
+
+@52141
+The 5 are placed on the field map by the formation of the army unit.
+
+@52142
+These are each unit's troops.
+
+@52143
+This is the unit aptitude of the officer leading the army.
+
+@52144
+It ranks S, A, B, C, D, E. The higher, the stronger the unit's attack and defence.
+
+@52145
+And this is headquarters.
+
+@52146
+Headquarters bears the headquarters mark.
+
+@52147
+It is the unit of the officer who leads the army.
+
+@52148
+If headquarters drops to 0 troops, the army is wiped out.
+
+@52149
+Next, I will explain how a field battle proceeds.
+
+@52150
+In a field battle, each unit in turn gets a chance to use a command.
+
+@52151
+This chance to use a command is called a "turn".
+
+@52152
+The commands used in a field battle are called "field battle commands".
+
+@52153
+The higher an officer's "WAR" and the army's morale, the sooner the turn comes.
+
+@52154
+When a turn comes, the field battle commands appear.
+
+@52155
+Choose a field battle command and press {B}.
+
+@52156
+Commands you can use are in white,
+
+@52157
+and those you cannot use are in black.
+
+@52158
+Usable commands depend on the officer's abilities and the unit type.
+
+@52159
+I explain unit types and commands in <3-5 Unit Types>.
+
+@52160
+Attacking an enemy unit lowers its troops and morale. At 0 troops the unit is gone.
+
+@52161
+When its command is done, the turn ends and passes to another unit.
+
+@52162
+A field battle goes on in this way, giving field battle commands turn by turn.
+
+@52163
+Turns vary with the season: months 3-5 are spring, 6-8 summer, 9-11 autumn, 12-2 winter.
+
+@52164
+A field battle lasts at most 5 turns in summer, 4 in spring and autumn, 3 in winter.
+
+@52165
+Now for the types of unit.
+
+@52166
+There are 6 types of unit: Infantry, Cavalry, Gunners, Mounted Gunners, Navy and Ironclad.
+
+@52167
+Each unit uses its own commands, and its type decides the choices under Attack.
+
+@52168
+First, Infantry.
+
+@52169
+Made up of soldiers alone, it is the most basic unit.
+
+@52170
+Its attacks are Normal, Bows and Joint. With cannon, it can fire them once a turn.
+
+@52171
+With the "FireAr" skill, Bows shoot fire arrows. They hit harder and may set units alight.
+
+@52172
+But not in rain. Fires may also go out.
+
+@52173
+Bows hit enemies from afar at no risk to you. Better Infantry aptitude means longer range.
+
+@52174
+Cavalry.
+
+@52175
+Soldiers and as many horses. Good for officers with high Cavalry aptitude.
+
+@52176
+Its attacks are Normal, Joint and Rush.
+
+@52177
+With the "Lance" skill, Rush hits harder. It deals heavy blows, but your unit suffers too.
+
+@52178
+Gunners.
+
+@52179
+Soldiers and as many guns. Good for officers with high Gunner aptitude.
+
+@52180
+Its attacks are Normal, Fire and Joint. With cannon, it can fire them once a turn.
+
+@52181
+With the "Volley" skill, the guns hit harder.
+
+@52182
+Guns hit enemies from afar at no risk to you. Better Gunner aptitude means longer range.
+
+@52183
+Mounted Gunners.
+
+@52184
+Soldiers and as many horses and guns, with the strengths of Cavalry and Gunners.
+
+@52185
+Good for officers high in both aptitudes. But it can't be formed without the "M.Gun" skill.
+
+@52186
+Its attacks are Normal, Rush, Fire and Joint.
+
+@52187
+As for Cavalry, "Lance" boosts its Rush, and as for Gunners, "Volley" boosts its Fire.
+
+@52188
+Navy.
+
+@52189
+An army on sea or lake is a navy, whatever its units. Good for high Navy aptitude.
+
+@52190
+Its attacks are Normal and Bows.
+
+@52191
+As with Infantry, "FireAr" lets Bows shoot fire arrows, which may set units alight.
+
+@52192
+Ironclads.
+
+@52193
+A navy with ironclads fights as Ironclads, whatever its unit types.
+
+@52194
+Its attacks are Normal, Bows, Fire and Cannon.
+
+@52195
+"FireAr" helps with Bows, and "Volley" with Fire. All units can fire cannon in one turn.
+
+@52196
+Enemy Tactics commands may leave a unit confused or unable to act. This is an "ailment".
+
+@52197
+If headquarters is sound, the Tactics command "Rally" cures them. Some examples:
+
+@52198
+Confusion
+
+@52199
+Caused by attacks on the army's side or rear, or enemy tactics.
+
+@52200
+Defence drops and no command can be used until it passes. It may spread to every unit.
+
+@52201
+Taunted
+
+@52202
+Goaded by enemy tactics, the unit can no longer be held back.
+
+@52203
+It moves and attacks on its own against its taunter. No commands until it recovers.
+
+@52204
+Drunk
+
+@52205
+Enemy tactics have plied the unit with drink until it is dead drunk.
+
+@52206
+Defence drops sharply. No commands until it recovers.
+
+@52207
+On Fire
+
+@52208
+Set alight by enemy fire arrows or tactics.
+
+@52209
+No commands until the fire is out. It may spread to other units.
+
+@52210
+Now I will explain how to seize a branch castle.
+
+@52211
+Lord Shingen!
+
+@52212
+Oh, Lord Ujiyasu! It has been a long while.
+
+@52213
+Aye, not since we met at Zentokuji and sealed the three-province alliance.
+
+@52214
+Come, come, make yourself at ease. So, what brings you all the way to Kai today?
+
+@52215
+Well, that Kenshin of Echigo keeps storming into the Kantō, and I'm sick of it. I've come to borrow your wits.
+
+@52216
+I see. He is a fine hand at war. No wonder even you have your hands full.
+
+@52217
+However... hmmm.
+
+@52218
+Ah, pardon me. I had forgotten the saying: even among close friends, there are courtesies.
+
+@52219
+No, no, I am not asking for payment...
+
+@52220
+Say no more. I, Ujiyasu, know my courtesy and duty.
+
+@52221
+Well, if you insist...
+
+@52222
+Name whatever you like.
+
+@52223
+I want to eat Odawara bamboo-leaf fish cake.
+
+@52224
+My lord! Where is your dignity? Please ask for something else.
+
+@52225
+All right, all right. What a nag. It was only a joke, was it not?
+
+@52226
+Ha ha ha, lord and vassal get on well. I envy you.
+
+@52227
+Very well. In thanks, I, Ujiyasu, shall explain how to attack branch castles for Lord Shingen.
+
+@52228
+Is that so? Then I will not stand on ceremony. Please do.
+
+@52229
+Aye. Then I shall begin.
+
+@52230
+A branch castle widens your income range. It helps in field battles, but matters more for raising income.
+
+@52231
+Building units develop branch castles. I explain how in <1-6 Building Branch Castles>.
+
+@52232
+But there is a limit: you can build at most 3 branch castles in one province.
+
+@52233
+Provinces are the regions Japan is divided into, such as Kai, Owari, Mino and Echigo.
+
+@52234
+On the strategy map, press {B}\s\s\sor {B}\s\s\sand the provinces' bounds are shown like this.
+
+@52235
+My Hōjō seat, Odawara Castle, is in Sagami. It can have up to 3 branch castles there.
+
+@52236
+But outside Sagami, in neighbouring Musashi, say, you can build another 3 there.
+
+@52237
+That is not very practical, though.
+
+@52238
+With another power's castle next door, their armies attack your Building unit, and it nearly always fails.
+
+@52239
+With your own castle next door, your castles fight over income range.
+
+@52240
+So once a castle has 3 in its own province, consider it done.
+
+@52241
+That is where "seizing" with army units comes in.
+
+@52242
+Seizing means taking another's branch castle with an army, making its income range yours.
+
+@52243
+Seizing has no limit. You can make as many branch castles your own as you can take.
+
+@52244
+In other words, your domain grows and your castles earn more without a battle.
+
+@52245
+Now, seizing needs an army unit.
+
+@52246
+I explain how to make one in <3-2 Making an Army>.
+
+@52247
+You can seize at another power's branch castle.
+
+@52248
+First, move your army unit to the other power's branch castle.
+
+@52249
+Set the cursor on it and press {B}.
+
+@52250
+When the move is done, choose the unit command [Seize].
+
+@52251
+That is all there is to seizing.
+
+@52252
+Its income range goes to the castle that sent out the army.
+
+@52253
+Now I will explain how to attack castles.
+
+@52254
+Seizing branch castles alone won't unite the realm. To rule more castles, you must take them.
+
+@52255
+You must attack a castle, fight a siege battle and win it.
+
+@52256
+Now, to attack a castle you need army units.
+
+@52257
+I explain how to make them in <3-2 Making an Army>.
+
+@52258
+Once your army unit is made, move it to a square next to the other power's castle.
+
+@52259
+There are two things to watch here.
+
+@52260
+First, Cargo units.
+
+@52261
+When your army attacks a castle, the other side does not just sit and watch.
+
+@52262
+Naturally, they send armies out of the castle to force a field battle on yours.
+
+@52263
+Then, even if it is not wiped out, your army takes losses.
+
+@52264
+If your strength falls too far, you often cannot win even if you press on with the siege.
+
+@52265
+This is where Cargo units should shine.
+
+@52266
+With Cargo units behind your armies, you can make up losses at once.
+
+@52267
+Even with no enemy attacking, army units consume rice every month.
+
+@52268
+To attack a far castle, move your armies while Cargo units keep them supplied with rice.
+
+@52269
+But Cargo units have no fighting strength, even when they carry soldiers.
+
+@52270
+Others may strike them first. Cut off from supply, your army can't move as you wish.
+
+@52271
+Second, the number of army units.
+
+@52272
+Make just one army unit and attack another power's castle, and you have no hope of winning.
+
+@52273
+As I said, other powers will fight back.
+
+@52274
+Surrounded by enemy armies and attacked from every side, not even the mightiest officer can hold out.
+
+@52275
+First, overwhelm the enemy with the number of your armies.
+
+@52276
+Next, surround the castle you mean to attack with your armies.
+
+@52277
+This needs a fuller explanation.
+
+@52278
+A castle has placement points around it, usually 4, or 3 or fewer with some terrain.
+
+@52279
+A castle's units are placed on them. With none free, no units or armies can be made.
+
+@52280
+So if another power's units stand on them, that castle cannot send out an army.
+
+@52281
+The clever way is to block these points before attacking. This is called "surrounding a castle".
+
+@52282
+So be sure to surround a castle with 4 or more armies.
+
+@52283
+Right, on with how to attack a castle.
+
+@52284
+A field battle is one army against one, but a siege battle is a war of several armies against a castle.
+
+@52285
+Only armies on the castle's placement points can join, so 4 at most.
+
+@52286
+Let me touch on reinforcements here.
+
+@52287
+First, ordinary reinforcements.
+
+@52288
+When you attack a castle, an ally's army next to it may join the siege.
+
+@52289
+Say you attack the Imagawa's Sunpu Castle. An allied Hōjō army next to it may join.
+
+@52290
+An army joining others' siege as a third party, like this one, is called reinforcements.
+
+@52291
+And when your army can join other powers' siege, you are asked whether it will.
+
+@52292
+Lord Takeda Shingen, will you join the siege as an allied army?
+
+@52293
+But even if the siege is won, the castle goes to the power that attacked it.
+
+@52294
+Next, diplomatic reinforcements.
+
+@52295
+Get an ally's promise beforehand, and it sends soldiers when you attack a certain castle.
+
+@52296
+They come even if no allied army is next to that castle.
+
+@52297
+But allies can only send them against castles that neighbour their own.
+
+@52298
+When you attack the Imagawa's Sunpu, the Hōjō can send them, since their Odawara Castle neighbours it.
+
+@52299
+But when you attack Hamamatsu Castle, they cannot, for no Hōjō castle neighbours it.
+
+@52300
+Such a promise takes diplomacy with a Diplomacy unit.
+
+@52301
+I explain how to make a Diplomacy unit and get the promise in <2-3 Diplomacy>.
+
+@52302
+Now, we were on how to attack a castle.
+
+@52303
+Even if you move up to surround a castle, you cannot attack as soon as you arrive.
+
+@52304
+Once next to the castle, simply wait out that turn.
+
+@52305
+Then, on the next turn, choose one of the armies surrounding the castle.
+
+@52306
+Choose the unit command [Attack].
+
+@52307
+A picture of a castle appears in one of the 4 directions.
+
+@52308
+Choose the castle and press {B}.
+
+@52309
+The surrounding armies that have not ended their commands are shown. Choose which will join the siege.
+
+@52310
+A {B} shown means that army joins the siege.
+
+@52311
+Choose an officer and press {B}, and
+
+@52312
+the {B} disappears.
+
+@52313
+With no {B} shown, that army does not join the siege.
+
+@52314
+Choose the officer again and press {B}, and
+
+@52315
+the {B} appears.
+
+@52316
+All surrounding armies start set to join, so switch only those you wish to hold back.
+
+@52317
+Choose [OK] and press {B}.
+
+@52318
+Now the siege battle begins.
+
+@52319
+In a siege battle, you cannot give orders to units.
+
+@52320
+Troops, cannon, officers' abilities, Defence and so on decide the victor automatically.
+
+@52321
+If troops reach 0, the attackers lose.
+
+@52322
+Attacks on the main bailey lower the castle's Defence. If it or the garrison reaches 0, the defenders lose.
+
+@52323
+If the attackers win, the castle is theirs. Officers in the castle may be taken prisoner.
+
+@52324
+If the defenders win, attacking officers may be taken prisoner.
+
+@52325
+Now I will explain starving out and flood attacks.
+
+@52326
+Now, a castle is not yours unless you win the siege battle, but...
+
+@52327
+Hmm... I am no good at this sort of talk. Field battles I excel at, but I hate sieges that call for patience.
+
+@52328
+Heh heh heh.
+
+@52329
+Hm? Who goes there?
+
+@52330
+Aye, sir, just a travelling pedlar who's been calling at your lordship's place of late...
+
+@52331
+A merchant, eh? But I have nothing to buy from merchants just now.
+
+@52332
+Don't they say "forewarned is forearmed"?
+
+@52333
+The great Lord Takeda, of all people... I hear you once ran out of salt and had to be helped by a neighbour.
+
+@52334
+Ho, you speak your mind, fellow. I like you. So, you want to sell me something?
+
+@52335
+Aye, this Toyama medicine... no, I mean, I'd like to sell you a lesson on starving out and flooding.
+
+@52336
+You say amusing things... Very well. What is your price?
+
+@52337
+Lend me your ear... psst, psst.
+
+@52338
+Agreed. Payment later... Now I leave the explaining to you.
+
+@52339
+Ha! (Looks like nobody's twigged that I'm Hashiba Hideyoshi...)
+
+@52340
+Now then, I'll explain starving out and flood attacks.
+
+@52341
+Win a siege and the castle's yours, but winning one isn't as easy as it sounds.
+
+@52342
+It depends on the castle's Defence, but several armies going all out can only just take one.
+
+@52343
+At worst the castle holds and your armies are wiped out. The usual way costs you dear.
+
+@52344
+Thinking of what comes after, you must keep your losses as low as you can.
+
+@52345
+That's where starving out and flooding come in.
+
+@52346
+The aim is to weaken a castle as much as you can before attacking it.
+
+@52347
+Now, for starving out or flooding, you surround the castle with army units.
+
+@52348
+How to make army units is explained in <3-2 Making an Army>.
+
+@52349
+Surrounding a castle means blocking every square next to it with armies.
+
+@52350
+Those squares are called placement points. A castle with them blocked can't make armies, and its income is cut off.
+
+@52351
+Placement points are explained fully in <3-7 Attacking Castles>.
+
+@52352
+As for how to do them,
+
+@52353
+to starve a castle out, you need only surround it.
+
+@52354
+From the month after you surround it, the castle gets no gold, rice or other income, and can't trade.
+
+@52355
+Short of rice, its troops dwindle fast. With less strength, it falls more easily.
+
+@52356
+The more troops a castle has, the better starving out works.
+
+@52357
+Next, flooding. For a flood attack too, first surround the castle,
+
+@52358
+then choose one of the armies surrounding it.
+
+@52359
+Next, choose the unit command <Flood>.
+
+@52360
+And that's a flood attack.
+
+@52361
+A flood attack lowers the castle's Defence, and cuts its troops, rice, gold, guns, horses and other goods.
+
+@52362
+But flood attacks have some conditions.
+
+@52363
+First, only certain castles can be flooded. Those castles are...
+
+@52364
+Shōzui, Ōsaka, Sunpu, Fukashi, Toyama, Mito and Kubota.
+
+@52365
+Next, you can flood only in summer, the 6th to 8th months.
+
+@52366
+Last, it costs 1000 gold each time, taken from the castle that sent out that army.
+
+@52367
+Now I will explain how to use the Strategy Screen.
+
+@52368
+Dummy
+
+@52369
+The "strategy map" is shown on the Strategy Screen.
+
+@52370
+When your turn comes, the strategy map changes to show your own castle.
+
+@52371
+Dummy
+
+@52372
+Dummy
+
+@52373
+Set the cursor on a square and
+
+@52374
+information on its terrain is shown here. This is called "square info".
+
+@52375
+Move the cursor to the edge of the screen and
+
+@52376
+the strategy map scrolls that way.
+
+@52377
+Then press {B}\s\s\sor {B}\s\s\sand
+
+@52378
+the cursor jumps to your daimyo's castle.
+
+@52379
+Next, press {B} and
+
+@52380
+the [Options] commands appear.
+
+@52381
+Use up and down to choose an [Options] command.
+
+@52382
+Press {B} and the [Options] commands close.
+
+@52383
+Next, press {B} and
+
+@52384
+the Power Map appears.
+
+@52385
+Its controls are explained in <4-4 Power Map>.
+
+@52386
+Set the cursor on a castle, press {B},
+
+@52387
+choose [Yes] and press {B}, and
+
+@52388
+information on that castle appears.
+
+@52389
+Then press {B} and
+
+@52390
+the cursor jumps to that castle on the strategy map.
+
+@52391
+Press {B} and you are asked whether to end the turn.
+
+@52392
+End the turn?
+
+@52393
+Set the cursor on [Yes].
+
+@52394
+Choose [Yes] and your turn ends, passing to the other powers.
+
+@52395
+Set the cursor on your castle and press {B}, and
+
+@52396
+the castle window appears.
+
+@52397
+Press {B} and the castle window closes.
+
+@52398
+On the strategy map, press {B}\s\s\sor {B}\s\s\sand
+
+@52399
+the province of the cursor's square is shown.
+
+@52400
+The castle window shows castle information
+
+@52401
+and various commands.
+
+@52402
+Choose a command with left and right.
+
+@52403
+When you have two or more castles,
+
+@52404
+press {B}\s\s\sor {B}\s\s\sand
+
+@52405
+it switches to another castle window.
+
+@52406
+Set the cursor on another power's castle, press {B},
+
+@52408
+and that castle's window appears.
+
+@52409
+Another power's castle window shows castle information
+
+@52410
+and the [Info] commands.
+
+@52411
+Choose a command with left and right.
+
+@52412
+When that power has two or more castles,
+
+@52413
+press {B}\s\s\sor {B}\s\s\sand
+
+@52414
+it switches to another castle window.
+
+@52415
+Now I will explain how to enter numbers.
+
+@52416
+Amounts of gold, rice and the like are set as a "value".
+
+@52416.1
+Setting an amount as a value is called "number entry".
+
+@52418
+In number entry, a bar like this appears.
+
+@52419
+Set the cursor on the bar, press {B}, and
+
+@52420
+the "number window" appears.
+
+@52421
+Choose a digit with left and right,
+
+@52422
+and raise or lower it with up and down.
+
+@52423
+Press left on the leftmost digit for the maximum,
+
+@52424
+and left once more for the minimum.
+
+@52425
+Press {B} to abandon number entry.
+
+@52426
+Press {B} to set the number.
+
+@52427
+Once set, the red bar grows or shrinks to match the number.
+
+@52428
+The figure in the bar is the number now entered.
+
+@52429
+Now I will explain list screens.
+
+@52430
+A list appears when a command needs officers or castles. Take the officer list.
+
+@52431
+To pick one officer from the list,
+
+@52432
+set the cursor with up and down
+
+@52433
+and press {B}.
+
+@52434
+To pick several officers,
+
+@52435
+set the cursor with up and down,
+
+@52436
+press {B}, and the chosen officer turns yellow.
+
+@52437
+Likewise, set the cursor on others and press {B}.
+
+@52438
+Set the cursor on a chosen officer, press {B} again,
+
+@52439
+and that choice is undone.
+
+@52440
+When done, set the cursor on [OK] and press {B}.
+
+@52441
+All officers shown in yellow are now chosen.
+
+@52442
+Next, how to switch the list display.
+
+@52443
+If all officers do not fit, they are split over pages.
+
+@52444
+Look here.
+
+@52445
+This means page 1 of 2 is now shown.
+
+@52446
+Press left or right to turn pages.
+
+@52447
+If all of the officer data does not fit, it is split into several topics.
+
+@52448
+Now look here.
+
+@52449
+This means topic 1 of 2 is now shown.
+
+@52450
+Press {B}\s\s\sor {B}\s\s\sto switch topics.
+
+@52451
+Next, how to change the order of officers in a list.
+
+@52452
+Changing the order of officers is called "sorting".
+
+@52454
+The cursor moves to the officer data columns.
+
+@52455
+Choose a column with left and right,
+
+@52457
+and officers are ordered by that value, highest first.
+
+@52458
+For yes/no items, those marked yes come first.
+
+@52459
+Press {B}\s\s\sor {B}\s\s\sto return the cursor to the officer list.
+
+@52460
+Last, switching what the list shows.
+
+@52461
+A list has two displays: full and brief.
+
+@52462
+In the officer list, full shows all data; brief leaves out what is seldom used.
+
+@52463
+Look here.
+
+@52464
+{B} means full, {B} means brief.
+
+@52465
+This means the brief display is now on.
+
+@52466
+Press {B} to switch to full.
+
+@52467
+More items are shown.
+
+@52469
+Back to brief.
+
+@52470
+Now I will explain the Power Map.
+
+@52471
+When a command or info needs a castle, the Power Map appears.
+
+@52472
+The Power Map marks every castle in Japan.
+
+@52473
+Set the cursor on a castle with the arrows and its clan crest appears.
+
+@52474
+Press {B} and its details appear, asking if it is the one.
+
+@52475
+Choose [Yes] and press {B}, and
+
+@52476
+the cursor jumps to that castle on the strategy map.
+
+@52477
+Now I will explain the Options commands.
+
+@52478
+They appear if you press {B} on the Strategy Screen with no castle window open.
+
+@52479
+All but [Move Ofcrs] can be used any number of times a turn.
+
+@52480
+[Move Ofcrs]\nMakes several officers Move units at once.
+
+@52481
+These are delegated to go to the chosen castle, whichever castle they are in.
+
+@52482
+You need two or more castles to use this command.
+
+@52483
+[Overview]\nShows information on the whole game.
+
+@52484
+<All Officers>\nLists every officer in the game.
+
+@52485
+Choose an officer to see their information.
+
+@52486
+<All Treasures>\nLists every treasure in the game.
+
+@52487
+Choose a treasure to see its information.
+
+@52488
+<All Units>\nLists every unit in the game.
+
+@52489
+Choose a unit to see its information. Non-player powers' data is not shown.
+
+@52490
+<Daimyo List>\nLists every daimyo in the game.
+
+@52491
+Choose a daimyo to see their information.
+
+@52492
+<Castle List>\nLists every castle in the game.
+
+@52493
+Choose a castle to see its Castle Information.
+
+@52494
+<Power Map>\nShows the Power Map.
+
+@52495
+Choose [Cancel] to return to the Options commands.
+
+@52496
+[Settings]\nSets up how the game is played.
+
+@52497
+"Show Domain"\nShows or hides your castles' income range.
+
+@52498
+On: shown\nOff: hidden
+
+@52499
+"Show Others"\nShows or hides other castles' income range.
+
+@52500
+On: shown\nOff: hidden
+
+@52501
+"Msg Time"\nSets how long messages stay.
+
+@52502
+"Sound"\nSwitches music and effects between Stereo and Mono.
+
+@52503
+"Animation"\nTurns unit animation on or off.
+
+@52504
+On: animated\nOff: not animated
+
+@52505
+"Field"\nSets whether to watch other powers' field battles.
+
+@52506
+Battles joined by your delegated armies count as other powers' battles.
+
+@52507
+[OK] applies the settings and returns to the Options commands.
+
+@52508
+[Cancel] returns to the Options commands without changes.
+
+@52509
+[Save]\nRecords the game in progress.
+
+@52510
+With saved data, you can resume from there next time.
+
+@52511
+[Load]\nLoads saved data so you can resume play.
+
+@52512
+[Cancel] returns to the Strategy Screen.
+
+@52513
+Now I will explain the Castle Commands.
+
+@52514
+Castle Commands are given for each castle and appear in the castle window.
+
+@52515
+The castle window appears when you choose a castle on the strategy map.
+
+@52516
+[Sortie]\nMakes units and places them on the strategy map.
+
+@52517
+Each officer can lead one unit. Choose from the officers in the castle.
+
+@52518
+Placed units can move on the strategy map and carry out Unit Commands.
+
+@52519
+<Army>\nMakes an Army unit.
+
+@52520
+<Cargo>\nMakes a Cargo unit.
+
+@52521
+<Farm>\nMakes a Farming unit.
+
+@52522
+<Comm.>\nMakes a Commerce unit.
+
+@52523
+<Build>\nMakes a Building unit.
+
+@52524
+<Diplo.>\nMakes a Diplomacy unit.
+
+@52525
+<Spy>\nMakes a Spy or Ninja unit.
+
+@52526
+Only officers of the "Ninja" calling can be Ninja units.
+
+@52527
+<Move>\nMakes a Move unit.
+
+@52528
+Press {B} to return to the Castle Commands.
+
+@52529
+[Info]\nShows information, any number of times a turn.
+
+@52529.1
+It can also be used on other powers' castles.
+
+@52530
+<Castle>\nShows that castle's Castle Information.
+
+@52531
+<Ofcrs>\nLists the officers in that castle.
+
+@52532
+Choose an officer to see their information.
+
+@52533
+<Units>\nLists the units belonging to that castle.
+
+@52534
+These are units made and sent out from that castle.
+
+@52535
+Choose a unit to see its information.
+
+@52536
+<Daimyo>\nShows the data of the daimyo ruling that castle.
+
+@52537
+Press {B} to return to the Castle Commands.
+
+@52538
+[Staff]\nHandles officers: recruiting ronin, rewards and so on.
+
+@52539
+<Recruit>\nRecruits a ronin, once per officer. Needs a ronin in the castle.
+
+@52540
+A ronin marker in the castle window shows one. Choose a recruiter from the castle's officers.
+
+@52541
+If it works, the ronin becomes your officer.
+
+@52542
+<Award>\nGives officers treasures or takes them back, any number of times a turn.
+
+@52543
+You can pick from all your officers, not just those in that castle.
+
+@52544
+[Award]\nGives an officer a treasure to raise Loyalty.
+
+@52545
+Your daimyo must own a treasure to give.
+
+@52546
+[Seize]\nTakes a treasure from an officer.
+
+@52547
+It goes to your daimyo, and the officer's Loyalty falls.
+
+@52548
+Press {B} to return to the [Staff] commands.
+
+@52549
+<Banish>\nExpels an officer from your power, making them ronin.
+
+@52550
+<Match>\nMarries a daimyo's princess to an officer, who joins the kin. Any number of times a turn.
+
+@52551
+You can pick from all your officers. You need a daimyo's princess.
+
+@52552
+Kin gain Loyalty and never rebel or desert.
+
+@52553
+Press {B} to return to the Castle Commands.
+
+@52554
+[Trade]\nTrades with merchants, once per officer. Needs a merchant in the castle.
+
+@52555
+Choose the trader from the castle's officers. Goods vary by merchant.
+
+@52556
+<Buy>\nBuys rice, horses, guns, cannon, ironclads or treasures.
+
+@52557
+Several kinds can be bought at once.
+
+@52558
+<Sell>\nSells rice, horses, guns, cannon, ironclads or treasures.
+
+@52559
+Several kinds can be sold at once.
+
+@52560
+Press {B} to return to the Castle Commands.
+
+@52561
+[Auto]\nDelegates the castle's rule. Not for a daimyo's castle. Any number of times a turn.
+
+@52562
+Now I will explain the Unit Commands.
+
+@52563
+Unit Commands are given per unit, in the unit command window.
+
+@52564
+It appears when a unit's move ends, or if you choose a unit and press {B} twice.
+
+@52565
+It shows only the commands usable at the time.
+
+@52566
+Commands differ by unit type. Each unit can carry out one per turn.
+
+@52567
+But [Info], shared by all, and army [Face] can be used any number of times a turn.
+
+@52568
+When the unit command window appears,
+
+@52569
+choose the command to carry out.
+
+@52570
+For Army, Navy, Cargo, Diplomacy, Spy and Ninja units, choose a target square.
+
+@52571
+For example, when an army uses [Attack], you choose which enemy unit to attack.
+
+@52572
+"Army unit"\nAttacks other powers, seizes branch castles and so on.
+
+@52573
+An Army unit that goes through a port onto sea or lake becomes a Navy unit, with the same commands.
+
+@52574
+"Cargo unit"\nCarries goods and troops to castles or units.
+
+@52575
+"Farming unit"\nDevelops fields and paddies.
+
+@52576
+"Commerce unit"\nBuilds towns and barriers.
+
+@52577
+"Building unit"\nBuilds villages and branch castles, and repairs castles.
+
+@52578
+"Diplomacy unit"\nDeals with other powers.
+
+@52579
+"Spy unit"\nPlots against other powers' castles and units.
+
+@52580
+A Spy unit made with an officer of the "Ninja" calling is a "Ninja unit".
+
+@52581
+Ninja units use the same commands as Spy units, with a better success rate.
+
+@52582
+"Move unit"\nCan only move.
+
+@52583
+Each unit's commands are explained from <5-4 Army / Navy Unit> on.
+
+@52584
+Here I explain the commands all units share.
+
+@52585
+[Auto]\nDelegates a unit.
+
+@52586
+<Auto>\nIt keeps choosing and carrying out commands until cancelled. This is "auto delegation".
+
+@52587
+Army, Navy, Cargo and Move units cannot be auto-delegated.
+
+@52588
+<Action>\nDelegates one set command. Choose which.
+
+@52589
+Delegation ends once the command is done.
+
+@52590
+<Target>\nSets the square for the "Action" command. Choose it on the strategy map.
+
+@52591
+[Info]\nShows Unit Details, where armies and navies can change formation. Any number of times a turn.
+
+@52592
+[Undo]\nCancels the command and returns to the square before moving.
+
+@52593
+[End]\nWaits without carrying out a command.
+
+@52594
+Now I will explain Army / Navy unit commands.
+
+@52596
+An Army unit that goes through a port onto sea or lake becomes a Navy unit, with the same commands.
+
+@52597
+[Attack]\nAttacks another power's unit or castle from an adjacent square.
+
+@52598
+After moving, [Attack] can only target units.
+
+@52599
+To attack a castle, move next to it, wait out the turn, and [Attack] the next month.
+
+@52600
+Navy units cannot directly attack units on land (not sea or lake).
+
+@52601
+Only from a port can they attack adjacent units on land.
+
+@52602
+Allied units and castles cannot be attacked.
+
+@52603
+Attacking an army means a field battle; attacking a castle, a siege battle.
+
+@52604
+Attacking other units breaks them up, and you may take the officer prisoner.
+
+@52605
+[Seize]\nTakes another power's branch castle, widening your income range.
+
+@52606
+The squares around it (up to 8) join your income range.
+
+@52607
+Use it on or next to its square. Allied branch castles cannot be seized.
+
+@52608
+[Supply]\nResupplies troops and goods at a branch castle, via the army organisation window.
+
+@52609
+See <3-2 Making an Army> or <5-5 Cargo Unit> for that window.
+
+@52610
+[Flood]\nFlood-attacks another power's castle from an adjacent square.
+
+@52611
+It lowers the castle's Defence. Needs summer (months 6-8) and the castle surrounded.
+
+@52612
+To surround a castle, move your armies into every square next to it.
+
+@52613
+Only these castles can be flooded:\nShōzui, Ōsaka, Sunpu, Fukashi, Toyama, Mito, Kubota.
+
+@52614
+It costs 1000 gold, taken from the army's home castle.
+
+@52615
+[Face]\nTurns an army or navy to face one of 4 ways. Any number of times a turn.
+
+@52616
+Now I will explain Cargo unit commands.
+
+@52618
+[Supply]\nResupplies your armies, navies and castles with troops and goods.
+
+@52619
+From an adjacent square. Supplies gold, rice, horses, guns, troops, cannon and ironclads.
+
+@52620
+For armies and navies, the army organisation window appears.
+
+@52621
+Re-enter troops and rice there to supply them from the Cargo unit.
+
+@52622
+Unit types can change with the goods carried. Cavalry or Gunners need as many horses or guns as men.
+
+@52623
+Mounted Gunners need both, and only officers with the "M.Gun" skill can lead them.
+
+@52624
+So without horses or guns in the cargo, Cavalry, Gunners and Mounted Gunners cannot gain men.
+
+@52625
+You can resupply men and rice and change unit types. Ironclads can be supplied even if not carried.
+
+@52626
+Choose [Placement] to change the formation.
+
+@52627
+For a castle, enter the amounts as when making a Cargo unit.
+
+@52628
+Left: the Cargo unit's goods. Right: the castle's.
+
+@52629
+Lower the unit's goods and the castle's rise; raise them and the castle's fall.
+
+@52630
+Like armies, Cargo units eat rice each month according to their troops.
+
+@52631
+Short of rice, soldiers desert. Always watch your rice and troops.
+
+@52632
+Now I will explain Farming unit commands.
+
+@52634
+[Till]\nMakes fields, LV1 and LV2 paddies, which yield rice in the 9th month.
+
+@52635
+On plain, marsh or hills in your income range. Costs 200 gold from the unit's home castle.
+
+@52636
+It takes several months, during which the unit is "Working".
+
+@52637
+Giving a "Working" unit another command cancels all its work.
+
+@52638
+High "POL" and "Farm" aptitude shorten the work.
+
+@52639
+Development differs by terrain.
+
+@52640
+Plain:\nfield, paddy LV1, paddy LV2, in turn.
+
+@52641
+Marsh:\npaddy LV1, then paddy LV2.
+
+@52642
+Hills: fields only, no LV1 or LV2 paddies.
+
+@52643
+September's rice income rises from field to paddy LV1 to LV2.
+
+@52644
+Now I will explain Commerce unit commands.
+
+@52646
+[Town]\nBuilds town LV1, LV2 and LV3, which yield gold every month.
+
+@52647
+On plain or road. Costs 200 gold.
+
+@52648
+It takes several months, during which the unit is "Working".
+
+@52649
+Giving a "Working" unit another command cancels all its work.
+
+@52650
+High "POL" and "Comm." aptitude shorten the work.
+
+@52651
+Towns are developed in the order town LV1, LV2, LV3.
+
+@52652
+Monthly gold income rises from town LV1 to LV2 to LV3.
+
+@52653
+[Toll]\nBuilds a barrier, which yields gold every month.
+
+@52654
+A barrier may also catch other powers' Diplomacy and Spy units.
+
+@52655
+On a road in your income range. Costs 50 gold from the unit's home castle.
+
+@52656
+The Commerce unit is "Working" until the barrier is done.
+
+@52657
+High "POL" and "Comm." aptitude shorten the work.
+
+@52658
+Now I will explain Building unit commands.
+
+@52660
+[Fort]\nBuilds a branch castle. The squares around it (up to 8) join the castle's income range.
+
+@52661
+On plain or hills. Costs 1000 gold from the unit's home castle.
+
+@52662
+It takes several months, during which the unit is "Working".
+
+@52663
+Giving a "Working" unit another command cancels all its work.
+
+@52664
+High "WAR" and "Build" aptitude shorten the work.
+
+@52665
+One province can hold 3 branch castles, existing ones included.
+
+@52666
+Provinces are the regions Japan is split into. See their borders on the strategy map.
+
+@52667
+[Raze]\nReturns developed land to its original terrain. Use it on a developed square.
+
+@52668
+The Building unit is "Working" until the razing is done.
+
+@52669
+High "WAR" and "Build" aptitude shorten the work.
+
+@52670
+[Repair]\nRepairs a castle, raising Defence. Higher Defence lets it hold more troops.
+
+@52671
+From a square next to the castle. The higher the Defence, the more gold it costs, from the home castle.
+
+@52672
+High "WAR" and "Build" aptitude raise Defence more easily.
+
+@52673
+[Village]\nBuilds a village, which adds a few troops to the castle each month.
+
+@52674
+On plain or road in your income range. Costs 400 gold from the unit's home castle.
+
+@52675
+The Building unit is "Working" until the village is done.
+
+@52676
+High "WAR" and "Build" aptitude shorten the work.
+
+@52677
+[Smithy]\nBuilds a Gunsmith Village, which adds a few guns to the castle each month.
+
+@52678
+On plain or road in your income range. Costs 400 gold from the unit's home castle.
+
+@52679
+It can be built once the "Gunsmith's Visit" event occurs.
+
+@52680
+As with [Fort], the Building unit is "Working" until the Gunsmith Village is done.
+
+@52681
+High "WAR" and "Build" aptitude shorten the work.
+
+@52682
+Now I will explain Diplomacy unit commands.
+
+@52684
+Gold for gifts and tribute is taken from the Diplomacy unit's own funds.
+
+@52685
+[Annex]\nWins over an independent power and makes its officer yours.
+
+@52686
+These are officers serving no daimyo. With no main castle, they appear as Army units.
+
+@52687
+They attack units, but not castles.
+
+@52688
+Use it on or next to their square.
+
+@52689
+Set a gift of up to 1000 gold. The more you give, the likelier success.
+
+@52690
+High "POL", "INT" and "Diplo." aptitude also help.
+
+@52691
+If it works, the independent power becomes your Army unit.
+
+@52692
+[Ally]\nForms an alliance with another power.
+
+@52693
+Use it next to a castle or unit led by that power's daimyo.
+
+@52694
+Give gold, up to 1000 at a time, or one of your daimyo's treasures.
+
+@52695
+High "POL", "INT" and "Diplo." aptitude help it succeed.
+
+@52696
+More gold or a higher treasure grade also helps.
+
+@52697
+If it works, you are allied. Allies' castles and units cannot be attacked or plotted against.
+
+@52698
+The better your Compatibility, the longer one alliance lasts, up to 36 months.
+
+@52699
+[Marry]\nMarries your daimyo's princess to another daimyo, forming an alliance.
+
+@52700
+Use it next to a castle or unit led by that power's daimyo.
+
+@52701
+Give gold, up to 1000 at a time, or one of your daimyo's treasures.
+
+@52702
+High "POL", "INT" and "Diplo." aptitude help it succeed.
+
+@52703
+More gold or a higher treasure grade also helps.
+
+@52704
+If it works, she weds into that power and you are allied. With an ally, the alliance is extended.
+
+@52705
+Allies' castles and units can no longer be attacked or plotted against.
+
+@52706
+[Break]\nBreaks an alliance.
+
+@52707
+Use it next to a castle or unit led by the allied daimyo.
+
+@52708
+[Threat]\nThreatens a daimyo into serving you, with all their power.
+
+@52709
+Use it next to a castle or unit led by that power's daimyo.
+
+@52710
+If it works, all its castles and officers are yours. Threatening an ally lowers your officers' Loyalty.
+
+@52711
+High "POL", "INT" and "Diplo." aptitude help it succeed.
+
+@52712
+[Aid]\nAsks an ally to send reinforcements to siege battles.
+
+@52713
+Use it next to a castle or unit led by the allied daimyo.
+
+@52714
+Give gold, up to 1000 at a time, or one of your daimyo's treasures.
+
+@52715
+High "POL", "INT" and "Diplo." aptitude help it succeed.
+
+@52716
+More gold or a higher treasure grade also helps.
+
+@52717
+If it works, the ally promises reinforcements.
+
+@52718
+With that promise, they are sent automatically when you attack another power's castle.
+
+@52719
+No allied army needs to be next to the castle you attack.
+
+@52720
+But they cannot come unless roads link the target to the ally's castle.
+
+@52721
+[Gifts]\nSends tribute to raise Amity. The higher it is, the less likely that power is to attack.
+
+@52722
+Use it next to a castle or unit led by that power's daimyo.
+
+@52723
+Give gold, up to 1000 at a time, or one of your daimyo's treasures.
+
+@52724
+High "POL", "INT" and "Diplo." aptitude help it succeed.
+
+@52725
+More gold or a higher treasure grade also helps.
+
+@52726
+If it works, Amity with that power rises.
+
+@52727
+[Calm]\nPersuades peasants and puts down an uprising.
+
+@52728
+Peasants may rise after a poor harvest in month 9 with famine. Their army appears on the strategy map.
+
+@52729
+They never attack castles, but attack units and damage land in your income range.
+
+@52730
+Use it next to the peasant army. Set a gift of up to 1000 gold at a time.
+
+@52731
+High "POL", "INT" and "Diplo." aptitude help it succeed.
+
+@52732
+The more gold you give, the likelier success.
+
+@52733
+If it works, the peasant army loses troops.
+
+@52734
+Now I will explain Spy / Ninja unit commands.
+
+@52735
+Unit Commands in general, and those all units share, are explained in <5-3 Unit Commands>.
+
+@52736
+A Spy unit made with an officer of the "Ninja" calling is a Ninja unit.
+
+@52737
+Ninja units use the same commands as Spy units, but succeed more often.
+
+@52738
+The gold a command needs is taken from the Spy / Ninja unit's own funds.
+
+@52739
+Allied powers cannot be plotted against.
+
+@52740
+[Disrupt]\nThrows another power's army or navy into confusion.
+
+@52741
+Use it on or next to the army or navy.
+
+@52742
+The higher the officer's "INT", the likelier success.
+
+@52743
+If it works, the army or navy is confused and cannot move or carry out commands.
+
+@52744
+An army or navy attacked while confused starts the field battle with its units confused.
+
+@52745
+[Slay]\nAssassinates another power's daimyo or officer.
+
+@52746
+Use it next to their castle. Those out in units cannot be targeted.
+
+@52747
+The higher the officer's "INT", the likelier success.
+
+@52748
+If it works, the target dies. Slaying a daimyo with no officers leaves all their castles ungoverned.
+
+@52749
+[Incite]\nLures another power's officer to defect to you.
+
+@52750
+Use it next to a castle or unit led by that officer's side.
+
+@52751
+The higher your "INT" and the lower their "Loyal", the likelier success.
+
+@52752
+If it works, the officer becomes yours.
+
+@52753
+An officer lured from a castle becomes your Move unit on a square beside it.
+
+@52754
+If the officer was leading a unit, it becomes your unit as it is.
+
+@52755
+[Rebel]\nUrges another power's officer to rebel.
+
+@52756
+Use it next to a castle or unit led by that officer's side.
+
+@52757
+The higher your "INT" and the lower their "Loyal", the likelier success.
+
+@52758
+If it works, the officer becomes prone to rebel.
+
+@52759
+A rebel may become a daimyo or an independent power, or desert to another power.
+
+@52760
+[Smear]\nSpreads rumours about a daimyo among their officers, lowering Loyalty.
+
+@52761
+Use it next to a castle or unit led by that officer's side.
+
+@52762
+The higher the officer's "INT", the likelier success.
+
+@52763
+If it works, the officer's Loyalty falls.
+
+@52764
+[Arson]\nSets fire to another power's castle, lowering Defence.
+
+@52765
+Use it next to that castle.
+
+@52766
+The higher the officer's "INT", the likelier success.
+
+@52767
+If it works, the castle's Defence falls. Its rice may shrink too.
+
+@52768
+Below a certain Defence, the most troops the castle can hold drops.
+
+@52769
+[Divert]\nChanges another power's attack target.
+
+@52770
+Each daimyo's target is the power they are likelier to make war on.
+
+@52771
+Use it next to a castle or unit led by that power's daimyo.
+
+@52772
+The higher the officer's "INT", the likelier success.
+
+@52773
+If it works, the power's attack target changes.
+
+@52774
+Now I will explain the field battle commands.
+
+@52775
+Field battle commands are given to each unit in a field battle. They appear on your unit's turn.
+
+@52776
+Commands differ by unit type. Each unit can carry out one per turn.
+
+@52777
+When the field battle commands appear,
+
+@52778
+choose the command to carry out.
+
+@52779
+To attack an enemy unit, choose one in the blue attack range.
+
+@52780
+Commands hitting all enemies, like <Taunt> or <Revel>, show no range.
+
+@52781
+[Attack]\nAttacks an enemy unit.
+
+@52782
+<Normal>\nA plain attack on an adjacent enemy unit. High "WAR" and unit aptitude strengthen it.
+
+@52783
+<Joint>\nWhen 2 or more of your units adjoin one enemy unit, they attack it together.
+
+@52784
+It is stronger than a normal attack and costs you fewer losses. High "WAR" and unit aptitude strengthen it.
+
+@52785
+Usable by Infantry, Cavalry, Gunners and Mounted Gunners.
+
+@52786
+<Bows>\nShoots arrows. It can hit units not adjacent, and you take no losses.
+
+@52787
+Usable by Infantry, Navy and Ironclads.
+
+@52788
+Officers with the "FireAr" skill can loose fire arrows.
+
+@52789
+Fire arrows hit harder and may set a unit alight. They cannot be used in rain or snow.
+
+@52790
+High "WAR" and Infantry / Navy aptitude also strengthen it.
+
+@52791
+<Rush>\nCharges an adjacent enemy unit. Stronger than a normal attack, but you lose more.
+
+@52792
+Usable by Cavalry and Mounted Gunners.
+
+@52793
+The "Lance" skill strengthens the charge.
+
+@52794
+High "WAR" and Cavalry aptitude also strengthen it.
+
+@52795
+<Fire>\nShoots with guns. It can hit units not adjacent, and you take no losses.
+
+@52796
+Gunfire may also confuse the enemy unit.
+
+@52797
+Usable by Gunners, Mounted Gunners and Ironclads. Guns cannot fire in rain or snow.
+
+@52798
+The "Volley" skill lets you fire more times at once.
+
+@52799
+High "WAR" and Gunner aptitude also strengthen it.
+
+@52800
+<Cann.>\nBombards several enemy units within an area. You take no losses.
+
+@52801
+An army with a cannon can fire it once a turn, but only with Infantry or Gunner units.
+
+@52802
+Cannon can break, and then cannot fire.
+
+@52803
+With an ironclad in the army, all units can use it, but only in field battles of Navy units.
+
+@52804
+Ironclads never break. With just one, all units become Ironclads.
+
+@52805
+Choose a square to bombard, and all enemy units next to it can be hit.
+
+@52806
+But a shot does not always land on the square aimed at.
+
+@52807
+High "WAR" and Gunner aptitude raise its power and accuracy.
+
+@52808
+[Tactics]\nPlays various tricks on enemy units.
+
+@52809
+<Taunt>\nTaunts the enemy, all their units at once.
+
+@52810
+Taunted units cannot take commands until back to normal. They move and attack on their own.
+
+@52811
+<Daze>\nConfuses an enemy unit.
+
+@52812
+Confused units cannot take commands until back to normal, and their Defence falls.
+
+@52813
+A confused unit may confuse your other sound units next to it.
+
+@52814
+<Revel>\nGets the enemy drunk, all their units at once.
+
+@52815
+Drunk units cannot take commands until back to normal. Their Defence falls far more than from confusion.
+
+@52816
+<Rally>\nRestores your taunted, confused or drunk units. Headquarters unit only.
+
+@52817
+<Wreck>\nDestroys the enemy army's cannon.
+
+@52818
+<Ignite>\nSets fire to an enemy unit. Not usable in rain or snow.
+
+@52819
+Burning units cannot take commands until it goes out, and lose some men every turn.
+
+@52820
+[Move]\nMoves a unit to an adjacent square, not diagonally.
+
+@52821
+[Special]\nWait, delegate, retreat and so on.
+
+@52822
+<Wait>\nHolds the unit without a command.
+
+@52823
+<Flee>\nThe army retreats.
+
+@52824
+Retreating counts as defeat: the army is wiped out, breaks into Move units, and officers may be captured.
+
+@52825
+<Auto>\nDelegates the commands of all units.
+

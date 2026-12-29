@@ -1,0 +1,120 @@
+@24000
+There is no retainer\nto be rewarded.
+
+@24001
+There is no item\nto give.
+
+@24002
+~
+
+@24002.1
+~
+
+@24003
+~
+
+@24003.1
+~
+
+@24004
+Between us there is no need for such gifts. I would never betray you, {C6}.
+
+@24004.1
+Just to look upon {C6}'s face makes me glad.
+
+@24004.2
+This is too great a reward for the service of this {C1}. You have my thanks.
+
+@24004.3
+{C151}, {C6}, you saw just what I wanted, it seems.
+
+@24004.4
+{C6} is the finest lord in all Japan. How lucky I am!
+
+@24005
+So this is all my service was worth...
+
+@24005.1
+If that is how {C6} sees it, so be it...
+
+@24005.2
+So you say the service of this {C1} still falls short...
+
+@24005.3
+...Rather than argue here, I shall show you by my deeds...
+
+@24005.4
+It is forward of me to question {C6}'s command, but...
+
+@24006
+{020101}'s Loyalty\nis now %d.
+
+@24007
+There is no officer you can seize treasure from.
+
+@24009
+To {C24008}, retainers are mere vessels to keep treasures in.\n
+
+@24009.1
+Is that how it is...
+
+@24009.2
+So that's it, eh?
+
+@24009.3
+So that is the way of it...
+
+@24009.4
+So it seems.
+
+@24010
+It seems I chose the wrong one to serve! No use lingering here. Farewell!
+
+@24010.1
+Shame on me for not seeing my lord's true nature! I must start afresh! Farewell!
+
+@24010.2
+Even a thief has some excuse, but you have none! I will not serve a wretch like you!
+
+@24011
+{020101} has deserted.
+
+@24012
+{020101}'s Ninja unit\nhas become a Spy unit.
+
+@24013
+There is no princess to betroth.
+
+@24014
+There is no officer to betroth.
+
+@24015
+As kin of the {02010b01}... no, as your husband, I will become a man to make you proud.
+
+@24016
+As kin of the {02020b01}... and as your wife, I will be a woman to make you proud.
+
+@24017
+There is no officer you can banish.
+
+@24018
+~
+
+@24018.1
+~
+
+@24018.2
+~
+
+@24018.3
+~
+
+@24019
+I will make you regret this... Remember that...
+
+@24019.1
+Someday, I swear, someday I will make you regret banishing me!
+
+@24019.2
+You take me in yourself, then banish me... What a selfish lord!
+

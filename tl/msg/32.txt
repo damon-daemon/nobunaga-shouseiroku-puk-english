@@ -1,0 +1,300 @@
+@32000
+Kaijōtō Kunimune
+
+@32001
+Uesugi Kenshin's favourite: a Bizen Kunimune blade set in about 5 shaku of natural wood. He used it as staff and guard on his climb to Mount Kōya.
+
+@32002
+Dōjigiri Yasutsuna
+
+@32003
+Sword by the smith Yasutsuna of Hōki, one of the Five Great Swords. Said to have slain the ogre Shuten-dōji, it passed to the Ashikaga, Nobunaga, Hideyoshi and Tokugawa.
+
+@32004
+Daihannya Nagamitsu
+
+@32005
+Fine sword by Nagamitsu of Bizen, priced at 600 kan and so named for the 600-volume Great Wisdom Sutra. Yoshiteru, Miyoshi Chōkei, Nobunaga and Ieyasu had it.
+
+@32006
+Single-Hook Spear
+
+@32007
+Katō Kiyomasa's beloved spear, once cross-bladed. When he slew a tiger in Korea, it is said to have bitten off one side blade, leaving a single hook.
+
+@32008
+Tonbogiri
+
+@32009
+The great long spear loved all his life by the fierce Honda Tadakatsu, said to be "too good for Ieyasu". A dragonfly that lit on its blade fell in two.
+
+@32010
+Nihon
+
+@32011
+Spear Hideyoshi gave Fukushima Masanori. Mori Tahei, a Kuroda Nagamasa retainer, won it in a drinking bout, so it is called Nomitori. The "Kuroda-bushi" sings of this.
+
+@32012
+Cross-Bladed Spear
+
+@32013
+Spear with small upturned blades either side of the main one. The Hōzōin school of spear fighting, devised by In'ei of Kōfuku-ji in Nara, uses this cross blade.
+
+@32014
+Sasaba Spear
+
+@32015
+Spear with a blade shaped like a bamboo-grass leaf. The commonest kind, used by many foot soldiers. In war-torn times the spear was prized above bow and sword.
+
+@32016
+Gold-Scale Many-Colour Armour
+
+@32017
+Dōmaru of fine gold-leafed scales laced in four colours. One of the gifts Nobunaga sent Uesugi Kenshin for a passing alliance on learning of Shingen's march west.
+
+@32018
+White-Laced Sugake Cuirass
+
+@32019
+Dōmaru of notched scales, lacquered, silver-leafed and laced in white. Hideyoshi gave it to Date Masamune on entering Utsunomiya Castle to pacify the north.
+
+@32020
+Crimson-Laced Small Haramaki
+
+@32021
+Dōmaru of small black scales laced in crimson, said to be made in Nara for Imagawa Yoshimoto. Known as the first armour of Ieyasu, then an Imagawa hostage.
+
+@32022
+Black Lacquer Five-Plate
+
+@32023
+Armour by the Myōchin of Kamakura, called Yukinoshita cuirass after the place. Also called Sendai cuirass, as Date Masamune and his retainers favoured it.
+
+@32024
+Nanban Cuirass Armour
+
+@32025
+Armour from the Nanban; one Ieyasu gave Sakakibara Yasumasa survives. The "modern armour" of the age copied its cuirass to allow nimble movement.
+
+@32026
+Rising-Ladder Two-Plate Cuirass
+
+@32027
+Armour owned by Sanada Masayuki, a leading example of the leather-wrapped cuirasses common in Momoyama. A slanting ladder is painted on its centre.
+
+@32028
+Smoked-Leather Sugake Armour
+
+@32029
+Armour said to be Uesugi Kenshin's, with a helmet of old head shape and gold leaf. Its separately made tsubo sleeves are said to be a gift from Nobunaga.
+
+@32030
+Blue-Laced Red-Skirt Armour
+
+@32031
+Armour Hideyoshi gave Wakizaka Yasuharu. Its skirt uses raised plates of lacquered iron, one of the marks of Momoyama-era armour.
+
+@32032
+Gold Lacquer Armour
+
+@32033
+Armour covered in gold leaf. Ieyasu, then in the Imagawa army, wore it taking rice into Ōdaka during Okehazama, hence its other name, the Ōdaka supply armour.
+
+@32034
+Blue Hinomaru-Laced Armour
+
+@32035
+Armour with a sun disc in light blue at its centre, said to be Hideyoshi's. Ieyasu took it when Ōsaka fell and gave it to his son Yoshinao of the Owari line.
+
+@32036
+Inazuma Saddle
+
+@32037
+Saddle said to be Sanada Nobuyuki's. Its lacquered wood bears maki-e like the ground pattern of silk. More ornament than a saddle for war.
+
+@32038
+Ashiho Saddle
+
+@32039
+Saddle said to be Hideyoshi's, its surface adorned with maki-e, a lacquer art peculiar to Japan. A maki-e saddle said to be Ōtomo Sōrin's also survives.
+
+@32040
+Mizutama Jinbaori
+
+@32041
+War surcoat said to be Date Masamune's: purple wool scattered with dots of five colours, large and small. The Date crest is sewn on the back in gold thread.
+
+@32042
+Shōki Jinbaori
+
+@32043
+War surcoat said to be Maeda Toshiie's, in an old style: small armholes, short, cut almost straight. Shōki the demon queller is embroidered over its silk back.
+
+@32044
+Scarlet Jinbaori
+
+@32045
+War surcoat said to be Uesugi Kenshin's, decked in a vivid deep crimson with a dark tinge. Its outer side is woven of wool, its lining of silk.
+
+@32046
+Velvet Cloak
+
+@32047
+War surcoat said to be Uesugi Kenshin's: imported red velvet covered all over in arabesques, with bold touches such as buttons.
+
+@32048
+Taishaku Kurige
+
+@32049
+Katō Kiyomasa's horse, named for Taishakuten, who with Bonten guards the Buddhist law. At 6 shaku 3 sun tall, it is said to have overawed the other generals.
+
+@32050
+Matsukaze
+
+@32051
+Maeda Keiji's horse. Uncommonly fast, bold and tireless, it is said to have borne the giant Keiji with ease, where an ordinary horse would not last 3 days.
+
+@32052
+Kurokumo
+
+@32053
+Takeda Shingen's horse, so fierce that his double could not ride it, they say. Shingen is said to have always taken 2 or 3 spare horses to war.
+
+@32054
+Hōshō Tsukige
+
+@32055
+Uesugi Kenshin's horse. Tsukige is a coat colour, a reddish roan. In the warring age such horses were called kamō, and black-muzzled horses sen.
+
+@32056
+Hoshizaki
+
+@32057
+Horse Hideyoshi gave Tomita Tomonobu as a reward. In the Komaki-Nagakute war, Tomonobu went to Oda Nobukatsu as his envoy and did much to bring about peace.
+
+@32058
+Oni Kage
+
+@32059
+Takeda Nobutora's horse. The Kōyō Gunkan says Shingen asked for it at 13, and Nobutora said he would give it at his coming of age, with the clan banner and armour.
+
+@32060
+Shiroishi
+
+@32061
+Tokugawa Ieyasu's horse. Despite its name, "white", it is said to have been black. He is said to have ridden it in the Sekigahara campaign.
+
+@32062
+Taiheiraku
+
+@32063
+Toyotomi Hideyori's horse. Kept shut in Ōsaka Castle by his doting mother Yodo, Hideyori never got the chance to gallop it on a battlefield.
+
+@32064
+Sakurano
+
+@32065
+Tokugawa Hidetada's horse, a chestnut roan presented by Honda Masazumi. The Sunpu Diary and other records show he rode it to the Ōsaka summer campaign.
+
+@32066
+Mikuni Black
+
+@32067
+Honda Tadakatsu's horse, a gift of his lord Tokugawa Hidetada. Late in life he is said to have ridden it at Sekigahara and done much to win it for the East.
+
+@32068
+Horse Gun
+
+@32069
+A kind of gun: a matchlock altered to be loaded and fired on horseback, with a barrel about half the usual length, lighter parts and other refinements.
+
+@32070
+Hand-Fired Gun
+
+@32071
+A kind of gun fired by pressing the match by finger straight to the touch hole. Under 30 cm long; in the Edo era some were even made in the shape of a jitte truncheon.
+
+@32072
+Palanquin Gun
+
+@32073
+A kind of pistol. Guns under 50 cm are called tanzutsu, with uses varying by bore and length. Pocket, horseback and belt guns are among them.
+
+@32074
+Pocket Gun
+
+@32075
+A kind of pistol. In the Edo era many percussion guns were made, fired by a hammer striking a capped nipple. Some under 40 cm were fired with one hand.
+
+@32076
+Belt Gun
+
+@32077
+A kind of pistol. In the Edo era many so-called "trick guns" were made, among them ones shaped like a short sword or a dagger.
+
+@32078
+Shintō-ryū Heihō Book
+
+@32079
+Manual of the Shintō-ryū school of swordsmanship founded by Iizasa Chōisai, father of later swordplay, who taught Tsukahara Bokuden and others and lived to 102.
+
+@32080
+Kage-ryū Hisoka
+
+@32081
+Book by Genkōsai, son of Aisu Ikōsai, founder of the Kage school, and said to be Kamiizumi Nobutsuna's teacher. Held to be a true manual with concrete technique.
+
+@32082
+Bokuden Hundred Verses
+
+@32083
+The swordsman Tsukahara Bokuden's secrets of the sword put into verse. He is said to have fought 37 battles and 19 duels and slain 212 foes.
+
+@32084
+Book of Five Rings
+
+@32085
+By Miyamoto Musashi of the Niten Ichi-ryū. Its five scrolls, Earth, Water, Fire, Wind and Void, treat training, the school's theory and tactics in combat.
+
+@32086
+Jigen-ryū Book
+
+@32087
+Manual of the Jigen-ryū of Tōgō Shigetada, Satsuma's sword master. Its first blow is so strong that Kondō Isami of the Shinsengumi warned, "Dodge a Satsuma man's first."
+
+@32088
+Sekiun-ryū Sword Book
+
+@32089
+Book by Harigaya Sekiun, founder of the Mujūshinken school, a swordsman of the late warring age who studied under Ogasawara Genshinsai. Is said to have fought 52 duels.
+
+@32090
+Shinkage Hundred Verses
+
+@32091
+Verses by Sekishūsai Muneyoshi, founder of the Yagyū Shinkage-ryū, on its secrets, such as taking a sword unarmed. Ieyasu asked him to serve, but he declined.
+
+@32092
+Ōtsubo-ryū Riding
+
+@32093
+Secrets of Ōtsubo-ryū horsemanship. Its founder, Ōtsubo Yoshihide of Kazusa, learnt Ogasawara riding, then on his master's word taught the shogun Ashikaga Yoshimitsu.
+
+@32094
+Araki-ryū Horsemanship
+
+@32095
+Secrets of Araki-ryū riding. Its founder Araki Motokiyo, kin of Murashige, held Hanakuma when Murashige turned on Nobunaga, lost, fled and later served Hideyoshi.
+
+@32096
+Inatomi-ryū Gunnery
+
+@32097
+Secrets of Inatomi-ryū gunnery. Its founder, Inatomi Sukenao of Tango, served the Isshiki and Hosokawa, then the Edo shogunate. His art was called the best in the realm.
+
+@32098
+Tsuda-ryū Gunnery
+
+@32099
+Secrets of Tsuda-ryū gunnery. Its founder, Tsuda Kazunaga of Kii, learnt gunnery on Tanegashima and with what he brought back made Sakai a great gun-making centre.
+
