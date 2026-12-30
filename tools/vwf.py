@@ -59,7 +59,20 @@ LAYOUT = [('UNIT', 0x801958fc, 0x240500d8, 0xac), ('UNIT', 0x80196dd8, 0x240500d
           ('ATTACK', 0x801b1cf8, 0x20450064, 0x6c),                                           # its selection: hand, x
           ('ATTACK', 0x801a3104, 0x24050070, 0x68),                                           # siege confirmation: army leaders, x
           ('ATTACK', 0x801a1014, 0x24060020, 0x28),                                           # siege lesson: target mark inside its window, x
-          ('COMMAND', 0x80192284, 0x24050070, 0x68)]                                         # trade: castle name before the gold, x
+          ('COMMAND', 0x80192284, 0x24050070, 0x68),                                         # trade: castle name before the gold, x
+          ('UNIT', 0x801909b4, 0x24020020, 0x26), ('UNIT', 0x80190a40, 0x24020020, 0x26),     # officer edit window: ten skill buttons, width
+          ('UNIT', 0x80190a18, 0x22730024, 0x26), ('UNIT', 0x80190aa4, 0x22730024, 0x26),      # and distance
+          ('UNIT', 0x801956d0, 0x24060020, 0x26), ('UNIT', 0x8019585c, 0x24060020, 0x26),     # officer details: the same ten, width
+          ('UNIT', 0x801956e4, 0x26730020, 0x26), ('UNIT', 0x80195870, 0x26730020, 0x26),      # and distance
+          ('UNIT', 0x80196948, 0x24060020, 0x26), ('UNIT', 0x80196ad4, 0x24060020, 0x26),     # its second version
+          ('UNIT', 0x8019695c, 0x26730020, 0x26), ('UNIT', 0x80196ae8, 0x26730020, 0x26),
+          ('UNIT', 0x801947c8, 0x240600d8, 0xac), ('UNIT', 0x801947b0, 0x24020050, 0x6c),     # tutorial: frame around the castle
+          ('UNIT', 0x801948d0, 0x240200a0, 0xbe), ('UNIT', 0x801949cc, 0x240200a0, 0xbe)] + [     # tutorial: frames around the rows
+          ('UNIT', va, 0x24020020, 0x26) for va in (0x801948f8, 0x8019491c, 0x80194944, 0x80194974, 0x8019499c,       # and each skill
+                                                    0x801949f0, 0x80194a14, 0x80194a3c, 0x80194a64, 0x80194a8c)] + [
+          ('UNIT', va, 0x24460000 | 0x20 * n, 0x26 * n) for row in ((0x80194934, 0x8019495c, 0x8019498c, 0x801949b4),
+                                                                    (0x80194a2c, 0x80194a54, 0x80194a7c, 0x80194aa4))
+          for n, va in enumerate(row, 1)]
 CLAN, CLAN_CELL = 0x8002b3c0, 0x8005a890           # a0 -> "X Clan" (own buffer); its call for the castle list's column
 # strlen calls whose result is multiplied into pixels
 # centred to the pixel (strlen_exact): large buttons, list headers (jal strlen .. sll v0, 3), small buttons (own arithmetic)
@@ -71,6 +84,16 @@ FLOW = (0x801a7f94, 0x801a8348)                    # of these: x of the next ite
 
 WRAP_COPY = 0x8005705c                             # (text, buffer, bytes per line): officer / princess profile, battle speech
 DOT = 2                                            # width of "."
+# "%-Ns" on the castle map -> padding to pixels: (load of the format, old instruction, sprintf call, width)
+SPRINTF = 0x8008fe30
+PADDED = ((0x8003d908, 0x2785878c, 0x8003d90c, 120),   # castle under the cursor (x 8, prompt at 0x88)
+          (0x8003d99c, 0x27858794, 0x8003d9a0, 104),   # clan under the cursor (x 0x18)
+          (0x8003ec2c, 0x2785877c, 0x8003ec30, 104),   # officers to move: name
+          (0x8003ec78, 0x24a5f440, 0x8003ec7c, 112))   # and castle
+BLANK = (0x8003d9fc, 0x3c05800d, 0x8003da08, 0x24a5f504)     # ten spaces that wipe the name under the cursor
+PANEL_CASTLE, CASTLE_TYPE, CASTLE = 0x8003eeec, 0x80057c34, 0x80057bfc     # castle map panel: name without " Castle", the clan is beside it
+NUMBER_PRINT = 0x800229d0                          # number box: its cursor moves 8 px a digit
+MESSAGE_END, PUT_BYTE, MESSAGE = 0x80045a84, 0x800445e8, 0x8014c118     # jal PUT_BYTE(0) at the end of an expanded message
 CELL_CUT, CELL_TEXT = 0x80047f64, 0x286            # list cells: sb zero, 0x286(v0): the text ends at the column width
 
 
@@ -809,6 +832,129 @@ def fit(at, width):
     ])
 
 
+def pad(at, width):
+    """sprintf(a0, "%-Ns", a2) in pixels: a2, blanks up to a1 pixels (rounded up to 8), then x = start + a1."""
+    hi, lo = asm.hi, asm.lo
+    return asm.assemble(at, [
+        ('addu', 't1', 'a1', 'zero'),              # pixels left
+        'next:',
+        ('lbu', 'v1', 0, 'a2'),
+        ('addiu', 'a2', 'a2', 1),
+        ('beqz', 'v1', 'blank'),
+        ('addiu', 't2', 'v1', -0x81),
+        ('sltiu', 'at', 't2', 0x1f),
+        ('bnez', 'at', 'full'),
+        ('addiu', 't2', 'v1', -0xe0),
+        ('sltiu', 'at', 't2', 0x1d),
+        ('bnez', 'at', 'full'),
+        ('lui', 'at', hi(width)),
+        ('addu', 'at', 'at', 'v1'),
+        ('lbu', 't2', lo(width), 'at'),
+        ('b', 'sub'),
+        ('nop',),
+        'full:',
+        ('sb', 'v1', 0, 'a0'),
+        ('lbu', 'v1', 0, 'a2'),
+        ('addiu', 'a0', 'a0', 1),
+        ('addiu', 'a2', 'a2', 1),
+        ('addiu', 't2', 'zero', 16),
+        'sub:',
+        ('sb', 'v1', 0, 'a0'),
+        ('addiu', 'a0', 'a0', 1),
+        ('b', 'next'),
+        ('subu', 't1', 't1', 't2'),
+        'blank:',
+        ('addiu', 'v1', 'zero', WIDE_SPACE),
+        'more:',
+        ('blez', 't1', 'end'),
+        ('addiu', 't1', 't1', -8),
+        ('sb', 'v1', 0, 'a0'),
+        ('b', 'more'),
+        ('addiu', 'a0', 'a0', 1),
+        'end:',
+        ('addiu', 'v1', 'zero', CELL_CODE),
+        ('sb', 'v1', 0, 'a0'),
+        ('srl', 'v1', 'a1', 6),
+        ('ori', 'v1', 'v1', 0x40),
+        ('sb', 'v1', 1, 'a0'),
+        ('andi', 'v1', 'a1', 63),
+        ('ori', 'v1', 'v1', 0x40),
+        ('sb', 'v1', 2, 'a0'),
+        ('jr', 'ra'),
+        ('sb', 'zero', 3, 'a0'),
+    ])
+
+
+def digits(at):
+    """print_string (a0, a1) with 8 px for each character, 1 px to the right (middle of the number box's cursor)."""
+    return asm.assemble(at, [
+        ('addiu', 'sp', 'sp', -0x28),
+        ('sw', 'ra', 0x24, 'sp'),
+        ('sw', 's0', 0x20, 'sp'),
+        ('sw', 's1', 0x1c, 'sp'),
+        ('sw', 'a0', 0x18, 'sp'),
+        ('lw', 's1', GP_X, 'gp'),
+        ('addu', 's0', 'a1', 'zero'),
+        ('addiu', 's1', 's1', 1),
+        'next:',
+        ('lbu', 'v1', 0, 's0'),
+        ('addiu', 's0', 's0', 1),
+        ('beqz', 'v1', 'end'),
+        ('sb', 'zero', 0x11, 'sp'),
+        ('sb', 'v1', 0x10, 'sp'),
+        ('sw', 's1', GP_X, 'gp'),
+        ('lw', 'a0', 0x18, 'sp'),
+        ('jal', PRINT_STRING),
+        ('addiu', 'a1', 'sp', 0x10),
+        ('b', 'next'),
+        ('addiu', 's1', 's1', 8),
+        'end:',
+        ('lw', 'ra', 0x24, 'sp'),
+        ('lw', 's0', 0x20, 'sp'),
+        ('lw', 's1', 0x1c, 'sp'),
+        ('jr', 'ra'),
+        ('addiu', 'sp', 'sp', 0x28),
+    ])
+
+
+def full_stops(at):
+    """End of an expanded message: "raise you to Cmdr.." -> one dot (a run of 2 dots loses one, 4 -> 3; "..." stays)."""
+    return asm.assemble(at, [
+        ('addiu', 'sp', 'sp', -0x18),
+        ('sw', 'ra', 0x14, 'sp'),
+        ('jal', PUT_BYTE),
+        ('nop',),
+        ('lui', 't0', asm.hi(MESSAGE)),
+        ('addiu', 't0', 't0', asm.lo(MESSAGE)),    # from
+        ('addu', 't1', 't0', 'zero'),              # to
+        ('addu', 't2', 'zero', 'zero'),            # dots so far
+        ('addiu', 't4', 'zero', 0x2e),
+        'next:',
+        ('lbu', 't3', 0, 't0'),
+        ('addiu', 't0', 't0', 1),
+        ('beq', 't3', 't4', 'copy'),
+        ('addiu', 't2', 't2', 1),
+        ('addiu', 't2', 't2', -1),
+        ('addiu', 'at', 'zero', 2),
+        ('beq', 't2', 'at', 'drop'),
+        ('addiu', 'at', 'zero', 4),
+        ('bne', 't2', 'at', 'keep'),
+        ('nop',),
+        'drop:',
+        ('addiu', 't1', 't1', -1),
+        'keep:',
+        ('addu', 't2', 'zero', 'zero'),
+        'copy:',
+        ('sb', 't3', 0, 't1'),
+        ('bnez', 't3', 'next'),
+        ('addiu', 't1', 't1', 1),
+        ('lw', 'ra', 0x14, 'sp'),
+        ('nop',),
+        ('jr', 'ra'),
+        ('addiu', 'sp', 'sp', 0x18),
+    ])
+
+
 def apply(exe, overlays):
     """Patch the program and the overlays ({name: bytearray}); returns the Heap of the freed font."""
     def want(img, va, *words, base=EXE_BASE):
@@ -908,4 +1054,21 @@ def apply(exe, overlays):
     put(exe, CLAN_CELL, struct.pack('<I', jal(heap.code(bare_clan))))
     want(exe, CELL_CUT, 0xa0400000 | CELL_TEXT, 0x27a40050)
     put(exe, CELL_CUT, struct.pack('<I', jal(heap.code(fit, width))))
+    fn = heap.code(pad, width)
+    for load, old, call, px in PADDED:
+        want(exe, load, old)
+        put(exe, load, struct.pack('<I', 0x24050000 | px))      # li a1, px
+        want(exe, call, jal(SPRINTF))
+        put(exe, call, struct.pack('<I', jal(fn)))
+    blank = heap.put(bytes([WIDE_SPACE]) * 15 + b'\0')
+    want(exe, BLANK[0], BLANK[1])
+    want(exe, BLANK[2], BLANK[3])
+    put(exe, BLANK[0], struct.pack('<I', 0x3c050000 | asm.hi(blank)))
+    put(exe, BLANK[2], struct.pack('<I', 0x24a50000 | asm.lo(blank) & 0xFFFF))
+    want(exe, PANEL_CASTLE, jal(CASTLE_TYPE))
+    put(exe, PANEL_CASTLE, struct.pack('<I', jal(CASTLE)))
+    want(exe, NUMBER_PRINT, jal(PRINT_STRING))
+    put(exe, NUMBER_PRINT, struct.pack('<I', jal(heap.code(digits))))
+    want(exe, MESSAGE_END, jal(PUT_BYTE))
+    put(exe, MESSAGE_END, struct.pack('<I', jal(heap.code(full_stops))))
     return heap

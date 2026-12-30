@@ -77,7 +77,7 @@ This month, more than one has earned enough Merit to be promoted.
 It seems a good number of retainers can be promoted this month.
 
 @18013
-{C5}, {C5}, your loyal service is splendid. I therefore raise you to {0215}.
+{C5}, your loyal service is splendid. I therefore raise you to {0215}.
 
 @18013.1
 {C5}, you have been working hard. Expecting still greater service, I raise you to {0215}.
