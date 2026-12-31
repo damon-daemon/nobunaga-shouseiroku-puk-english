@@ -8,10 +8,10 @@ Enter the amount of\ngift money.
 Choose a treasure\nto send as a gift.
 
 @25003
-This {0215} is surely fit for none but {C7}, so I had it readied for you.
+This {0215}\nis surely fit for none but {C7}, so I had it readied for you.
 
 @25003.1
-My lord was most eager that {C7} should have this {0215}, so I have brought it with me.
+My lord was most eager that {C7} should have this {0215},\nso I have brought it with me.
 
 @25003.2
 This {0215} is a token of the {02010b01}'s heartfelt regard...
@@ -347,13 +347,13 @@ Word spread that you\nthreatened an ally.\nLoyalty fell.
 You have no gift money\nor treasure to send\nas tribute.
 
 @25057
-I have brought this {0215} as one fit for none but {C7}. Please accept it.
+I have brought this {0215}\nas one fit for none but {C7}. Please accept it.
 
 @25057.1
 My lord was most anxious that {C7} should have this {0215}...
 
 @25057.2
-This {0215} is a token from the {02010b0204} for the {02020b0204} clan's constant support...
+This {0215}\nis a token from the {02010b0204} for the {02020b0204} clan's constant support...
 
 @25058
 {C151}! Today I merely pay my respects. It is not much, but please accept these {021a} gold.

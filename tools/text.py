@@ -36,7 +36,7 @@ EXPAND_MAX = 253                       # expansion buffer 0x8014c118 (error flag
                                        # the final NUL included)
 # px that 90 / 97 % of the names in tl/names need ("lord" = "Lord Yoshitatsu", calls that print it)
 WIDE = {'full': (97, 104), 'family': (48, 54), 'given': (50, 52), 'lord': (75, 77), 'clan': (72, 78), 'castle': (96, 108)}
-LORD_CALLS = {4, 5, 6, 7, 9, 13, 22000}
+LORD_CALLS = {4, 5, 6, 7, 9, 13, 22000, 24008}                  # 24008 has no text of its own: it only branches to 4 and 7
 ADV = {c: a for c, (_, a) in pixfont.glyphs().items()}
 AVG = 6                                # px of a guessed name / number character
 _TOK = re.compile(r'\{C(\d+)\}|\{(02[0-9a-f]+)\}')
